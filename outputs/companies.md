@@ -15,8 +15,11 @@ Our estimate: a **51% chance** (about 5 in 10) that A01 does better than the ove
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0012]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0001]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0016]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0012]
+
+**What would change this view**
+- The lean would flip if price trend vs the market over 3 months moved from +1.3 to about -0.2 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -38,7 +41,6 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0013] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T13`, 06 Feb 2025)
 - [F0009] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T12`, 11 Nov 2024)
 - [F0012] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A01-T13`, 06 Feb 2025)
-- [F0001] "A01, strong price trend vs the market over 6 months: value \+0.0659, pushing the score up (\+0.048)." (Quant engine, from prices.csv, `CALC-A01-mom_6m`, 13 Jun 2025)
 
 
 ### A02 (Realty): slight positive lean
@@ -57,8 +59,12 @@ Our estimate: a **52% chance** (about 5 in 10) that A02 does better than the ove
 - A02, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0019]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0017]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0032]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0017] [F0019]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0025]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from +1.3 to about -0.9 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -101,8 +107,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A03 does better than the ove
 - A03, price trend vs the market over 3 months: value -0.0591, pushing the score down (-0.031). [F0034]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0033]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0048]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0035] [F0033]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0048]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -0.5 to about +1.2 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -126,6 +136,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0047] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A03-T14`, 07 Apr 2025)
 - [F0033] "A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A03-mom_6m`, 13 Jun 2025)
 - [F0034] "A03, price trend vs the market over 3 months: value -0.0591, pushing the score down (-0.031)." (Quant engine, from prices.csv, `CALC-A03-mom_3m`, 13 Jun 2025)
+- [F0035] "A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A03-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A04 (FMCG): leans negative
@@ -145,7 +156,11 @@ Our estimate: a **43% chance** (about 4 in 10) that A04 does better than the ove
 - A04, price trend vs the market over 3 months: value -0.2674, pushing the score down (-0.140). [F0050]
 
 **Reasons to be careful**
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0065]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0065]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
@@ -187,8 +202,12 @@ Our estimate: a **51% chance** (about 5 in 10) that A05 does better than the ove
 - A05, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0242, pushing the score down (-0.270). [F0070]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0066]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0081]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0066] [F0070]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0077]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from +2.0 to about +0.9 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -232,8 +251,12 @@ Our estimate: a **53% chance** (about 5 in 10) that A06 does better than the ove
 - A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0082]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0097]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0082] [F0084]
+- Counter-point: A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from +1.4 to about -2.2 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -275,8 +298,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A07 does better than the ove
 - A07, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0100]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0098]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0114]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0101] [F0098]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0114]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -1.1 to about +1.4 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -300,6 +327,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0098] "A07, strong price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012)." (Quant engine, from prices.csv, `CALC-A07-mom_6m`, 13 Jun 2025)
 - [F0099] "A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043)." (Quant engine, from prices.csv, `CALC-A07-mom_3m`, 13 Jun 2025)
 - [F0100] "A07, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A07-sector_mom_1m`, 13 Jun 2025)
+- [F0101] "A07, how close it trades to its 52-week high: value \+0.9086, pushing the score up (\+0.152)." (Quant engine, from prices.csv, `CALC-A07-near_high`, 13 Jun 2025)
 
 
 ### A08 (Metals): slight negative lean
@@ -319,8 +347,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A08 does better than the ove
 - A08, price trend vs the market over 3 months: value -0.1186, pushing the score down (-0.062). [F0116]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0115]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0130]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0119] [F0115]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0130]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.8 to about +1.5 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -344,6 +376,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0123] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A08-T12`, 08 Oct 2024)
 - [F0115] "A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A08-mom_6m`, 13 Jun 2025)
 - [F0116] "A08, price trend vs the market over 3 months: value -0.1186, pushing the score down (-0.062)." (Quant engine, from prices.csv, `CALC-A08-mom_3m`, 13 Jun 2025)
+- [F0119] "A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244)." (Quant engine, from prices.csv, `CALC-A08-idio_vol`, 13 Jun 2025)
 
 
 ### A09 (Banking): no clear edge
@@ -363,8 +396,12 @@ Our estimate: a **50% chance** (about 5 in 10) that A09 does better than the ove
 - A09, price trend vs the market over 3 months: value -0.1039, pushing the score down (-0.054). [F0132]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0131]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0146]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0133] [F0131]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0146]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.0 to about -0.8 on our standard scale (z-score), with everything else the same: a small change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -388,6 +425,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0142] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A09-T14`, 12 Mar 2025)
 - [F0131] "A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A09-mom_6m`, 13 Jun 2025)
 - [F0132] "A09, price trend vs the market over 3 months: value -0.1039, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A09-mom_3m`, 13 Jun 2025)
+- [F0133] "A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150)." (Quant engine, from prices.csv, `CALC-A09-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A10 (Realty): slight positive lean
@@ -406,8 +444,12 @@ Our estimate: a **53% chance** (about 5 in 10) that A10 does better than the ove
 - A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0147]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0162]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0147] [F0149]
+- Counter-point: A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from +2.0 to about -1.9 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -450,7 +492,11 @@ Our estimate: a **44% chance** (about 4 in 10) that A11 does better than the ove
 - A11, price trend vs the market over 3 months: value -0.3263, pushing the score down (-0.171). [F0164]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0178]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0178]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
@@ -493,7 +539,11 @@ Our estimate: a **47% chance** (about 5 in 10) that A12 does better than the ove
 - A12, its sector's recent performance: value -0.0559, pushing the score down (-0.253). [F0181]
 
 **Reasons to be careful**
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0193]
+- Counter-point: A12 said it has won an order worth Rs 850 crore from a state utility, to be executed over 18 months. [F0193]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from -1.5 to about +1.4 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -538,8 +588,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A13 does better than the ove
 - A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038). [F0194]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0194]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0210]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0196] [F0194]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0210]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -1.6 to about +1.0 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -563,6 +617,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0209] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T14`, 16 Apr 2025)
 - [F0205] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T13`, 17 Jan 2025)
 - [F0194] "A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A13-mom_6m`, 13 Jun 2025)
+- [F0196] "A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A13-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A14 (Pharma): no clear edge
@@ -580,8 +635,12 @@ Our estimate: a **52% chance** (about 5 in 10) that A14 does better than the ove
 - A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0211]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0225]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0211] [F0213]
+- Counter-point: A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from +1.4 to about -0.9 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -623,8 +682,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A15 does better than the ove
 - A15, how close it trades to its 52-week high: value \+0.6492, pushing the score down (-0.129). [F0229]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0226]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0241]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0226] [F0228]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0241]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -0.9 to about +2.4 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -668,8 +731,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A16 does better than the ove
 - A16, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0192, pushing the score down (-0.048). [F0246]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0242]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0258]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0242] [F0244]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0258]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from -0.7 to about +0.7 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -712,8 +779,12 @@ Our estimate: a **52% chance** (about 5 in 10) that A17 does better than the ove
 - A17, the latest earnings surprise (markets under-react to earnings at first): value -2.3179, pushing the score down (-0.278). [F0264]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0259]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0274]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0259] [F0264]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0273]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from +1.7 to about -1.4 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -756,8 +827,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A18 does better than the ove
 - A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028). [F0275]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0275]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0292]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0278] [F0275]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0292]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -1.3 to about +2.0 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -781,6 +856,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0291] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T14`, 26 Mar 2025)
 - [F0283] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T12`, 01 Oct 2024)
 - [F0275] "A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028)." (Quant engine, from prices.csv, `CALC-A18-mom_6m`, 13 Jun 2025)
+- [F0278] "A18, how close it trades to its 52-week high: value \+0.7834, pushing the score up (\+0.016)." (Quant engine, from prices.csv, `CALC-A18-near_high`, 13 Jun 2025)
 
 
 ### A19 (Auto): no clear edge
@@ -798,8 +874,12 @@ Our estimate: a **51% chance** (about 5 in 10) that A19 does better than the ove
 - A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0293]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0308]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0293] [F0298]
+- Counter-point: A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from +1.5 to about +0.0 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -841,8 +921,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A20 does better than the ove
 - A20, price trend vs the market over 3 months: value -0.0791, pushing the score down (-0.042). [F0310]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0309]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0325]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0312] [F0309]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0325]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from -1.5 to about +1.2 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -866,6 +950,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0324] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A20-T14`, 06 May 2025)
 - [F0309] "A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019)." (Quant engine, from prices.csv, `CALC-A20-mom_6m`, 13 Jun 2025)
 - [F0310] "A20, price trend vs the market over 3 months: value -0.0791, pushing the score down (-0.042)." (Quant engine, from prices.csv, `CALC-A20-mom_3m`, 13 Jun 2025)
+- [F0312] "A20, how close it trades to its 52-week high: value \+0.8601, pushing the score up (\+0.099)." (Quant engine, from prices.csv, `CALC-A20-near_high`, 13 Jun 2025)
 
 
 ### A21 (IT): slight positive lean
@@ -884,7 +969,11 @@ Our estimate: a **55% chance** (about 5 in 10) that A21 does better than the ove
 - A21, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0213, pushing the score down (-0.139). [F0330]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0341]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0337]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- 3 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -926,8 +1015,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A22 does better than the ove
 - A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036). [F0342]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0342]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0358]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0343] [F0342]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0358]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.0 to about +2.1 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -951,6 +1044,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0354] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T14`, 04 Mar 2025)
 - [F0350] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T13`, 05 Dec 2024)
 - [F0342] "A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036)." (Quant engine, from prices.csv, `CALC-A22-mom_6m`, 13 Jun 2025)
+- [F0343] "A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083)." (Quant engine, from prices.csv, `CALC-A22-mom_3m`, 13 Jun 2025)
 
 
 ### A23 (Energy): slight negative lean
@@ -970,8 +1064,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A23 does better than the ove
 - A23, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0361]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0359]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0374]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0359] [F0360]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0374]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -1.4 to about +1.9 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1018,8 +1116,12 @@ Our estimate: a **52% chance** (about 5 in 10) that A24 does better than the ove
 - A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0375]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0390]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0375] [F0377]
+- Counter-point: A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
+
+**What would change this view**
+- The lean would flip if price trend vs the market over 3 months moved from +1.4 to about -0.6 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1062,8 +1164,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A25 does better than the ove
 - A25, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0235, pushing the score down (-0.237). [F0395]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0391]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0406]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0392] [F0391]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0406]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -1.9 to about +0.9 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1087,6 +1193,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0405] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A25-T14`, 31 Mar 2025)
 - [F0391] "A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011)." (Quant engine, from prices.csv, `CALC-A25-mom_6m`, 13 Jun 2025)
 - [F0395] "A25, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0235, pushing the score down (-0.237)." (Quant engine, from prices.csv, `CALC-A25-idio_vol`, 13 Jun 2025)
+- [F0392] "A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103)." (Quant engine, from prices.csv, `CALC-A25-mom_3m`, 13 Jun 2025)
 
 
 ### A26 (Realty): slight negative lean
@@ -1106,7 +1213,11 @@ Our estimate: a **46% chance** (about 5 in 10) that A26 does better than the ove
 - A26, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0409]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0422]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0422]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -2.3 to about +2.2 on our standard scale (z-score), with everything else the same: a large change.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1148,7 +1259,11 @@ Our estimate: a **54% chance** (about 5 in 10) that A27 does better than the ove
 - A27, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0201, pushing the score down (-0.086). [F0427]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0438]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0434]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- 3 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1190,8 +1305,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A28 does better than the ove
 - A28, the latest earnings surprise (markets under-react to earnings at first): value -0.3901, pushing the score down (-0.046). [F0444]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0439]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0453]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0440] [F0439]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0453]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from -1.5 to about +0.2 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1215,6 +1334,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0439] "A28, strong price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029)." (Quant engine, from prices.csv, `CALC-A28-mom_6m`, 13 Jun 2025)
 - [F0441] "A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253)." (Quant engine, from prices.csv, `CALC-A28-sector_mom_1m`, 13 Jun 2025)
 - [F0444] "A28, the latest earnings surprise (markets under-react to earnings at first): value -0.3901, pushing the score down (-0.046)." (Quant engine, from earnings.csv, `CALC-A28-sue`, 13 Jun 2025)
+- [F0440] "A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042)." (Quant engine, from prices.csv, `CALC-A28-mom_3m`, 13 Jun 2025)
 
 
 ### A29 (IT): slight positive lean
@@ -1232,8 +1352,12 @@ Our estimate: a **53% chance** (about 5 in 10) that A29 does better than the ove
 - A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0454]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0469]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0454] [F0459]
+- Counter-point: A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from +2.0 to about -1.5 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1275,7 +1399,11 @@ Our estimate: a **45% chance** (about 4 in 10) that A30 does better than the ove
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0478]
 
 **Reasons to be careful**
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0487]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0487]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
@@ -1318,8 +1446,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A31 does better than the ove
 - A31, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0490]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0488]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0503]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0488] [F0489]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0503]
+
+**What would change this view**
+- The lean would flip if price trend vs the market over 3 months moved from -0.6 to about +1.2 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1370,7 +1502,11 @@ Our estimate: a **45% chance** (about 5 in 10) that A32 does better than the ove
 - A32, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0506]
 
 **Reasons to be careful**
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0518]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0518]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1412,8 +1548,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A33 does better than the ove
 - A33, the latest earnings surprise (markets under-react to earnings at first): value -0.8816, pushing the score down (-0.105). [F0524]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0519]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0534]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0519] [F0523]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0534]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -0.8 to about +0.6 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1456,8 +1596,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A34 does better than the ove
 - A34, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0194, pushing the score down (-0.058). [F0539]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0535]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0550]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0536] [F0535]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0550]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -0.3 to about +0.8 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1481,6 +1625,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0535] "A34, strong price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A34-mom_6m`, 13 Jun 2025)
 - [F0537] "A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A34-sector_mom_1m`, 13 Jun 2025)
 - [F0539] "A34, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0194, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A34-idio_vol`, 13 Jun 2025)
+- [F0536] "A34, price trend vs the market over 3 months: value \+0.1892, pushing the score up (\+0.198)." (Quant engine, from prices.csv, `CALC-A34-mom_3m`, 13 Jun 2025)
 
 
 ### A35 (Auto): slight negative lean
@@ -1500,8 +1645,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A35 does better than the ove
 - A35, how close it trades to its 52-week high: value \+0.5528, pushing the score down (-0.233). [F0554]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0551]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0567]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0553] [F0551]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0567]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.4 to about +1.8 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1525,6 +1674,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0551] "A35, strong price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082)." (Quant engine, from prices.csv, `CALC-A35-mom_6m`, 13 Jun 2025)
 - [F0552] "A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116)." (Quant engine, from prices.csv, `CALC-A35-mom_3m`, 13 Jun 2025)
 - [F0554] "A35, how close it trades to its 52-week high: value \+0.5528, pushing the score down (-0.233)." (Quant engine, from prices.csv, `CALC-A35-near_high`, 13 Jun 2025)
+- [F0553] "A35, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A35-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A36 (FMCG): leans negative
@@ -1544,7 +1694,11 @@ Our estimate: a **45% chance** (about 4 in 10) that A36 does better than the ove
 - A36, price trend vs the market over 3 months: value -0.1654, pushing the score down (-0.087). [F0569]
 
 **Reasons to be careful**
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0584]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0584]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
@@ -1587,8 +1741,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A37 does better than the ove
 - A37, price trend vs the market over 3 months: value -0.1027, pushing the score down (-0.054). [F0586]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0585]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0601]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0587] [F0585]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0601]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -0.6 to about +1.3 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1612,6 +1770,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0600] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A37-T14`, 06 May 2025)
 - [F0585] "A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-A37-mom_6m`, 13 Jun 2025)
 - [F0586] "A37, price trend vs the market over 3 months: value -0.1027, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A37-mom_3m`, 13 Jun 2025)
+- [F0587] "A37, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A37-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A38 (Pharma): slight negative lean
@@ -1631,7 +1790,11 @@ Our estimate: a **45% chance** (about 5 in 10) that A38 does better than the ove
 - A38, price trend vs the market over 3 months: value -0.1099, pushing the score down (-0.058). [F0603]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0617]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0617]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1672,8 +1835,12 @@ Our estimate: a **51% chance** (about 5 in 10) that A39 does better than the ove
 - A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0618]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0633]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0618] [F0620]
+- Counter-point: A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from +1.4 to about +0.3 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1715,7 +1882,11 @@ Our estimate: a **46% chance** (about 5 in 10) that A40 does better than the ove
 - A40, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0636]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0649]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0649]
+
+**What would change this view**
+- No single signal could flip it on its own; several would have to turn together.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1761,8 +1932,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A41 does better than the ove
 - A41, how close it trades to its 52-week high: value \+0.7169, pushing the score down (-0.056). [F0653]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0650]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0666]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0651] [F0650]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0666]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -1.2 to about +0.9 on our standard scale (z-score), with everything else the same: a large change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1786,6 +1961,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0662] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A41-T13`, 29 Jan 2025)
 - [F0650] "A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032)." (Quant engine, from prices.csv, `CALC-A41-mom_6m`, 13 Jun 2025)
 - [F0653] "A41, how close it trades to its 52-week high: value \+0.7169, pushing the score down (-0.056)." (Quant engine, from prices.csv, `CALC-A41-near_high`, 13 Jun 2025)
+- [F0651] "A41, price trend vs the market over 3 months: value \+0.0615, pushing the score up (\+0.064)." (Quant engine, from prices.csv, `CALC-A41-mom_3m`, 13 Jun 2025)
 
 
 ### A42 (Realty): no clear edge
@@ -1805,8 +1981,12 @@ Our estimate: a **51% chance** (about 5 in 10) that A42 does better than the ove
 - A42, price trend vs the market over 3 months: value -0.0423, pushing the score down (-0.022). [F0668]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0667]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0683]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0670] [F0667]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0675]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from +2.3 to about +1.2 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1830,6 +2010,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0675] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A42-T12`, 05 Nov 2024)
 - [F0667] "A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A42-mom_6m`, 13 Jun 2025)
 - [F0668] "A42, price trend vs the market over 3 months: value -0.0423, pushing the score down (-0.022)." (Quant engine, from prices.csv, `CALC-A42-mom_3m`, 13 Jun 2025)
+- [F0670] "A42, how close it trades to its 52-week high: value \+0.7989, pushing the score up (\+0.033)." (Quant engine, from prices.csv, `CALC-A42-near_high`, 13 Jun 2025)
 
 
 ### A43 (Auto): slight negative lean
@@ -1849,8 +2030,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A43 does better than the ove
 - A43, price trend vs the market over 3 months: value -0.0325, pushing the score down (-0.017). [F0685]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0684]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0699]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0686] [F0684]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0699]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from -0.8 to about +2.1 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1874,6 +2059,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0692] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A43-T13`, 18 Dec 2024)
 - [F0684] "A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070)." (Quant engine, from prices.csv, `CALC-A43-mom_6m`, 13 Jun 2025)
 - [F0685] "A43, price trend vs the market over 3 months: value -0.0325, pushing the score down (-0.017)." (Quant engine, from prices.csv, `CALC-A43-mom_3m`, 13 Jun 2025)
+- [F0686] "A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A43-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A44 (FMCG): slight negative lean
@@ -1893,7 +2079,11 @@ Our estimate: a **46% chance** (about 5 in 10) that A44 does better than the ove
 - A44, price trend vs the market over 3 months: value -0.2119, pushing the score down (-0.111). [F0701]
 
 **Reasons to be careful**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0715]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0715]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.6 to about +2.9 on our standard scale (z-score), with everything else the same: a large change.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -1934,8 +2124,11 @@ Our estimate: a **53% chance** (about 5 in 10) that A45 does better than the ove
 - Nothing strong on this side.
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0716]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0730]
+- Nothing strong on this side.
+
+**What would change this view**
+- The lean would flip if its sector's recent performance moved from +2.0 to about -1.1 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -1956,7 +2149,6 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0730] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T14`, 27 Mar 2025)
 - [F0727] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T13`, 30 Dec 2024)
 - [F0724] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T12`, 02 Oct 2024)
-- [F0716] "A45, strong price trend vs the market over 6 months: value \+0.3091, pushing the score up (\+0.225)." (Quant engine, from prices.csv, `CALC-A45-mom_6m`, 13 Jun 2025)
 
 
 ### A46 (Pharma): slight negative lean
@@ -1976,8 +2168,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A46 does better than the ove
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0739]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0731]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0748]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0735] [F0731]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0748]
+
+**What would change this view**
+- The lean would flip if the latest earnings surprise (markets under-react to earnings at first) moved from -0.7 to about +2.6 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -2001,6 +2197,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0747] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T15`, 05 Jun 2025)
 - [F0743] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T14`, 10 Mar 2025)
 - [F0739] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T13`, 11 Dec 2024)
+- [F0735] "A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174)." (Quant engine, from prices.csv, `CALC-A46-idio_vol`, 13 Jun 2025)
 - [F0731] "A46, strong price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080)." (Quant engine, from prices.csv, `CALC-A46-mom_6m`, 13 Jun 2025)
 
 
@@ -2021,8 +2218,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A47 does better than the ove
 - A47, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0751]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0749]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0764]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0750] [F0749]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0764]
+
+**What would change this view**
+- The lean would flip if how close it trades to its 52-week high moved from -1.1 to about +2.5 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -2046,6 +2247,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0760] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A47-T14`, 18 Mar 2025)
 - [F0749] "A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021)." (Quant engine, from prices.csv, `CALC-A47-mom_6m`, 13 Jun 2025)
 - [F0751] "A47, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A47-sector_mom_1m`, 13 Jun 2025)
+- [F0750] "A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010)." (Quant engine, from prices.csv, `CALC-A47-mom_3m`, 13 Jun 2025)
 
 
 ### A48 (Metals): slight positive lean
@@ -2063,8 +2265,12 @@ Our estimate: a **52% chance** (about 5 in 10) that A48 does better than the ove
 - A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0765]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0779]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0765] [F0767]
+- Counter-point: A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from +2.4 to about +0.1 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -2106,8 +2312,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A49 does better than the ove
 - A49, how close it trades to its 52-week high: value \+0.6774, pushing the score down (-0.098). [F0783]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0780]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0797]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0781] [F0780]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0797]
+
+**What would change this view**
+- The lean would flip if how jumpy the stock is (jumpier stocks tend to lag) moved from -0.6 to about +0.6 on our standard scale (z-score), with everything else the same: a moderate change.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -2131,6 +2341,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0788] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A49-T13`, 09 Dec 2024)
 - [F0780] "A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-A49-mom_6m`, 13 Jun 2025)
 - [F0783] "A49, how close it trades to its 52-week high: value \+0.6774, pushing the score down (-0.098)." (Quant engine, from prices.csv, `CALC-A49-near_high`, 13 Jun 2025)
+- [F0781] "A49, price trend vs the market over 3 months: value \+0.0509, pushing the score up (\+0.053)." (Quant engine, from prices.csv, `CALC-A49-mom_3m`, 13 Jun 2025)
 
 
 ### A50 (Realty): slight negative lean
@@ -2150,8 +2361,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A50 does better than the ove
 - A50, price trend vs the market over 3 months: value -0.2595, pushing the score down (-0.136). [F0799]
 
 **Reasons to be careful**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0798]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0814]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0802] [F0798]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0814]
+
+**What would change this view**
+- The lean would flip if strong price trend vs the market over 6 months moved from -1.8 to about +2.5 on our standard scale (z-score), with everything else the same: a large change.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
@@ -2175,6 +2390,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0810] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A50-T13`, 27 Jan 2025)
 - [F0798] "A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147)." (Quant engine, from prices.csv, `CALC-A50-mom_6m`, 13 Jun 2025)
 - [F0799] "A50, price trend vs the market over 3 months: value -0.2595, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-A50-mom_3m`, 13 Jun 2025)
+- [F0802] "A50, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.248)." (Quant engine, from prices.csv, `CALC-A50-idio_vol`, 13 Jun 2025)
 
 ---
 *Educational research only, not investment advice. Probabilities are estimates and can be wrong; past patterns do not guarantee future returns. All trades shown are paper trades on an anonymised historical dataset. Do your own research and consider speaking to a SEBI-registered adviser before investing real money.*

@@ -6,4 +6,6 @@ Files:    `explainer.py` cards · `i18n.py` all fixed text in English + Hindi, �
 Rules:    Every claim keeps its fact IDs; full sources listed. `guardrails.sanitize` rewrites advice or
           return-promising language; every output carries the disclaimer. Education, not advice.
 Scores:   Req 07 explains simply, Req 08 guardrails · Explainability & UX (15%)
+Bench:    `python -m bench --only explain` (reading ease, counterfactual coverage);
+          `counterfactual.py` answers "what would change this view" exactly
 Tests:    `tests/test_explain_guardrails.py`, `tests/test_accessibility.py`

@@ -24,3 +24,6 @@ does, its inputs and outputs, its rules, and which hackathon score it serves.
   `desk/explain/safe_text.py`. Never use `unsafe_allow_html`, `eval`, `pickle` or `shell=True`.
 - New fixed text goes into `desk/explain/i18n.py` in English AND Hindi (a test enforces this).
 - Disclose any AI tool you use in the README's "AI tools disclosure" section.
+- A change to forecasting, the firewall, citations, the portfolio or explanations is kept only if
+  `python -m bench --compare baseline` shows it beats the baseline (see `BENCHMARKS.md`); new attack ideas
+  go into `bench/redteam.py`, and the held-out set is never used for tuning.

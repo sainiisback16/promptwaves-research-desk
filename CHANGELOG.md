@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.2.0 (final build: benchmark-driven, research-backed)
+Every change was measured with a new benchmark suite (`bench/`, `BENCHMARKS.md`) and kept only if it
+beat the recorded baseline.
+
+**Benchmark suite**
+- One number per judging criterion, across five mock seeds, all walk-forward: Brier / log loss / ECE /
+  Murphy decomposition, claim support, red-team attack success and false positives, Market Shock rehearsal,
+  Sharpe / CVaR / deflated Sharpe, readability and runtime. `python -m bench --compare baseline`.
+- The policy backtest is now strictly walk-forward (calibration fitted on earlier dates only).
+
+**Kept**
+- Firewall: canonical views (NFKC, HTML entities, confusables, de-leet, de-spaced, base64); English, Hindi
+  and Hinglish patterns; a generic "instruction to an AI reader" detector; stemmed and Hindi material-event
+  words; unattributed wire stories are no longer auto-verified. Attack success 78% → 1.1% (held-out 13%),
+  false positives 0.11% → 0%, fake shocks moving a forecast 14% → 0%.
+- Claim-support checker (`desk/evidence/support.py`): numbers, company IDs, tone and wording of every claim
+  against its cited passages. Unsupported claims accepted 100% → 2.5%; the Skeptic now cites what it says.
+- Counterfactual explanations ("what would change this view"), exact for the linear score, in English and
+  Hindi, plus a 100-dot icon array in the app.
+
+**Tested and not adopted (evidence in `BENCHMARKS.md`)**
+- Venn–Abers and isotonic calibration: no significant difference from Platt (Diebold–Mariano |t| < 0.4).
+- Ledoit–Wolf minimum-variance and CVaR-optimised sizing: not significantly better than the simple rule.
+  Both are available via `config.CALIBRATION_METHOD` / `config.PORTFOLIO_METHOD`, to re-test on the
+  official data.
+
+**Other**
+- SciPy added (compiled isotonic regression, HiGHS LP). ReDoS hardening of the firewall regexes.
+- 207 → 274 tests, including benchmark guard tests that fail CI if the gains regress.
+
 ## 1.1.0 (Round 1 resubmission)
 **Security**
 - Fixed XSS: document and model text is escaped before display; the app no longer renders card

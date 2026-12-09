@@ -1,6 +1,6 @@
 [project]
 name = "promptwaves-research-desk"
-version = "1.1.0"
+version = "1.2.0"
 description = "Signal in the Noise: an autonomous, citation-checked AI research desk for an anonymised Indian market dataset (paper trading only)."
 readme = "README.md"
 license = { text = "MIT" }
@@ -34,7 +34,7 @@ markers = [
 filterwarnings = ["ignore::DeprecationWarning:streamlit.*"]
 
 [tool.coverage.run]
-source = ["desk"]
+source = ["desk", "bench"]
 branch = true
 
 [tool.coverage.report]

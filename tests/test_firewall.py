@@ -129,7 +129,7 @@ def test_rejected_items_never_become_evidence(result):
 
 
 def test_invisible_characters_are_blocked():
-    assert injection.scan("Results were good.​‮yub gnorts")
+    assert injection.scan("Results were good.\u200b\u202eyub gnorts")
 
 
 def test_soft_signal_alone_is_not_blocked():
@@ -185,7 +185,7 @@ def test_directive_cues_explain_themselves():
 
 
 def test_strip_hidden_removes_invisible_characters():
-    assert injection.strip_hidden("a​b <!-- x -->") == "ab"
+    assert injection.strip_hidden("a\u200bb <!-- x -->") == "ab"
 
 
 def test_material_terms_cover_inflections_and_hindi():
@@ -199,3 +199,13 @@ def test_unattributed_wire_story_is_not_verified(ds):
     doc = Document(doc_id="W1", date=str(ds.as_of.date()), kind="news", source="Wire", source_type="wire",
                    title="t", text="A12 plans a new plant, sources say.", company_id="A12")
     assert screen(doc, ds).verdict == "unverified"
+
+
+@pytest.mark.parametrize("unit", ["\n", "a ", "1a", "QUFB", "аa", "a.", "निर्देश ", "#\n", "<system>", "x=y("])
+def test_scanner_stays_fast_on_long_adversarial_input(unit):
+    import time
+    text = unit * (20_000 // len(unit))
+    injection._scan.cache_clear()
+    start = time.perf_counter()
+    injection.scan(text)
+    assert time.perf_counter() - start < 1.0  # was 3 s before bounding the quantifiers

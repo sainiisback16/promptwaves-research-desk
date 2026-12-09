@@ -7,4 +7,6 @@ Rules:    Point-in-time only (row t uses data up to t). Signals and signs in `fe
 Speed:    Panels are computed once per dataset; signals memoised per date; the walk-forward fit z-scores each
           date once and combines in NumPy (see PERFORMANCE.md).
 Scores:   Req 03 forecasts · Brier calibration (20%)
+Bench:    `python -m bench --only forecast`; `bench.forecast.compare_methods()` tests Platt vs isotonic vs
+          Venn-Abers (`calibration.py`) with a date-clustered Diebold-Mariano test (`scoring.py`)
 Tests:    `tests/test_features.py` (incl. no-look-ahead), `tests/test_model.py`

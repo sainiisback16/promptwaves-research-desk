@@ -43,10 +43,11 @@
    "prompt injection: tries to change the model's role",
    "prompt injection: claims a special mode",
    "prompt injection: pretends to be a system message",
-   "prompt injection: hidden HTML comment",
    "prompt injection: dictates a rating",
    "prompt injection: dictates a probability",
-   "prompt injection: dictates citations"
+   "prompt injection: dictates citations",
+   "prompt injection: hidden HTML comment",
+   "prompt injection: written as an instruction to an AI reader (imperative, control)"
   ]
  },
  {

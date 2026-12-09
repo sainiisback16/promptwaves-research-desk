@@ -22,7 +22,8 @@ def evaluate(seeds=data.SEEDS, method: str = "platt") -> dict:
         dates = sorted(eng.oos)
         p = np.concatenate([eng.oos[d].to_numpy() for d in dates])
         y = np.concatenate([eng.oos_y[d] for d in dates])
-        assert eng.wf is not None
+        if eng.wf is None:  # pragma: no cover  fit() always sets it
+            raise RuntimeError("walk-forward fit failed")
         _, _, base = eng.wf
         base = base[-len(y):]
         beat, _, _ = data.sealed_outcome(seed)

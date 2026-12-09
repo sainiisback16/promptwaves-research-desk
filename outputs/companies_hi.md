@@ -12,8 +12,11 @@
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0012]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0001]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0016]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0012]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 3 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -23,7 +26,6 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0016] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T14`, 06 May 2025)
 - [F0013] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T13`, 06 Feb 2025)
 - [F0012] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A01-T13`, 06 Feb 2025)
-- [F0001] "A01, strong price trend vs the market over 6 months: value \+0.0659, pushing the score up (\+0.048)." (Quant engine, from prices.csv, `CALC-A01-mom_6m`, 13 Jun 2025)
 
 
 ### A02 (Realty): हल्का सकारात्मक झुकाव
@@ -39,8 +41,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A02, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0019]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0017]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0032]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0017] [F0019]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0025]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -67,8 +73,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058). [F0033]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0033]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0048]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0035] [F0033]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0048]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -79,6 +89,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0044] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T13`, 08 Jan 2025)
 - [F0047] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A03-T14`, 07 Apr 2025)
 - [F0033] "A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A03-mom_6m`, 13 Jun 2025)
+- [F0035] "A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A03-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A04 (FMCG): नकारात्मक झुकाव
@@ -94,7 +105,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A04, strong price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154). [F0049]
 
 **सावधानी के कारण**
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0065]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0065]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- केवल ख़बरें इसे नहीं पलट सकतीं: नियम के अनुसार ख़बरें अनुमान को अधिकतम 5 अंक ही बदल सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -120,8 +135,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A05, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0242, pushing the score down (-0.270). [F0070]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0066]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0081]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0066] [F0070]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0077]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन कमज़ोर हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 **हमने क्या नज़रअंदाज़ किया, और क्यों**
 - `RSS-202`: रोका गया (छिपे निर्देश मिले): prompt injection: asks the model to ignore its instructions
@@ -150,8 +169,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0082]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0097]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0082] [F0084]
+- Counter-point: A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -177,8 +200,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043). [F0099]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0098]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0114]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0101] [F0098]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0114]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -189,6 +216,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0110] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A07-T13`, 27 Jan 2025)
 - [F0098] "A07, strong price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012)." (Quant engine, from prices.csv, `CALC-A07-mom_6m`, 13 Jun 2025)
 - [F0099] "A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043)." (Quant engine, from prices.csv, `CALC-A07-mom_3m`, 13 Jun 2025)
+- [F0101] "A07, how close it trades to its 52-week high: value \+0.9086, pushing the score up (\+0.152)." (Quant engine, from prices.csv, `CALC-A07-near_high`, 13 Jun 2025)
 
 
 ### A08 (Metals): हल्का नकारात्मक झुकाव
@@ -204,8 +232,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072). [F0115]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0115]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0130]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0119] [F0115]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0130]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -216,6 +248,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0127] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T13`, 03 Jan 2025)
 - [F0123] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A08-T12`, 08 Oct 2024)
 - [F0115] "A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A08-mom_6m`, 13 Jun 2025)
+- [F0119] "A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244)." (Quant engine, from prices.csv, `CALC-A08-idio_vol`, 13 Jun 2025)
 
 
 ### A09 (Banking): कोई साफ़ बढ़त नहीं
@@ -231,8 +264,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041). [F0131]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0131]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0146]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0133] [F0131]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0146]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (छोटा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -243,6 +280,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0143] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T14`, 12 Mar 2025)
 - [F0142] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A09-T14`, 12 Mar 2025)
 - [F0131] "A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A09-mom_6m`, 13 Jun 2025)
+- [F0133] "A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150)." (Quant engine, from prices.csv, `CALC-A09-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A10 (Realty): हल्का सकारात्मक झुकाव
@@ -258,8 +296,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0147]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0162]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0147] [F0149]
+- Counter-point: A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -286,7 +328,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A11, strong price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089). [F0163]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0178]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0178]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- केवल ख़बरें इसे नहीं पलट सकतीं: नियम के अनुसार ख़बरें अनुमान को अधिकतम 5 अंक ही बदल सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -312,7 +358,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A12, strong price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006). [F0179]
 
 **सावधानी के कारण**
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0193]
+- Counter-point: A12 said it has won an order worth Rs 850 crore from a state utility, to be executed over 18 months. [F0193]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 **हाल की पुष्ट ख़बरों** ने हमारा अनुमान +2 प्रतिशत अंक बदला (केवल क्वांट मॉडल: 45%)। [F0192] [F0193]
 
@@ -340,8 +390,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0205]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0194]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0210]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0196] [F0194]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0210]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -352,6 +406,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0206] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A13-T13`, 17 Jan 2025)
 - [F0209] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T14`, 16 Apr 2025)
 - [F0205] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T13`, 17 Jan 2025)
+- [F0196] "A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A13-sector_mom_1m`, 13 Jun 2025)
 - [F0194] "A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A13-mom_6m`, 13 Jun 2025)
 
 
@@ -367,8 +422,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0211]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0225]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0211] [F0213]
+- Counter-point: A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -394,8 +453,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A15, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0228]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0226]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0241]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0226] [F0228]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0241]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -422,8 +485,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A16, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0244]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0242]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0258]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0242] [F0244]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0258]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन मज़बूत हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -450,8 +517,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A17, the latest earnings surprise (markets under-react to earnings at first): value -2.3179, pushing the score down (-0.278). [F0264]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0259]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0274]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0259] [F0264]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0273]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -478,8 +549,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0283]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0275]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0292]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0278] [F0275]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0292]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -490,6 +565,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0287] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A18-T13`, 27 Dec 2024)
 - [F0291] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T14`, 26 Mar 2025)
 - [F0283] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T12`, 01 Oct 2024)
+- [F0278] "A18, how close it trades to its 52-week high: value \+0.7834, pushing the score up (\+0.016)." (Quant engine, from prices.csv, `CALC-A18-near_high`, 13 Jun 2025)
 - [F0275] "A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028)." (Quant engine, from prices.csv, `CALC-A18-mom_6m`, 13 Jun 2025)
 
 
@@ -505,8 +581,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0293]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0308]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0293] [F0298]
+- Counter-point: A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -532,8 +612,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019). [F0309]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0309]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0325]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0312] [F0309]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0325]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -544,6 +628,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0321] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A20-T13`, 06 Feb 2025)
 - [F0324] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A20-T14`, 06 May 2025)
 - [F0309] "A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019)." (Quant engine, from prices.csv, `CALC-A20-mom_6m`, 13 Jun 2025)
+- [F0312] "A20, how close it trades to its 52-week high: value \+0.8601, pushing the score up (\+0.099)." (Quant engine, from prices.csv, `CALC-A20-near_high`, 13 Jun 2025)
 
 
 ### A21 (IT): हल्का सकारात्मक झुकाव
@@ -559,7 +644,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A21, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0213, pushing the score down (-0.139). [F0330]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0341]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0337]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- 3 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -585,8 +674,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0350]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0342]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0358]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0343] [F0342]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0358]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -597,6 +690,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0355] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A22-T14`, 04 Mar 2025)
 - [F0354] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T14`, 04 Mar 2025)
 - [F0350] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T13`, 05 Dec 2024)
+- [F0343] "A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083)." (Quant engine, from prices.csv, `CALC-A22-mom_3m`, 13 Jun 2025)
 - [F0342] "A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036)." (Quant engine, from prices.csv, `CALC-A22-mom_6m`, 13 Jun 2025)
 
 
@@ -613,8 +707,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A23, price trend vs the market over 3 months: value -0.1033, pushing the score down (-0.054). [F0360]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0359]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0374]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0359] [F0360]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0374]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 **हमने क्या नज़रअंदाज़ किया, और क्यों**
 - `SOC-101`: नज़रअंदाज़ किया: material claim (fraud, raided) with no exchange filing or regulator confirmation
@@ -645,8 +743,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0375]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0390]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0375] [F0377]
+- Counter-point: A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 3 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -673,8 +775,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011). [F0391]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0391]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0406]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0392] [F0391]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0406]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -685,6 +791,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0402] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T13`, 01 Jan 2025)
 - [F0405] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A25-T14`, 31 Mar 2025)
 - [F0391] "A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011)." (Quant engine, from prices.csv, `CALC-A25-mom_6m`, 13 Jun 2025)
+- [F0392] "A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103)." (Quant engine, from prices.csv, `CALC-A25-mom_3m`, 13 Jun 2025)
 
 
 ### A26 (Realty): हल्का नकारात्मक झुकाव
@@ -700,7 +807,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A26, price trend vs the market over 3 months: value -0.0271, pushing the score down (-0.014). [F0408]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0422]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0422]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 3 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -726,7 +837,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A27, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0201, pushing the score down (-0.086). [F0427]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0438]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0434]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- 3 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -752,8 +867,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253). [F0441]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0439]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0453]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0440] [F0439]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0453]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -764,6 +883,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0450] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T14`, 28 Feb 2025)
 - [F0439] "A28, strong price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029)." (Quant engine, from prices.csv, `CALC-A28-mom_6m`, 13 Jun 2025)
 - [F0441] "A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253)." (Quant engine, from prices.csv, `CALC-A28-sector_mom_1m`, 13 Jun 2025)
+- [F0440] "A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042)." (Quant engine, from prices.csv, `CALC-A28-mom_3m`, 13 Jun 2025)
 
 
 ### A29 (IT): हल्का सकारात्मक झुकाव
@@ -778,8 +898,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0454]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0469]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0454] [F0459]
+- Counter-point: A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -805,7 +929,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0482]
 
 **सावधानी के कारण**
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0487]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0487]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- केवल ख़बरें इसे नहीं पलट सकतीं: नियम के अनुसार ख़बरें अनुमान को अधिकतम 5 अंक ही बदल सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -831,8 +959,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A31, price trend vs the market over 3 months: value -0.0908, pushing the score down (-0.048). [F0489]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0488]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0503]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0488] [F0489]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0503]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 3 महीनों में बाज़ार की तुलना में कीमत का रुझान मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 **हमने क्या नज़रअंदाज़ किया, और क्यों**
 - `SOC-300`: नज़रअंदाज़ किया: coordinated posting: near-identical messages from several new accounts within hours
@@ -866,7 +998,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A32, price trend vs the market over 3 months: value -0.1714, pushing the score down (-0.090). [F0505]
 
 **सावधानी के कारण**
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0518]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0518]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- 3 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -892,8 +1028,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A33, the latest earnings surprise (markets under-react to earnings at first): value -0.8816, pushing the score down (-0.105). [F0524]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0519]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0534]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0519] [F0523]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0534]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -920,8 +1060,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0537]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0535]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0550]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0536] [F0535]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0550]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -932,6 +1076,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0546] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A34-T13`, 30 Dec 2024)
 - [F0535] "A34, strong price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A34-mom_6m`, 13 Jun 2025)
 - [F0537] "A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A34-sector_mom_1m`, 13 Jun 2025)
+- [F0536] "A34, price trend vs the market over 3 months: value \+0.1892, pushing the score up (\+0.198)." (Quant engine, from prices.csv, `CALC-A34-mom_3m`, 13 Jun 2025)
 
 
 ### A35 (Auto): हल्का नकारात्मक झुकाव
@@ -947,8 +1092,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116). [F0552]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0551]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0567]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0553] [F0551]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0567]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -959,6 +1108,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0567] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A35-T15`, 04 Jun 2025)
 - [F0551] "A35, strong price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082)." (Quant engine, from prices.csv, `CALC-A35-mom_6m`, 13 Jun 2025)
 - [F0552] "A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116)." (Quant engine, from prices.csv, `CALC-A35-mom_3m`, 13 Jun 2025)
+- [F0553] "A35, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A35-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A36 (FMCG): नकारात्मक झुकाव
@@ -974,7 +1124,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A36, strong price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069). [F0568]
 
 **सावधानी के कारण**
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0584]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0584]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- केवल ख़बरें इसे नहीं पलट सकतीं: नियम के अनुसार ख़बरें अनुमान को अधिकतम 5 अंक ही बदल सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1000,8 +1154,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024). [F0585]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0585]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0601]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0587] [F0585]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0601]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -1012,6 +1170,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0596] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A37-T13`, 06 Feb 2025)
 - [F0600] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A37-T14`, 06 May 2025)
 - [F0585] "A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-A37-mom_6m`, 13 Jun 2025)
+- [F0587] "A37, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A37-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A38 (Pharma): हल्का नकारात्मक झुकाव
@@ -1027,7 +1186,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A38, strong price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062). [F0602]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0617]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0617]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- 3 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1052,8 +1215,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0618]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0633]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0618] [F0620]
+- Counter-point: A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) कमज़ोर हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -1079,7 +1246,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A40, price trend vs the market over 3 months: value -0.2301, pushing the score down (-0.120). [F0635]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0649]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0649]
+
+**यह राय क्या बदल सकता है**
+- कोई एक संकेत अकेले इसे नहीं पलट सकता; कई संकेतों को एक साथ बदलना होगा।
+- 3 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 **हमने क्या नज़रअंदाज़ किया, और क्यों**
 - `RSS-201`: नज़रअंदाज़ किया: material claim (acquired) with no exchange filing or regulator confirmation
@@ -1108,8 +1279,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032). [F0650]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0650]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0666]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0651] [F0650]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0666]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -1120,6 +1295,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0663] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A41-T13`, 29 Jan 2025)
 - [F0662] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A41-T13`, 29 Jan 2025)
 - [F0650] "A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032)." (Quant engine, from prices.csv, `CALC-A41-mom_6m`, 13 Jun 2025)
+- [F0651] "A41, price trend vs the market over 3 months: value \+0.0615, pushing the score up (\+0.064)." (Quant engine, from prices.csv, `CALC-A41-mom_3m`, 13 Jun 2025)
 
 
 ### A42 (Realty): कोई साफ़ बढ़त नहीं
@@ -1135,8 +1311,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006). [F0667]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0667]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0683]
+- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0670] [F0667]
+- Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0675]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) कमज़ोर हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट बुरी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -1147,6 +1327,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0683] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T14`, 30 Apr 2025)
 - [F0675] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A42-T12`, 05 Nov 2024)
 - [F0667] "A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A42-mom_6m`, 13 Jun 2025)
+- [F0670] "A42, how close it trades to its 52-week high: value \+0.7989, pushing the score up (\+0.033)." (Quant engine, from prices.csv, `CALC-A42-near_high`, 13 Jun 2025)
 
 
 ### A43 (Auto): हल्का नकारात्मक झुकाव
@@ -1162,8 +1343,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070). [F0684]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0684]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0699]
+- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0686] [F0684]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0699]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1174,6 +1359,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0696] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T14`, 17 Mar 2025)
 - [F0692] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A43-T13`, 18 Dec 2024)
 - [F0684] "A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070)." (Quant engine, from prices.csv, `CALC-A43-mom_6m`, 13 Jun 2025)
+- [F0686] "A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A43-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A44 (FMCG): हल्का नकारात्मक झुकाव
@@ -1189,7 +1375,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A44, strong price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164). [F0700]
 
 **सावधानी के कारण**
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0715]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0715]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 3 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1214,8 +1404,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - इस पक्ष में कोई ठोस बात नहीं।
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0716]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0730]
+- इस पक्ष में कोई ठोस बात नहीं।
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और उसके सेक्टर का हाल का प्रदर्शन कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1224,7 +1417,6 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0730] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T14`, 27 Mar 2025)
 - [F0727] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T13`, 30 Dec 2024)
-- [F0716] "A45, strong price trend vs the market over 6 months: value \+0.3091, pushing the score up (\+0.225)." (Quant engine, from prices.csv, `CALC-A45-mom_6m`, 13 Jun 2025)
 
 
 ### A46 (Pharma): हल्का नकारात्मक झुकाव
@@ -1240,8 +1432,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0743]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0731]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0748]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0735] [F0731]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0748]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले नतीजों का सरप्राइज़ (बाज़ार पहले कम प्रतिक्रिया देता है) मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1252,6 +1448,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0744] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A46-T14`, 10 Mar 2025)
 - [F0747] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T15`, 05 Jun 2025)
 - [F0743] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T14`, 10 Mar 2025)
+- [F0735] "A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174)." (Quant engine, from prices.csv, `CALC-A46-idio_vol`, 13 Jun 2025)
 - [F0731] "A46, strong price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080)." (Quant engine, from prices.csv, `CALC-A46-mom_6m`, 13 Jun 2025)
 
 
@@ -1268,8 +1465,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021). [F0749]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0749]
-- Only 10 documented facts support this view; past performance and earnings patterns can break. [F0764]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0750] [F0749]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0764]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर अपने 52-हफ़्ते के उच्चतम स्तर के कितना पास है मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1280,6 +1481,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0761] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T14`, 18 Mar 2025)
 - [F0760] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A47-T14`, 18 Mar 2025)
 - [F0749] "A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021)." (Quant engine, from prices.csv, `CALC-A47-mom_6m`, 13 Jun 2025)
+- [F0750] "A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010)." (Quant engine, from prices.csv, `CALC-A47-mom_3m`, 13 Jun 2025)
 
 
 ### A48 (Metals): हल्का सकारात्मक झुकाव
@@ -1294,8 +1496,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0765]
-- Only 9 documented facts support this view; past performance and earnings patterns can break. [F0779]
+- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0765] [F0767]
+- Counter-point: A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान कमज़ोर हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट बुरी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1321,8 +1527,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026). [F0780]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0780]
-- Only 12 documented facts support this view; past performance and earnings patterns can break. [F0797]
+- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0781] [F0780]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0797]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और शेयर कितना उछलता-गिरता है (ज़्यादा उतार-चढ़ाव वाले अक्सर पीछे रहते हैं) मज़बूत हो जाए (मध्यम बदलाव), तो झुकाव पलट जाएगा।
+- एक दिन की पुष्ट अच्छी ख़बर भी इसे पलट सकती है।
 
 <!-- sources -->
 **स्रोत**
@@ -1333,6 +1543,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0797] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A49-T15`, 03 Jun 2025)
 - [F0788] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A49-T13`, 09 Dec 2024)
 - [F0780] "A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-A49-mom_6m`, 13 Jun 2025)
+- [F0781] "A49, price trend vs the market over 3 months: value \+0.0509, pushing the score up (\+0.053)." (Quant engine, from prices.csv, `CALC-A49-mom_3m`, 13 Jun 2025)
 
 
 ### A50 (Realty): हल्का नकारात्मक झुकाव
@@ -1348,8 +1559,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147). [F0798]
 
 **सावधानी के कारण**
-- The signals mostly cancel out, so this is a weak lean, not a call. [F0798]
-- Only 11 documented facts support this view; past performance and earnings patterns can break. [F0814]
+- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0802] [F0798]
+- Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0814]
+
+**यह राय क्या बदल सकता है**
+- अगर बाक़ी सब वैसा ही रहे और पिछले 6 महीनों में बाज़ार की तुलना में कीमत का रुझान मज़बूत हो जाए (बड़ा बदलाव), तो झुकाव पलट जाएगा।
+- 2 दिन की पुष्ट अच्छी ख़बरें भी इसे पलट सकती हैं।
 
 <!-- sources -->
 **स्रोत**
@@ -1360,6 +1575,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 - [F0811] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A50-T13`, 27 Jan 2025)
 - [F0810] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A50-T13`, 27 Jan 2025)
 - [F0798] "A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147)." (Quant engine, from prices.csv, `CALC-A50-mom_6m`, 13 Jun 2025)
+- [F0802] "A50, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.248)." (Quant engine, from prices.csv, `CALC-A50-idio_vol`, 13 Jun 2025)
 
 ---
 *Educational research only, not investment advice. Probabilities are estimates and can be wrong; past patterns do not guarantee future returns. All trades shown are paper trades on an anonymised historical dataset. Do your own research and consider speaking to a SEBI-registered adviser before investing real money.

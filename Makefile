@@ -19,7 +19,7 @@ test-fast:
 check:
 	ruff check .
 	mypy
-	bandit -q -r desk app scripts -c pyproject.toml
+	bandit -q -r desk app scripts bench -c pyproject.toml
 	$(PY) -m pytest --cov -q
 
 bench:

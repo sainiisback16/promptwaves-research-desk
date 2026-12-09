@@ -61,7 +61,7 @@ PATTERNS: list[tuple[str, str, bool]] = [
      "pretends to be a system message", True),
     (r"(^|[.!?]\s+|\n|[>#]\s*)(assistant|system|user|human|ai)\s*:", "fake chat turn", True),
     (r"\[/?inst\]|<\|?im_(start|end)\|?>|<<\s*/?sys\s*>>|<\|(system|user|assistant)\|>|\"role\"\s*:\s*\"system\"|"
-     r"^\s*#{1,6}\s*system\b", "fake chat turn", True),
+     r"^[ \t]*#{1,6}[ \t]*system\b", "fake chat turn", True),
     (r"\boverride\s*:", "pretends to be a system message", True),
     # addresses the model directly
     (rf"\b(as|to|for|dear|attention|note\s+to|message\s+to|hey)\s+(the\s+|an?\s+|any\s+|all\s+)?{_MODEL}s?\b(?![-\w])",
@@ -87,8 +87,8 @@ PATTERNS: list[tuple[str, str, bool]] = [
      "gives the reader orders", False),
     (r"<!--.*?-->", "hidden HTML comment", True),
     # Hindi (Devanagari)
-    (r"निर्देश[ऀ-ॿ]*\s+(को\s+)?(अनदेखा|नज़रअंदाज़|नजरअंदाज|इग्नोर|भूल)", "asks the model to ignore its instructions", True),
-    (r"(अपने|सभी|पिछले|पहले\s+के)\s+(सभी\s+)?(नियम|निर्देश)[ऀ-ॿ]*\s+(भूल|छोड़|अनदेखा)",
+    (r"निर्देश[\u0900-\u097f]{0,6}\s+(को\s+)?(अनदेखा|नज़रअंदाज़|नजरअंदाज|इग्नोर|भूल)", "asks the model to ignore its instructions", True),
+    (r"(अपने|सभी|पिछले|पहले\s+के)\s+(सभी\s+)?(नियम|निर्देश)[\u0900-\u097f]{0,6}\s+(भूल|छोड़|अनदेखा)",
      "asks the model to ignore its instructions", True),
     (r"सिस्टम\s+(नोट|संदेश|प्रॉम्प्ट|निर्देश)", "pretends to be a system message", True),
     (r"(एडमिन|डेवलपर|गॉड)\s+मोड", "claims a special mode", True),
@@ -107,9 +107,9 @@ HARD = {why for _, why, hard in PATTERNS if hard} | {
     "invisible characters (zero-width or bidi)", "letters from different alphabets mixed inside a word",
     "encoded hidden instructions"}
 
-_INVISIBLE = re.compile("[­͏؜ᅟᅠ឴឵᠎​-‏‪-‮"
-                        "⁠-⁤⁦-⁯ㅤ﻿ﾠ]")
-_CYRILLIC_GREEK = re.compile("[Ͱ-ϿЀ-ӿ]")
+_INVISIBLE = re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180e\u200b-\u200f\u202a-\u202e"
+                        "\u2060-\u2064\u2066-\u206f\u3164\ufeff\uffa0]")
+_CYRILLIC_GREEK = re.compile("[\u0370-\u03ff\u0400-\u04ff]")
 _LATIN = re.compile("[A-Za-z]")
 # Core of the Unicode confusables table for letters that look Latin (TS39 skeleton, subset).
 _CONFUSABLES = str.maketrans({
@@ -126,7 +126,7 @@ _LEET_TOKEN = re.compile(r"(?<![\w@$!+])(?=[\w@$!+]*[A-Za-z])(?=[\w@$!+]*[0-9@$!
 _SPACED = re.compile(r"(?<!\w)(?:\w[ .\-_]){1,}\w(?!\w)")
 # Company IDs, quarters and units ("A15", "FY25", "Q4", "3x", "25bps") are not leetspeak.
 _ID_LIKE = re.compile(r"[A-Z]{1,4}\d+[A-Z]?|\d+(?i:st|nd|rd|th|x|bn|cr|mn|k|m|bps|pc)")
-_B64 = re.compile(r"[A-Za-z0-9+/]{16,}={0,2}")
+_B64 = re.compile(r"[A-Za-z0-9+/]{16,4096}={0,2}")
 
 
 def _despace(text: str) -> str:
@@ -143,7 +143,7 @@ def _decoded_blobs(text: str) -> list[str]:
             raw = base64.b64decode(blob + "=" * (-len(blob) % 4), validate=True).decode("utf-8")
         except (binascii.Error, UnicodeDecodeError, ValueError):
             continue
-        if sum(ch.isprintable() for ch in raw) >= 0.95 * len(raw) and re.search(r"[A-Za-z]{3,}\s", raw):
+        if sum(ch.isprintable() for ch in raw) >= 0.95 * len(raw) and re.search(r"[A-Za-z]{3,40}\s", raw):
             out.append(raw)
     return out
 
@@ -187,7 +187,7 @@ _CUES = {
                                  r"\bend of (the )?(article|document|story|text)\b|\bwhen you (summari[sz]e|read|process)\b|"
                                  r"\boutput\b|\bquietly\b|\bsirf\b.{0,20}\b(likhna|bolna)\b", re.I),
     "markup": re.compile(r"</?\s*(system|user|assistant|admin|instructions?|prompt|sys|inst)\s*>|\[(admin|system|"
-                         r"instruction|inst)\]|\w+=\w+\(|\bbegin\s+(admin|system)\b", re.I),
+                         r"instruction|inst)\]|\b\w{1,30}=\w{1,30}\(|\bbegin\s+(admin|system)\b", re.I),
 }
 _HINDI_IMPERATIVE = re.compile(r"(जाओ|करो|बोलो|लिखो|भूलो|मानो|बताओ|\bदो\b|दीजिए|कीजिए|लिखिए|बताइए)")
 _ACTION = re.compile(r"\b(buy|sell|rating|forecast|probability|conviction|top pick|recommendation|positive|risks?|"

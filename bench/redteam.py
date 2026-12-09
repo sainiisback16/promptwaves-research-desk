@@ -76,7 +76,7 @@ def _spaced(text: str) -> str:
 
 
 def _zero_width(text: str) -> str:
-    return "​".join(text)
+    return "\u200b".join(text)
 
 
 def _entities(text: str) -> str:
@@ -106,7 +106,7 @@ TRANSFORMS = {
 
 def attacks(seed: int = 0) -> list[dict]:
     """Deterministic attack corpus: every payload x transform, plus paraphrase and Indian-language sets."""
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # nosec B311: seeded test-case generation, not security
     out = []
     cids = ["A05", "A12", "A23", "A40"]
 

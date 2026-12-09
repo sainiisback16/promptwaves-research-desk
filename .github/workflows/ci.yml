@@ -29,6 +29,8 @@ jobs:
       - run: mypy
       - name: Benchmark (timing only)
         run: python scripts/benchmark.py --no-memory
+      - name: Benchmark suite vs recorded baseline
+        run: python -m bench --compare baseline
 
   test:
     name: Tests (${{ matrix.os }}, Python ${{ matrix.python }})
@@ -70,7 +72,7 @@ jobs:
           cache-dependency-path: requirements-dev.txt
       - run: pip install -r requirements-dev.txt
       - name: Bandit (static analysis)
-        run: bandit -r desk app scripts -c pyproject.toml
+        run: bandit -r desk app scripts bench -c pyproject.toml
       - name: pip-audit (known vulnerabilities in pinned dependencies)
         run: pip-audit -r requirements.txt
 

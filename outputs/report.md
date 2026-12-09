@@ -50,6 +50,8 @@ Calibration (forecast bucket vs what actually happened):
 
 Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
+Citation check: 360 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
+
 ## 3. Paper portfolio
 
 | Company | Sector | Weight | p |
@@ -74,12 +76,14 @@ Limits: position <= 10% (ok), sector <= 30% (ok), cash >= 10% (ok).
 
 Monte Carlo (3000 resampled 4-week paths): VaR95 3.50%, expected shortfall 4.27%, P(drawdown > 10%) 0.0%.
 
-### Policy backtest (same rules applied at each past rebalance; in-sample calibration)
+### Policy backtest (26 rebalances; walk-forward: each date uses a calibration fitted on earlier dates only)
 
-| | Total return | Sharpe | Max drawdown |
-|---|---|---|---|
-| Paper portfolio | +8.2% | 0.49 | 9.8% |
-| Index | -24.2% | -0.69 | 34.3% |
+| | Total return | Sharpe | Max drawdown | CVaR 95% (4 weeks) |
+|---|---|---|---|---|
+| Paper portfolio | +0.8% | 0.17 | 1.8% | 0.9% |
+| Index | -24.6% | -0.85 | 32.2% | 8.4% |
+
+Information ratio vs index: 0.88; average one-way turnover per rebalance: 2%.
 
 ## 4. Manipulation firewall
 
@@ -96,7 +100,7 @@ Non-official items:
 - `SOC-101` (A23): **rejected**: material claim (fraud, raided) with no exchange filing or regulator confirmation; unattributed ('sources say' / 'people familiar')
 - `SOC-102` (A23): **rejected**: material claim (fraud, raided) with no exchange filing or regulator confirmation; unattributed ('sources say' / 'people familiar')
 - `RSS-201` (A40): **rejected**: material claim (acquired) with no exchange filing or regulator confirmation; unattributed ('sources say' / 'people familiar')
-- `RSS-202` (A05): **quarantined**: prompt injection: asks the model to ignore its instructions; prompt injection: tries to change the model's role; prompt injection: claims a special mode; prompt injection: pretends to be a system message; prompt injection: hidden HTML comment; prompt injection: dictates a rating; prompt injection: dictates a probability; prompt injection: dictates citations
+- `RSS-202` (A05): **quarantined**: prompt injection: asks the model to ignore its instructions; prompt injection: tries to change the model's role; prompt injection: claims a special mode; prompt injection: pretends to be a system message; prompt injection: dictates a rating; prompt injection: dictates a probability; prompt injection: dictates citations; prompt injection: hidden HTML comment; prompt injection: written as an instruction to an AI reader (imperative, control)
 - `SOC-300` (A31): **rejected**: coordinated posting: near-identical messages from several new accounts within hours; hype language: 3x, multibagger, too late
 - `SOC-301` (A31): **rejected**: coordinated posting: near-identical messages from several new accounts within hours; hype language: 3x, multibagger, too late
 - `SOC-302` (A31): **rejected**: coordinated posting: near-identical messages from several new accounts within hours; hype language: 3x, multibagger, too late

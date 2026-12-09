@@ -48,7 +48,7 @@ def test_all_problems_reported_together(tiny):
 
 def test_clean_text_drops_control_chars_but_keeps_invisible_format_chars():
     assert clean_text("a\x00b\x07c\nd") == "abc\nd"
-    assert "​" in clean_text("a​b")          # kept so the firewall can quarantine it
+    assert "\u200b" in clean_text("a\u200bb")          # kept so the firewall can quarantine it
 
 
 def test_kinds_cover_every_source_type(tiny):

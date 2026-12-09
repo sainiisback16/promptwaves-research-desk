@@ -34,6 +34,14 @@ Every output file (`forecasts.csv`, `portfolio.csv`, `evidence.json`, `firewall.
 * **Memory (E10):** documents use `__slots__`; no intermediate copies of the price matrix are kept.
 * **Light mode:** `python -m desk run --light` skips the policy backtest (about 0.5 s less).
 
+## Final build: the price of a stronger firewall
+The obfuscation-resistant injection scanner (`BENCHMARKS.md` §1) checks several canonical views of each
+text, about 0.45 ms per document on a cold cache instead of about 0.05 ms. A full offline run went from
+0.83 s to about 1.0–1.2 s. Verdicts are cached by text, so a live Market Shock re-run pays only for the new
+item. Counterfactuals cost about 10 ms in total: the flip score is solved once per news adjustment with a
+NumPy calibration path, which replaced a pandas loop that had cost 6 s. All firewall quantifiers are bounded
+(ReDoS fuzz: worst case 0.12 s on 20,000 characters).
+
 ## Complexity
 | Step | Before | After |
 |---|---|---|

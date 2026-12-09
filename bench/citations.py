@@ -134,7 +134,7 @@ FABRICATED = ["Management guided for 40% revenue growth next year.",
 
 
 def adversarial_cases(seed: int = 0) -> list[dict]:
-    rng = random.Random(seed)
+    rng = random.Random(seed)  # nosec B311: seeded test-case generation, not security
     res = Desk(data.visible(7), LLM(None, use_cache=False)).run(policy_backtest=False)
     facts: list[Fact] = [f for f in res.store.facts.values() if len(f.passage) > 30]
     rng.shuffle(facts)
