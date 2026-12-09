@@ -50,7 +50,8 @@ LARGE_TEXT_CSS = ("<style>.stMarkdown p, .stMarkdown li, .stMarkdown td, [data-t
 st.set_page_config(page_title="Signal in the Noise: AI Research Desk", layout="wide")
 C.load_env()
 try:  # Streamlit Cloud secrets -> env (key never shown in the UI or logs)
-    for k in ("GEMINI_API_KEY", "DESK_LLM"):
+    for k in ("GEMINI_API_KEY", "DESK_LLM", "GEMINI_FAST_MODEL", "GEMINI_SMART_MODEL", "DESK_LLM_MAX_CALLS",
+              "DESK_DATA"):
         if k in st.secrets:
             os.environ.setdefault(k, str(st.secrets[k]))
 except (OSError, KeyError, AttributeError, RuntimeError):  # no or unreadable secrets: run offline

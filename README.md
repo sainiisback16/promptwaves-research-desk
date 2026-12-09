@@ -128,7 +128,8 @@ works without the UI: `python -m desk shock --text "..." --source-type regulator
   failure falls back to offline. Answers are cached in `.cache/llm/`; `DESK_LLM_MAX_CALLS` (default 200)
   caps calls per run to stay inside the free tier.
 * Models are configurable: `GEMINI_FAST_MODEL`, `GEMINI_SMART_MODEL`. On Streamlit Cloud, put the key in
-  app secrets. Never commit keys (`.env` is git-ignored).
+  app secrets (step by step: [`docs/DEPLOY.md`](docs/DEPLOY.md)). Check a key and which models it can use
+  with `python -m desk llm-check`; a retired or rate-limited smart model falls back to the fast one. Never commit keys (`.env` is git-ignored).
 
 ## Using the official dataset
 

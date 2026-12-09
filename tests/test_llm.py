@@ -126,3 +126,64 @@ def test_model_names_are_validated(monkeypatch):
 def test_budget_from_env(monkeypatch):
     monkeypatch.setenv("DESK_LLM_MAX_CALLS", "7")
     assert LLM().max_calls == 7
+
+
+@pytest.mark.parametrize("status", [404, 429])
+def test_missing_or_rate_limited_smart_model_falls_back_to_fast(tmp_path, status):
+    fake = FakeProvider([ProviderError("gone", status=status), '{"ok": 1}', '{"ok": 2}'])
+    llm = LLM(fake, cache_dir=tmp_path)
+    smart = llm.smart_model
+    assert llm.json("s", "p", fallback, smart=True) == {"ok": 1}
+    assert [m for m, _, _ in fake.prompts] == [smart, llm.fast_model]
+    assert llm.smart_model == llm.fast_model and llm.fallbacks == 0 and smart in llm.errors[0]
+    assert llm.json("s", "p2", fallback, smart=True) == {"ok": 2}  # no second try on the retired model
+    assert fake.prompts[-1][0] == llm.fast_model
+
+
+def test_other_errors_do_not_downgrade_the_smart_model(tmp_path):
+    llm = LLM(FakeProvider([ProviderError("boom", status=500)]), cache_dir=tmp_path)
+    smart = llm.smart_model
+    assert llm.json("s", "p", fallback, smart=True) == {"from": "fallback"} and llm.smart_model == smart
+
+
+def test_downgrade_respects_the_call_budget(tmp_path):
+    llm = LLM(FakeProvider([ProviderError("gone", status=404)]), cache_dir=tmp_path, max_calls=1)
+    assert llm.json("s", "p", fallback, smart=True) == {"from": "fallback"} and llm.calls == 1
+
+
+def _models_body(*names):
+    return json.dumps({"models": [{"name": f"models/{n}", "supportedGenerationMethods": ["generateContent"]}
+                                  for n in names] + [{"name": "models/embed-x",
+                                                      "supportedGenerationMethods": ["embedContent"]}]}).encode()
+
+
+def test_list_models_uses_header_key_and_keeps_generate_models():
+    seen = {}
+
+    def transport(req, timeout):
+        seen.update(url=req.full_url, headers=dict(req.header_items()))
+        return _models_body("gemini-b-flash", "gemini-a-pro")
+
+    assert GeminiProvider(SECRET, transport=transport).list_models() == ["gemini-a-pro", "gemini-b-flash"]
+    assert SECRET not in seen["url"] and seen["headers"]["X-goog-api-key"] == SECRET
+
+
+def test_llm_check_reports_models_and_test_call(capsys, monkeypatch):
+    from desk.__main__ import cmd_llm_check
+
+    class Fake(FakeProvider):
+        def list_models(self):
+            return [C.GEMINI_FAST_MODEL, "gemini-9-flash-preview", "gemini-9-pro"]
+
+    monkeypatch.delenv("GEMINI_FAST_MODEL", raising=False)
+    monkeypatch.delenv("GEMINI_SMART_MODEL", raising=False)
+    assert cmd_llm_check(Fake(['{"ok": true}'])) == 0
+    out = capsys.readouterr().out
+    assert "NOT AVAILABLE" in out and "gemini-9-pro" in out and "preview" not in out.split("stable flash")[1]
+    assert "test call" in out and out.rstrip().endswith("ok")
+
+
+def test_llm_check_without_a_key(monkeypatch, capsys):
+    from desk.__main__ import cmd_llm_check
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    assert cmd_llm_check() == 2 and "GEMINI_API_KEY" in capsys.readouterr().err

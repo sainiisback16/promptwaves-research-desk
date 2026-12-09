@@ -37,7 +37,16 @@ Transport = Callable[[urllib.request.Request, float], bytes]
 
 
 class ProviderError(RuntimeError):
-    """A provider call failed. Messages never contain secrets."""
+    """A provider call failed. Messages never contain secrets. `status` is the HTTP code, if any."""
+
+    def __init__(self, message: str, status: int | None = None):
+        super().__init__(message)
+        self.status = status
+
+
+# A model that is gone (404) or out of free quota (429) is replaced by the fast model for the rest of the run.
+DOWNGRADE_STATUS = {404, 429}
+GEMINI_MODELS_URL = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
 
 
 class Provider(Protocol):
@@ -92,7 +101,7 @@ class GeminiProvider:
                 if exc.code in RETRY_STATUS and attempt < self._retries:
                     self._sleep(2 ** attempt)
                     continue
-                raise ProviderError(f"Gemini HTTP {exc.code}") from None
+                raise ProviderError(f"Gemini HTTP {exc.code}", status=exc.code) from None
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 if attempt < self._retries:
                     self._sleep(2 ** attempt)
@@ -103,6 +112,24 @@ class GeminiProvider:
             return str(data["candidates"][0]["content"]["parts"][0]["text"])
         except (ValueError, KeyError, IndexError, TypeError):
             raise ProviderError("Gemini returned an unexpected response shape") from None
+
+
+    def list_models(self) -> list[str]:
+        """Model names this key can call with generateContent (the API's own list, so never out of date)."""
+        req = urllib.request.Request(GEMINI_MODELS_URL, method="GET",  # noqa: S310  fixed https URL
+                                     headers={"x-goog-api-key": self._api_key})
+        try:
+            raw = self._transport(req, self._timeout)
+        except urllib.error.HTTPError as exc:
+            raise ProviderError(f"Gemini HTTP {exc.code}", status=exc.code) from None
+        except (urllib.error.URLError, TimeoutError, OSError) as exc:
+            raise ProviderError(f"Gemini network error ({type(exc).__name__})") from None
+        try:
+            models = json.loads(raw).get("models", [])
+            return sorted(str(m["name"]).removeprefix("models/") for m in models
+                          if "generateContent" in m.get("supportedGenerationMethods", []))
+        except (ValueError, KeyError, TypeError, AttributeError):
+            raise ProviderError("Gemini returned an unexpected model list") from None
 
 
 class FakeProvider:
@@ -187,22 +214,36 @@ class LLM:
                     return cached
             except (ValueError, OSError):
                 pass  # corrupt cache entry: ignore and ask again
+        result = self._ask(model, system, prompt)
+        if isinstance(result, ProviderError) and result.status in DOWNGRADE_STATUS and model != self.fast_model:
+            self.errors.append(f"{model}: {result}; using {self.fast_model} for the rest of the run")
+            self.smart_model = model = self.fast_model
+            result = self._ask(model, system, prompt)
+        if isinstance(result, str):
+            return self._fallback(fallback, result)
+        if isinstance(result, ProviderError):
+            return self._fallback(fallback, str(result))
+        if self.use_cache:
+            path = self._cache_path(model, system, prompt)
+            self.cache_dir.mkdir(parents=True, exist_ok=True)
+            path.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+        return result
+
+    def _ask(self, model: str, system: str, prompt: str) -> dict | ProviderError | str:
+        """One budgeted call: the parsed reply, the provider's error, or a reason string."""
+        if self.provider is None:
+            return "offline"
         if self.calls >= self.max_calls:
-            return self._fallback(fallback, "call budget reached")
+            return "call budget reached"
         self.calls += 1
         try:
             text = self.provider.complete(model, system, prompt)
         except ProviderError as exc:
-            return self._fallback(fallback, str(exc))
+            return exc
         except Exception as exc:  # noqa: BLE001  any provider bug must not break the desk
-            return self._fallback(fallback, f"provider error ({type(exc).__name__})")
+            return f"provider error ({type(exc).__name__})"
         result = parse_json_reply(text)
-        if result is None:
-            return self._fallback(fallback, "invalid or oversized JSON reply")
-        if self.use_cache:
-            self.cache_dir.mkdir(parents=True, exist_ok=True)
-            path.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
-        return result
+        return result if result is not None else "invalid or oversized JSON reply"
 
 
 def parse_json_reply(text: object) -> dict | None:

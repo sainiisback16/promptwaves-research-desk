@@ -4,6 +4,7 @@
     python -m desk card     A12 [--lang en|hi] [--level simple|detailed] [--format text|json]
     python -m desk glossary [--lang en|hi]
     python -m desk shock    --text "..." --source-type social [--company A12] [--source NAME] [--format json]
+    python -m desk llm-check   (needs GEMINI_API_KEY: lists usable models and makes one tiny call)
 """
 from __future__ import annotations
 
@@ -46,7 +47,44 @@ def _parser() -> argparse.ArgumentParser:
     sh.add_argument("--company", default="")
     sh.add_argument("--source", default="cli")
     sh.add_argument("--format", default="text", choices=["text", "json"])
+    sub.add_parser("llm-check", help="check the Gemini key and which configured models it can use")
     return ap
+
+
+_SKIP = ("preview", "exp", "tts", "image", "audio", "live", "embedding", "thinking", "learnlm", "gemma")
+
+
+def cmd_llm_check(provider=None) -> int:
+    """Ask the API itself which models exist (docs and defaults go stale); never prints the key."""
+    from desk.agents.llm import LLM, GeminiProvider, ProviderError
+    key = os.getenv("GEMINI_API_KEY", "").strip()
+    if provider is None and not key:
+        print("error: GEMINI_API_KEY is not set (put it in .env or the environment; never in code)", file=sys.stderr)
+        return 2
+    provider = provider or GeminiProvider(key)
+    llm = LLM(provider, use_cache=False, max_calls=1)
+    try:
+        models = provider.list_models()
+    except ProviderError as exc:
+        print(f"error: could not list models: {exc} (403 usually means a wrong key)", file=sys.stderr)
+        return 1
+    stable = [m for m in models if not any(w in m for w in _SKIP)]
+    print(f"key works: {len(models)} models available")
+    ok = True
+    for role, name in (("fast", llm.fast_model), ("smart", llm.smart_model)):
+        found = name in models
+        ok &= found
+        print(f"  {role:5} model {name}: {'available' if found else 'NOT AVAILABLE'}")
+    flash = [m for m in stable if "flash" in m]
+    pro = [m for m in stable if "pro" in m]
+    print(f"  stable flash models: {', '.join(flash) or 'none'}")
+    print(f"  stable pro models:   {', '.join(pro) or 'none'}")
+    if not ok:
+        print("  fix: set GEMINI_FAST_MODEL / GEMINI_SMART_MODEL to names listed above "
+              "(a missing smart model already falls back to the fast one)")
+    reply = llm.json("Reply with JSON only.", 'Return {"ok": true}.', fallback=lambda: {"ok": False})
+    print(f"test call to {llm.fast_model}: {'ok' if reply.get('ok') is True else 'FAILED ' + '; '.join(llm.errors)}")
+    return 0 if reply.get("ok") is True else 1
 
 
 def cmd_run(desk: Desk, light: bool) -> int:
@@ -121,6 +159,8 @@ def main(argv: list[str] | None = None) -> int:
     config.load_env()
     if args.cmd == "glossary":
         return cmd_glossary(args.lang)
+    if args.cmd == "llm-check":
+        return cmd_llm_check()
     if args.llm:
         os.environ["DESK_LLM"] = args.llm
     try:

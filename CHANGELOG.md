@@ -6,6 +6,12 @@
 - The skeptic's mixed-signals point is now worded "Mixed signals: X is pushing the score up, but Y is pushing
   the score down." The old framing sat just under the claim-support bar once the label changed. A new
   benchmark guard checks that every claim our own agents write passes the reference judge.
+- Gemini: if the smart model is retired (HTTP 404) or out of free quota (429), the desk retries once on the
+  fast model and keeps using it for the run, instead of silently dropping to offline rules.
+- New `python -m desk llm-check`: asks the API which models the key can use, flags configured names that
+  are missing, and makes one tiny test call. The key is never printed.
+- Streamlit secrets can now also set `GEMINI_FAST_MODEL`, `GEMINI_SMART_MODEL`, `DESK_LLM_MAX_CALLS` and
+  `DESK_DATA`. New `docs/DEPLOY.md` (clean-install cold start 6 s, 214 MB RAM).
 
 ## 1.2.0 (final build: benchmark-driven, research-backed)
 Every change was measured with a new benchmark suite (`bench/`, `BENCHMARKS.md`) and kept only if it
