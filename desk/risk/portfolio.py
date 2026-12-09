@@ -45,6 +45,17 @@ def build(forecasts: pd.DataFrame, ds: Dataset, prob_col: str = "p_final",
     return out.reset_index()
 
 
+def sizer_for(method: str | None = None):
+    """The sizing function for `method` (default config.PORTFOLIO_METHOD)."""
+    method = method or C.PORTFOLIO_METHOD
+    if method == "rule":
+        return build
+    from functools import partial
+
+    from desk.risk.optimize import build_optimised
+    return partial(build_optimised, risk=method)
+
+
 def check_limits(port: pd.DataFrame) -> dict:
     sector = port.groupby("sector")["weight"].sum() if len(port) else pd.Series(dtype=float)
     return {
@@ -65,7 +76,7 @@ def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False) 
     the result is an honest out-of-sample record of the policy. `in_sample=True` reproduces
     the older illustration that used the final calibration everywhere."""
     ds = engine.ds
-    builder = builder or build
+    builder = builder or sizer_for()
     if engine.calibration is None:
         engine.fit()
     dates = engine.backtest_dates() if in_sample else sorted(engine.oos)

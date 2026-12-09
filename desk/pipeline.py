@@ -90,7 +90,7 @@ class Desk:
 
     def _portfolio(self, f: pd.DataFrame) -> tuple[pd.DataFrame, dict, list[str]]:
         """Build the paper portfolio, stress it, and halve exposure if a limit is breached."""
-        port = P.build(f, self.ds)
+        port = P.sizer_for()(f, self.ds)
         st = stress.run(port, self.ds)
         notes = []
         if st.get("breach"):

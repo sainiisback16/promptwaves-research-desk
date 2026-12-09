@@ -13,7 +13,7 @@ from desk.quant.model import QuantEngine
 from desk.risk import metrics as M
 from desk.risk import portfolio as P
 
-N_TRIALS = 2  # baseline rule + the CVaR/Ledoit-Wolf variant (update if more are tried)
+N_TRIALS = 3  # sizing variants tried in this project: rule, min_var_lw, min_cvar (update if more are tried)
 
 
 def evaluate(seeds=data.SEEDS, builder=None, engines: dict | None = None) -> dict:
@@ -35,3 +35,11 @@ def evaluate(seeds=data.SEEDS, builder=None, engines: dict | None = None) -> dic
     out["mean_seed_max_drawdown"] = float(np.mean([v["max_drawdown"] for v in per_seed.values()]))
     out["mean_turnover"] = float(np.mean([v["turnover"] for v in per_seed.values()]))
     return {"pooled": out, "per_seed": per_seed}
+
+
+def compare_methods(methods=("rule", "min_var_lw", "min_cvar"), seeds=data.SEEDS) -> dict:
+    engines = {}
+    for s in seeds:
+        engines[s] = QuantEngine(data.visible(s))
+        engines[s].fit()
+    return {m: evaluate(seeds, builder=P.sizer_for(m), engines=engines)["pooled"] for m in methods}

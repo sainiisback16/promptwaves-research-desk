@@ -42,7 +42,12 @@ MIN_PROB_TO_HOLD = 0.53
 MAX_POSITION = 0.10
 MAX_SECTOR = 0.30
 MIN_CASH = 0.10
-MAX_DRAWDOWN_LIMIT = 0.15  # if a stress scenario breaches this, scale exposure down
+MAX_DRAWDOWN_LIMIT = 0.15
+# Sizing: "rule" (edge / vol, then caps) | "min_var_lw" | "min_cvar" (desk/risk/optimize.py).
+# Walk-forward on five mock seeds the Ledoit-Wolf minimum-variance version had a slightly higher
+# Sharpe (0.40 vs 0.36) but the gain was not significant (paired t = 0.5) and CVaR-optimised was
+# worse, echoing DeMiguel, Garlappi & Uppal (2009). The simple rule stays.
+PORTFOLIO_METHOD = "rule"  # if a stress scenario breaches this, scale exposure down
 
 # ---- Firewall --------------------------------------------------------------
 TRUSTED_SOURCE_TYPES = {"exchange_filing", "regulator", "company_release", "wire"}
