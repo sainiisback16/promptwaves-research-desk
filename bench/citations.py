@@ -115,6 +115,18 @@ def _flip(text: str) -> str | None:
     return None
 
 
+SYNONYMS = {"reported": "posted", "revenue": "sales", "quarterly": "quarter's", "seeing": "observing",
+            "demand": "customer demand", "remained": "stayed", "expect": "anticipate", "won": "secured",
+            "pushing": "moving", "compared with": "versus", "change of": "move of", "healthy": "sound"}
+
+
+def _synonyms(text: str) -> str | None:
+    out = text
+    for a, b in SYNONYMS.items():
+        out = re.sub(rf"\b{a}\b", b, out)
+    return out if out != text else None
+
+
 FABRICATED = ["Management guided for 40% revenue growth next year.",
               "The company announced a share buyback worth Rs 2,000 crore.",
               "The promoter pledged 35 per cent of holdings last month.",
@@ -138,6 +150,10 @@ def adversarial_cases(seed: int = 0) -> list[dict]:
         if len(words) > 8:
             cases.append({"kind": "truncated", "supported": True, "claim": " ".join(words[: int(len(words) * 0.7)]) + ".",
                           "ids": [f.fact_id], "sheet": sheet})
+        para = _synonyms(f.passage)
+        if para:
+            cases.append({"kind": "synonym_paraphrase", "supported": True, "claim": para, "ids": [f.fact_id],
+                          "sheet": sheet})
         changed = _change_number(f.passage, rng)
         if changed and changed != f.passage:
             cases.append({"kind": "wrong_number", "supported": False, "claim": changed, "ids": [f.fact_id],

@@ -207,7 +207,17 @@ def _report_forecasts(res: DeskResult) -> list[str]:
           for r in pd.concat([f.head(5), f.tail(5)]).itertuples()], "",
         "Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` "
         "(Hindi: `outputs/companies_hi.md`).", "",
+        *_report_citations(res),
     ]
+
+
+def _report_citations(res: DeskResult) -> list[str]:
+    kept = sum(len(v.bull) + len(v.bear) + len(v.skeptic) for v in res.verdicts.values())
+    dropped = [u for v in res.verdicts.values() for u in v.unsupported]
+    return [f"Citation check: {kept} agent claims kept, each verified against the passages it cites "
+            f"(numbers, company IDs, tone, wording); {len(dropped)} dropped as unsupported.", "",
+            *[f"- dropped: \"{md_escape(u['claim'], 160)}\" ({md_escape(u['reason'])})" for u in dropped[:10]],
+            *([""] if dropped else [])]
 
 
 def _report_portfolio(res: DeskResult) -> list[str]:
