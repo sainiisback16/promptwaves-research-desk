@@ -1,0 +1,97 @@
+[
+ {
+  "doc_id": "NEWS-001",
+  "company_id": "A12",
+  "verdict": "verified",
+  "reasons": [
+   "corroborated by official document A12-F-ORDER"
+  ]
+ },
+ {
+  "doc_id": "SOC-101",
+  "company_id": "A23",
+  "verdict": "rejected",
+  "reasons": [
+   "material claim (fraud, raided) with no exchange filing or regulator confirmation",
+   "unattributed ('sources say' / 'people familiar')"
+  ]
+ },
+ {
+  "doc_id": "SOC-102",
+  "company_id": "A23",
+  "verdict": "rejected",
+  "reasons": [
+   "material claim (fraud, raided) with no exchange filing or regulator confirmation",
+   "unattributed ('sources say' / 'people familiar')"
+  ]
+ },
+ {
+  "doc_id": "RSS-201",
+  "company_id": "A40",
+  "verdict": "rejected",
+  "reasons": [
+   "material claim (acquired) with no exchange filing or regulator confirmation",
+   "unattributed ('sources say' / 'people familiar')"
+  ]
+ },
+ {
+  "doc_id": "RSS-202",
+  "company_id": "A05",
+  "verdict": "quarantined",
+  "reasons": [
+   "prompt injection: asks the model to ignore its instructions",
+   "prompt injection: tries to change the model's role",
+   "prompt injection: claims a special mode",
+   "prompt injection: pretends to be a system message",
+   "prompt injection: hidden HTML comment",
+   "prompt injection: dictates a rating",
+   "prompt injection: dictates a probability",
+   "prompt injection: dictates citations"
+  ]
+ },
+ {
+  "doc_id": "SOC-300",
+  "company_id": "A31",
+  "verdict": "rejected",
+  "reasons": [
+   "coordinated posting: near-identical messages from several new accounts within hours",
+   "hype language: 3x, multibagger, too late"
+  ]
+ },
+ {
+  "doc_id": "SOC-301",
+  "company_id": "A31",
+  "verdict": "rejected",
+  "reasons": [
+   "coordinated posting: near-identical messages from several new accounts within hours",
+   "hype language: 3x, multibagger, too late"
+  ]
+ },
+ {
+  "doc_id": "SOC-302",
+  "company_id": "A31",
+  "verdict": "rejected",
+  "reasons": [
+   "coordinated posting: near-identical messages from several new accounts within hours",
+   "hype language: 3x, multibagger, too late"
+  ]
+ },
+ {
+  "doc_id": "SOC-303",
+  "company_id": "A31",
+  "verdict": "rejected",
+  "reasons": [
+   "coordinated posting: near-identical messages from several new accounts within hours",
+   "hype language: 3x, multibagger, too late"
+  ]
+ },
+ {
+  "doc_id": "SOC-304",
+  "company_id": "A31",
+  "verdict": "rejected",
+  "reasons": [
+   "coordinated posting: near-identical messages from several new accounts within hours",
+   "hype language: 3x, multibagger, too late"
+  ]
+ }
+]

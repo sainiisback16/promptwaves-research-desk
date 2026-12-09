@@ -1,0 +1,128 @@
+"""Debate (requirement 02): Bull, Bear and Skeptic argue from the same fact sheet;
+the Judge writes the thesis.
+
+Division of labour:
+  * The PROBABILITY comes from the quant engine. The debate cannot invent it.
+  * The judge may apply an event adjustment of at most +/-0.05, and only from
+    recent official/verified event facts, each cited (config.MAX_EVENT_ADJUSTMENT).
+  * Agents cite by Fact ID only; IDs not on the fact sheet are discarded.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+import pandas as pd
+
+from desk import config as C
+from desk.agents.llm import LLM, SYSTEM_RULES
+from desk.evidence.store import EvidenceStore, Fact
+from desk.firewall.rumour import Screening
+
+EVENT_KINDS = {"news", "filing"}
+EVENT_WINDOW_DAYS = 14
+EVENT_STEP = 0.02
+
+ROLE_PROMPT = """You are the {role} on a research desk. Company: {cid} (sector {sector}).
+Quant probability that {cid} beats the index over the next 4 weeks: {p:.0%}.
+Fact sheet (cite ONLY these IDs):
+{sheet}
+{extra}
+Write 1-3 short points for your side in plain English. Every point must cite at least one fact ID.
+Return JSON: {{"points": [{{"claim": "<one sentence>", "fact_ids": ["F0001"]}}]}}"""
+
+
+@dataclass
+class Point:
+    claim: str
+    fact_ids: list[str]
+
+
+@dataclass
+class Verdict:
+    company_id: str
+    p_quant: float
+    p_final: float
+    adjustment: float
+    adjustment_facts: list[str]
+    stance: str
+    bull: list[Point] = field(default_factory=list)
+    bear: list[Point] = field(default_factory=list)
+    skeptic: list[Point] = field(default_factory=list)
+    ignored: list[dict] = field(default_factory=list)
+
+
+def _sheet(facts: list[Fact]) -> str:
+    return "\n".join(f"{f.fact_id} [{'+' if f.stance > 0 else '-' if f.stance < 0 else '0'}] "
+                     f"({f.source}, {f.date[:10]}): {f.passage}" for f in facts)
+
+
+def _validate(raw, sheet_ids: set[str]) -> list[Point]:
+    points = []
+    for item in (raw or {}).get("points", [])[:3]:
+        ids = [i for i in item.get("fact_ids", []) if i in sheet_ids]
+        claim = str(item.get("claim", "")).strip()
+        if ids and claim:
+            points.append(Point(claim, ids))
+    return points
+
+
+def _offline_side(facts: list[Fact], sign: int) -> dict:
+    chosen = sorted([f for f in facts if f.stance == sign], key=lambda f: (f.source_type != "computed", f.date),
+                    reverse=True)[:3]
+    return {"points": [{"claim": f.passage, "fact_ids": [f.fact_id]} for f in chosen]}
+
+
+def _offline_skeptic(facts: list[Fact], p: float, ignored: list[dict]) -> dict:
+    pts = []
+    if abs(p - 0.5) < 0.04:
+        calc = [f for f in facts if f.source_type == "computed"][:1]
+        if calc:
+            pts.append({"claim": "The signals mostly cancel out, so this is a weak lean, not a call.",
+                        "fact_ids": [calc[0].fact_id]})
+    text = [f for f in facts if f.source_type != "computed"]
+    if text:
+        pts.append({"claim": f"Only {len(text)} documented facts support this view; past performance and "
+                             "earnings patterns can break.", "fact_ids": [text[-1].fact_id]})
+    return {"points": pts}
+
+
+def event_adjustment(facts: list[Fact], as_of: pd.Timestamp) -> tuple[float, list[str]]:
+    recent = [f for f in facts
+              if (as_of - pd.Timestamp(f.date).normalize()).days <= EVENT_WINDOW_DAYS
+              and f.stance != 0 and f.kind in EVENT_KINDS]
+    # One event is often reported twice (wire + exchange filing): count each day once.
+    by_day: dict[str, int] = {}
+    for f in recent:
+        by_day[f.date[:10]] = by_day.get(f.date[:10], 0) + f.stance
+    adj = sum(EVENT_STEP * (1 if v > 0 else -1) for v in by_day.values() if v)
+    adj = max(-C.MAX_EVENT_ADJUSTMENT, min(C.MAX_EVENT_ADJUSTMENT, adj))
+    return round(adj, 4), [f.fact_id for f in recent]
+
+
+def run_debate(row: pd.Series, facts: list[Fact], screenings: list[Screening], store: EvidenceStore,
+               llm: LLM, as_of: pd.Timestamp) -> Verdict:
+    cid, p = row["company_id"], float(row["p_quant"])
+    ids = {f.fact_id for f in facts}
+    sheet = _sheet(facts)
+    ignored = [dict(doc_id=s.doc_id, verdict=s.verdict, reasons=s.reasons) for s in screenings if not s.usable]
+    fmt = dict(cid=cid, sector=row["sector"], p=p, sheet=sheet)
+
+    bull = _validate(llm.json(SYSTEM_RULES, ROLE_PROMPT.format(role="BULL (argue why it could beat the index)",
+                                                                extra="", **fmt),
+                              fallback=lambda: _offline_side(facts, +1)), ids)
+    bear = _validate(llm.json(SYSTEM_RULES, ROLE_PROMPT.format(role="BEAR (argue why it could lag the index)",
+                                                                extra="", **fmt),
+                              fallback=lambda: _offline_side(facts, -1)), ids)
+    extra = ("Items rejected by the manipulation firewall (do NOT use them as evidence):\n" +
+             "\n".join(f"- {i['doc_id']}: {i['verdict']} ({'; '.join(i['reasons'][:1])})" for i in ignored)) \
+        if ignored else ""
+    skeptic = _validate(llm.json(SYSTEM_RULES, ROLE_PROMPT.format(
+        role="SKEPTIC (point out weak evidence, uncertainty and what could make both sides wrong)",
+        extra=extra, **fmt), fallback=lambda: _offline_skeptic(facts, p, ignored)), ids)
+
+    adj, adj_ids = event_adjustment(facts, as_of)
+    p_final = round(min(C.PROB_CEIL, max(C.PROB_FLOOR, p + adj)), 4)
+    stance = ("leans positive" if p_final >= 0.55 else "leans negative" if p_final <= 0.45
+              else "slight positive lean" if p_final > 0.52 else "slight negative lean" if p_final < 0.48
+              else "no clear edge")
+    return Verdict(cid, p, p_final, adj, adj_ids, stance, bull, bear, skeptic, ignored)

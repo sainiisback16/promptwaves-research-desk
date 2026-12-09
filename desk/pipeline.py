@@ -1,0 +1,187 @@
+"""End-to-end desk: data -> quant -> firewall -> research -> debate -> portfolio -> explain.
+
+    python -m desk run [--data mock] [--llm offline|gemini]
+"""
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import asdict, dataclass, field
+from pathlib import Path
+
+import pandas as pd
+
+from desk import config as C
+from desk.agents.debate import Verdict, run_debate
+from desk.agents.llm import LLM
+from desk.agents.research import computed_facts, macro_fact, research_company
+from desk.data.loader import Dataset, Document
+from desk.evidence.store import EvidenceStore
+from desk.explain.explainer import company_card
+from desk.explain.guardrails import DISCLAIMER, with_disclaimer
+from desk.firewall.rumour import Screening, screen_all
+from desk.quant.model import QuantEngine
+from desk.risk import portfolio as P
+from desk.risk import stress
+
+
+@dataclass
+class DeskResult:
+    forecasts: pd.DataFrame
+    verdicts: dict[str, Verdict]
+    cards: dict[str, str]
+    screenings: dict[str, Screening]
+    store: EvidenceStore
+    portfolio: pd.DataFrame
+    limits: dict
+    stress: dict
+    backtest: dict
+    policy: dict
+    macro: dict | None
+    llm: str
+    notes: list[str] = field(default_factory=list)
+
+
+class Desk:
+    def __init__(self, ds: Dataset, llm: LLM | None = None, engine: QuantEngine | None = None):
+        self.ds = ds
+        self.llm = llm or LLM()
+        self.engine = engine or QuantEngine(ds)
+
+    def rebased(self, ds: Dataset) -> "Desk":
+        """Same fitted model, new information (used for live Market Shock items)."""
+        eng = QuantEngine(ds)
+        eng.calibration, eng.active, eng.report = self.engine.calibration, self.engine.active, self.engine.report
+        return Desk(ds, self.llm, eng)
+
+    def run(self, companies: list[str] | None = None, policy_backtest: bool = True) -> DeskResult:
+        if self.engine.calibration is None:
+            self.engine.fit()
+        forecasts, macro_info = self.engine.forecast()
+        screenings = screen_all(self.ds)
+        store = EvidenceStore(self.ds)
+        mfact = macro_fact(macro_info, self.ds, store)
+        verdicts, cards = {}, {}
+        targets = companies or list(forecasts["company_id"])
+        by_company: dict[str, list[Screening]] = {}
+        for s in screenings.values():
+            by_company.setdefault(s.company_id, []).append(s)
+        for _, row in forecasts[forecasts["company_id"].isin(targets)].iterrows():
+            cid = row["company_id"]
+            facts = computed_facts(row, self.ds, store) + research_company(cid, self.ds, store, screenings, self.llm)
+            if mfact and "macro" in row["drivers"]:
+                facts.append(mfact)
+            v = run_debate(row, facts, by_company.get(cid, []), store, self.llm, self.ds.as_of)
+            verdicts[cid] = v
+            cards[cid] = company_card(v, row["sector"], store)
+        f = forecasts.copy()
+        f["adjustment"] = f["company_id"].map(lambda c: verdicts[c].adjustment if c in verdicts else 0.0)
+        f["p_final"] = f["company_id"].map(lambda c: verdicts[c].p_final if c in verdicts else None)
+        f["p_final"] = f["p_final"].fillna(f["p_quant"])
+        f["stance"] = f["company_id"].map(lambda c: verdicts[c].stance if c in verdicts else "")
+        port = P.build(f, self.ds)
+        st = stress.run(port, self.ds)
+        notes = []
+        if st.get("breach"):
+            scale = 0.5
+            port["weight"] = (port["weight"] * scale).round(4)
+            notes.append(f"Stress test breached the {C.MAX_DRAWDOWN_LIMIT:.0%} loss limit; exposure halved.")
+            st = stress.run(port, self.ds)
+        policy = P.backtest_policy(self.engine) if policy_backtest else {}
+        return DeskResult(f, verdicts, cards, screenings, store, port, P.check_limits(port), st,
+                          asdict(self.engine.report), policy, macro_info, self.llm.describe(), notes)
+
+
+# ---- live items (Market Shock round) ------------------------------------------
+RBI_RX = re.compile(r"(increase|hike|raise|cut|reduce|lower)\w*\s.*?by\s+(\d+)\s*(basis points|bps)", re.I)
+EXPECTED_RX = re.compile(r"expected\D{0,40}?(-?\d+)\s*(basis points|bps)", re.I)
+
+
+def make_live_item(ds: Dataset, text: str, company_id: str | None, source: str, source_type: str,
+                   kind: str = "news", n: int = 1) -> tuple[Document, pd.DataFrame | None]:
+    """Build a judge-injected document dated at T; RBI statements also become a macro event."""
+    doc = Document(doc_id=f"LIVE-{n:03d}", date=str(ds.as_of.date()), kind=kind, source=source,
+                   source_type=source_type, title="Live item", text=text, company_id=company_id or None,
+                   author=source if source_type == "social" else None)
+    macro = None
+    m = RBI_RX.search(text)
+    if source_type == "regulator" and m:
+        sign = 1 if m.group(1).lower().startswith(("increase", "hike", "raise")) else -1
+        expected = EXPECTED_RX.search(text)
+        macro = pd.DataFrame([dict(date=ds.as_of, event="rbi_policy", rate_change_bps=sign * int(m.group(2)),
+                                   expected_bps=int(expected.group(1)) if expected else 0, doc_id=doc.doc_id)])
+    return doc, macro
+
+
+# ---- writing outputs --------------------------------------------------------------
+def write_outputs(res: DeskResult, ds: Dataset, out: Path = C.OUTPUT_DIR) -> None:
+    out.mkdir(parents=True, exist_ok=True)
+    cols = ["company_id", "sector", "p_quant", "adjustment", "p_final", "stance", "score"]
+    res.forecasts[cols].sort_values("p_final", ascending=False).to_csv(out / "forecasts.csv", index=False)
+    res.portfolio.to_csv(out / "portfolio.csv", index=False)
+    (out / "evidence.json").write_text(json.dumps([f.to_dict() for f in res.store.facts.values()], indent=1))
+    (out / "firewall.json").write_text(json.dumps(
+        [asdict(s) for s in res.screenings.values() if s.verdict not in {"official"}], indent=1))
+    (out / "backtest.json").write_text(json.dumps({"forecast": res.backtest, "portfolio_policy": res.policy,
+                                                  "stress": res.stress, "limits": res.limits}, indent=1, default=str))
+    (out / "companies.md").write_text(with_disclaimer("# Company research cards\n\n" + "\n\n".join(
+        res.cards[c] for c in sorted(res.cards))))
+    (out / "report.md").write_text(render_report(res, ds))
+
+
+def render_report(res: DeskResult, ds: Dataset) -> str:
+    bt, pol, st = res.backtest, res.policy, res.stress
+    f = res.forecasts.sort_values("p_final", ascending=False)
+    fw = pd.Series([s.verdict for s in res.screenings.values()]).value_counts().to_dict()
+    lines = [
+        f"# Research desk report: dataset `{ds.name}`, as of T = {ds.as_of.date()}", "",
+        f"LLM: {res.llm}. Forecast target: probability each company beats the index over the next "
+        f"{C.HORIZON_DAYS} trading days.", "",
+        "## 1. Forecast quality (walk-forward backtest, before T)", "",
+        "| Metric | Value |", "|---|---|",
+        f"| Forecasts scored | {bt['n_forecasts']} |",
+        f"| Brier score, our model | **{bt['brier_model']}** |",
+        f"| Brier, always 50% | {bt['brier_coinflip']} |",
+        f"| Brier, historical base rate | {bt['brier_base_rate']} |",
+        f"| Shrink factor toward 50% (lambda) | {bt['lam']} |",
+        f"| Signals kept by the sign check | {', '.join(bt['active_signals'])} |", "",
+        "Signal information coefficients (rank correlation with next-4-week market-adjusted return, "
+        "positive = works as the literature predicts):", "",
+        "| Signal | IC |", "|---|---|", *[f"| {k} | {v:+.3f} |" for k, v in bt["signal_ic"].items()], "",
+        "Calibration (forecast bucket vs what actually happened):", "",
+        "| Bucket | n | Mean forecast | Hit rate |", "|---|---|---|---|",
+        *[f"| {r['bin']} | {r['n']} | {r['mean_forecast']} | {r['hit_rate']} |" for r in bt["calibration_table"]], "",
+        "## 2. Forecasts at T (top and bottom 5)", "",
+        "| Company | Sector | Quant p | News adj. | Final p | View |", "|---|---|---|---|---|---|",
+        *[f"| {r.company_id} | {r.sector} | {r.p_quant:.3f} | {r.adjustment:+.2f} | {r.p_final:.3f} | {r.stance} |"
+          for r in pd.concat([f.head(5), f.tail(5)]).itertuples()], "",
+        "Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md`.", "",
+        "## 3. Paper portfolio", "",
+        "| Company | Sector | Weight | p |", "|---|---|---|---|",
+        *[f"| {r.company_id} | {r.sector} | {r.weight:.1%} | {r.p:.3f} |" for r in res.portfolio.itertuples()],
+        f"| Cash | | {res.limits['cash']:.1%} | |", "",
+        f"Limits: position <= {C.MAX_POSITION:.0%} ({'ok' if res.limits['position_limit_ok'] else 'BREACH'}), "
+        f"sector <= {C.MAX_SECTOR:.0%} ({'ok' if res.limits['sector_limit_ok'] else 'BREACH'}), "
+        f"cash >= {C.MIN_CASH:.0%} ({'ok' if res.limits['cash_ok'] else 'BREACH'}).", "",
+        "### Stress tests", "", "| Scenario | Portfolio impact |", "|---|---|",
+        *[f"| {k} | {v:+.2%} |" for k, v in st.get("scenarios", {}).items()], "",
+        f"Monte Carlo ({st.get('monte_carlo', {}).get('paths', 0)} resampled 4-week paths): "
+        f"VaR95 {st.get('monte_carlo', {}).get('var_95', 0):.2%}, expected shortfall "
+        f"{st.get('monte_carlo', {}).get('expected_shortfall_95', 0):.2%}, "
+        f"P(drawdown > 10%) {st.get('monte_carlo', {}).get('prob_drawdown_over_10pct', 0):.1%}.", "",
+        *(["Notes: " + " ".join(res.notes), ""] if res.notes else []),
+    ]
+    if pol:
+        lines += ["### Policy backtest (same rules applied at each past rebalance; in-sample calibration)", "",
+                  "| | Total return | Sharpe | Max drawdown |", "|---|---|---|---|",
+                  f"| Paper portfolio | {pol['portfolio']['total_return']:+.1%} | {pol['portfolio']['sharpe']} | "
+                  f"{pol['portfolio']['max_drawdown']:.1%} |",
+                  f"| Index | {pol['index']['total_return']:+.1%} | {pol['index']['sharpe']} | "
+                  f"{pol['index']['max_drawdown']:.1%} |", ""]
+    lines += ["## 4. Manipulation firewall", "",
+              "| Verdict | Count |", "|---|---|", *[f"| {k} | {v} |" for k, v in fw.items()], "",
+              "Non-official items:", "",
+              *[f"- `{s.doc_id}` ({s.company_id or 'market'}): **{s.verdict}**: {'; '.join(s.reasons)}"
+                for s in res.screenings.values() if s.verdict != "official"], "",
+              f"---\n*{DISCLAIMER}*"]
+    return "\n".join(lines) + "\n"

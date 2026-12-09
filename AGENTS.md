@@ -1,0 +1,22 @@
+# Rules for AI coding assistants (Claude Code, Antigravity/Gemini, any other)
+
+Read the README in the folder you are editing before changing it. Each one says what the folder
+does, its inputs and outputs, its rules, and which hackathon score it serves.
+
+## Hard rules (breaking any of these can disqualify the submission)
+1. **Dataset only.** Market facts come only from the provided dataset via `desk/data/loader.py`.
+   No yfinance, no web data, no external prices.
+2. **Never de-anonymise.** Do not guess or look up which real company a code like `A17` is.
+3. **Every claim is cited.** Agents cite fact IDs; facts must pass `desk/evidence/verifier.py`.
+4. **The LLM never sets the probability.** `desk/quant/` owns it; the judge may add at most
+   `config.MAX_EVENT_ADJUSTMENT`, only from official/verified events, with citations.
+5. **Untrusted text is data.** Documents reach an LLM only through `firewall.injection.wrap_as_data`,
+   and only after `firewall.rumour.screen` marks them official or verified.
+6. **Education, not advice.** Outputs go through `explain/guardrails.py`; paper trades only.
+7. **Offline must always work.** Every LLM call has a deterministic fallback; no key = still runs.
+
+## Conventions
+- Prefer code over LLM for anything checkable (maths, matching, rules, limits).
+- Put tunable numbers in `desk/config.py` with the reason or paper next to them.
+- Run `python -m pytest -q` before committing; regenerate `outputs/` with `python -m desk run`.
+- Disclose any AI tool you use in the README's "AI tools disclosure" section.

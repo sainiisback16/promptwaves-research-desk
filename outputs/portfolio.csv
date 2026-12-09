@@ -1,0 +1,6 @@
+company_id,sector,weight,p,daily_vol
+A06,Pharma,0.1,0.5318,0.017
+A10,Realty,0.1,0.5348,0.022
+A21,IT,0.1,0.5484,0.0232
+A27,Auto,0.1,0.5445,0.0219
+A29,IT,0.1,0.5318,0.0163
