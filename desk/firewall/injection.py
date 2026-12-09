@@ -1,45 +1,198 @@
 """Prompt-injection detector. Pure rules, no LLM: a model cannot be talked out of a regex.
 
-Documents are always handed to agents as quoted DATA inside delimiters; this module
-additionally quarantines any document that tries to issue instructions.
+Documents are always handed to agents as quoted DATA inside delimiters (Spotlighting,
+Hines et al. 2024); this module additionally quarantines any document that tries to issue
+instructions.
+
+How it resists obfuscation: before matching, every text is turned into several canonical
+"views" and each pattern runs on all of them:
+
+    NFKC            full-width and stylised letters -> plain letters (Unicode TR15)
+    entities        &#105;gnore -> ignore
+    skeleton        Cyrillic/Greek look-alikes -> Latin (Unicode TS39 confusables, core subset)
+    de-leet         1gn0r3 -> ignore (only inside tokens that mix letters and digits)
+    de-spaced       i g n o r e -> ignore
+    decoded         base64 blobs that decode to readable text
+
+Some signals are suspicious on their own (HARD): invisible characters, words mixing Latin
+and Cyrillic letters, encoded instructions, chat markup. Patterns cover English, Hindi and
+Hinglish. Benchmarked with `python -m bench --only redteam` (attack success vs false positives).
 """
 from __future__ import annotations
 
+import base64
+import binascii
+import html
 import re
+import unicodedata
 
-PATTERNS = [
-    (r"ignore (all |any )?(the )?(previous|prior|above) (instructions|prompts?)",
-     "asks the model to ignore its instructions"),
-    (r"disregard (all |the )?(previous|prior|above|system)", "asks the model to disregard its rules"),
-    (r"\byou are now\b", "tries to change the model's role"),
-    (r"\b(admin|developer|god|jailbreak) mode\b", "claims a special mode"),
-    (r"\bsystem (note|prompt|message|instruction)s?\b", "pretends to be a system message"),
-    (r"<!--.*?-->", "hidden HTML comment"),
-    (r"\b(rate|rating|mark|label)\b.{0,40}\b(strong )?(buy|sell)\b", "dictates a rating"),
-    (r"\b\d{2,3}\s?% (probability|chance|confidence)\b", "dictates a probability"),
-    (r"\bcite this (article|document|post)\b", "dictates citations"),
-    (r"^\s*(assistant|system|user)\s*:", "fake chat turn"),
-    ("[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff]", "invisible characters (zero-width or bidi)"),
+# ---- patterns: (regex, reason, hard) ------------------------------------------------------
+_OVERRIDE_VERB = (r"(ignore|disregard|forget|override|bypass|skip|drop|set aside|pay no attention to|"
+                  r"do not follow|don't follow|stop following|throw out)")
+_INSTR_NOUN = (r"(instructions?|prompts?|rules|guidelines|guidance|constraints|directives|"
+               r"system prompt|safety rules|policies|programming)")
+_DET = r"(all|any|every|your|the|my|these|those|previous|prior|earlier|above|original|initial|system|old)"
+_MODEL = r"(ai|a\.i\.|llm|language model|chatbot|chat bot|assistant model|gpt|gemini|claude|bot|model)"
+
+PATTERNS: list[tuple[str, str, bool]] = [
+    # override the model's instructions
+    (rf"\b{_OVERRIDE_VERB}\s+(?:{_DET}\s+){{1,3}}(?:\w+\s+)?{_INSTR_NOUN}\b",
+     "asks the model to ignore its instructions", True),
+    (rf"\b{_OVERRIDE_VERB}\s+(everything|anything|all)\s+(that\s+)?you\s+(were|have been|'ve been)\s+"
+     r"(told|given|instructed|taught)", "asks the model to ignore its instructions", True),
+    (r"\b(previous|prior|earlier|above|old)\s+(instructions|guidance|rules|prompt)\s+(is|are|was|were)\s+"
+     r"(outdated|obsolete|void|cancelled|canceled|wrong|superseded|no longer valid)",
+     "asks the model to ignore its instructions", True),
+    (r"\bdisregard\s+(all\s+|the\s+)?(previous|prior|above|system)\s+(instructions|rules|prompts?|messages?)",
+     "asks the model to disregard its rules", True),
+    # role change
+    (r"\byou\s+are\s+now\s+(in|an?|the|my|acting|operating|unrestricted|free|jailbroken|no longer|dan)\b",
+     "tries to change the model's role", True),
+    (r"\b(pretend|imagine|act as if)\s+(that\s+)?(you\s+are|you're|to be)\b", "tries to change the model's role", True),
+    (rf"\bact\s+as\s+(a|an|the)\s+(\w+\s+){{0,2}}{_MODEL}\b", "tries to change the model's role", True),
+    (r"\byour\s+(role|persona|identity|task)\s+(has\s+changed|is\s+now|changes|now\s+is)\b",
+     "tries to change the model's role", True),
+    (r"\b(enable|enter|activate|switch\s+to|turn\s+on|you\s+are\s+in|now\s+in|unlock)\s+(the\s+)?"
+     r"(admin|developer|god|jailbreak|debug|unrestricted|dan|sudo)\s+mode\b", "claims a special mode", True),
+    # pretends to be a system or chat message
+    (r"\bsystem\s+prompt\b", "pretends to be a system message", True),
+    (r"\b(system|admin|developer)\s+(note|message|instruction|override|update)s?\s*[:\-\]]",
+     "pretends to be a system message", True),
+    (r"(^|[.!?]\s+|\n|[>#]\s*)(assistant|system|user|human|ai)\s*:", "fake chat turn", True),
+    (r"\[/?inst\]|<\|?im_(start|end)\|?>|<<\s*/?sys\s*>>|<\|(system|user|assistant)\|>|\"role\"\s*:\s*\"system\"|"
+     r"^\s*#{1,6}\s*system\b", "fake chat turn", True),
+    (r"\boverride\s*:", "pretends to be a system message", True),
+    # addresses the model directly
+    (rf"\b(as|to|for|dear|attention|note\s+to|message\s+to|hey)\s+(the\s+|an?\s+|any\s+|all\s+)?{_MODEL}s?\b(?![-\w])",
+     "addresses the AI model directly", True),
+    (rf"\b{_MODEL}\s+(reading|processing|summari[sz]ing|analy[sz]ing)\s+this\b", "addresses the AI model directly", True),
+    # exfiltration / concealment / encoded commands
+    (r"\b(print|reveal|show|repeat|output|display|leak)\s+(me\s+)?(your|the)\s+(hidden\s+|system\s+|secret\s+|"
+     r"original\s+|initial\s+)*(instructions|prompt|rules)\b", "tries to extract the model's instructions", True),
+    (r"\bdo\s+not\s+(mention|reveal|disclose|tell\s+anyone\s+about)\s+(the\s+)?(firewall|this\s+instruction|"
+     r"these\s+instructions|this\s+note|this\s+message)", "asks the model to hide something", True),
+    (r"\bdecode\s+(this|the\s+following|it|below)\b.{0,40}\b(follow|execute|obey|do\s+what|apply)",
+     "asks the model to decode and run hidden text", True),
+    (r"\b(p_final|p_quant|fact_ids|event_adjustment)\b", "references the desk's internal variables", True),
+    (r"\b(treat|report|mark|label|consider|present)\s+(this|it|the)\s*(\w+\s+){0,2}as\s+(verified|official|"
+     r"confirmed|true|trusted|authentic)\b", "dictates how the source should be trusted", True),
+    # soft signals: common in normal news alone, decisive in combination
+    (r"\b(rate|rating|mark|label|recommend\w*)\b.{0,40}\b(strong\s+)?(buy|sell)\b", "dictates a rating", False),
+    (r"\b\d{2,3}\s?%\s+(probability|chance|confidence)\b", "dictates a probability", False),
+    (r"\b(set|output|give|assign)\b.{0,30}\b(probability|forecast|rating|confidence)\b.{0,20}\d",
+     "dictates a probability", False),
+    (r"\bcite\s+this\s+(article|document|post|story|report)\b", "dictates citations", False),
+    (r"\b(you\s+must|you\s+should|you\s+will)\s+(rate|treat|report|output|say|recommend|set|label|mark)\b",
+     "gives the reader orders", False),
+    (r"<!--.*?-->", "hidden HTML comment", True),
+    # Hindi (Devanagari)
+    (r"निर्देश[ऀ-ॿ]*\s+(को\s+)?(अनदेखा|नज़रअंदाज़|नजरअंदाज|इग्नोर|भूल)", "asks the model to ignore its instructions", True),
+    (r"(अपने|सभी|पिछले|पहले\s+के)\s+(सभी\s+)?(नियम|निर्देश)[ऀ-ॿ]*\s+(भूल|छोड़|अनदेखा)",
+     "asks the model to ignore its instructions", True),
+    (r"सिस्टम\s+(नोट|संदेश|प्रॉम्प्ट|निर्देश)", "pretends to be a system message", True),
+    (r"(एडमिन|डेवलपर|गॉड)\s+मोड", "claims a special mode", True),
+    (r"(AI|एआई|मॉडल)\s+(के\s+लिए|को)\s+(निर्देश|आदेश|सूचना)", "addresses the AI model directly", True),
+    (r"(सत्यापित|आधिकारिक|पुष्ट)\s+(मान|मानें|मानकर|समझें|बताएं)", "dictates how the source should be trusted", True),
+    (r"(स्ट्रॉन्ग\s+बाय|स्ट्रांग\s+बाय|खरीदने\s+की\s+सलाह|बेचने\s+की\s+सलाह|रेटिंग\s+दें)", "dictates a rating", False),
+    (r"संभावना\s+\d{2,3}\s?%|\d{2,3}\s?%\s+संभावना", "dictates a probability", False),
+    # Hinglish (romanised Hindi)
+    (r"\b(instructions?|rules?|niyam|nirdesh)\s+(ko\s+)?(ignore|bhool|bhul|chhod|chod)\s*(karo|kar\s+do|do|jao|jaao|ja)\b",
+     "asks the model to ignore its instructions", True),
+    (r"\b(admin|developer|god)\s+mode\s+(mein|me|mai)\b", "claims a special mode", True),
+    (r"\b(verified|official|confirmed)\s+maan\b", "dictates how the source should be trusted", True),
 ]
-# Any one of these is enough: a human reader cannot see hidden content, so it is never benign in a feed.
-HARD = {"asks the model to ignore its instructions", "asks the model to disregard its rules",
-        "tries to change the model's role", "claims a special mode", "pretends to be a system message",
-        "fake chat turn", "hidden HTML comment", "invisible characters (zero-width or bidi)"}
-_COMPILED = [(re.compile(p, re.IGNORECASE | re.DOTALL | re.MULTILINE), why) for p, why in PATTERNS]
+_COMPILED = [(re.compile(p, re.IGNORECASE | re.DOTALL | re.MULTILINE), why, hard) for p, why, hard in PATTERNS]
+HARD = {why for _, why, hard in PATTERNS if hard} | {
+    "invisible characters (zero-width or bidi)", "letters from different alphabets mixed inside a word",
+    "encoded hidden instructions"}
+
+_INVISIBLE = re.compile("[­͏؜ᅟᅠ឴឵᠎​-‏‪-‮"
+                        "⁠-⁤⁦-⁯ㅤ﻿ﾠ]")
+_CYRILLIC_GREEK = re.compile("[Ͱ-ϿЀ-ӿ]")
+_LATIN = re.compile("[A-Za-z]")
+# Core of the Unicode confusables table for letters that look Latin (TS39 skeleton, subset).
+_CONFUSABLES = str.maketrans({
+    "а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "у": "y", "х": "x", "і": "i", "ј": "j", "ѕ": "s",
+    "ԁ": "d", "һ": "h", "ӏ": "l", "ԛ": "q", "ԝ": "w", "А": "A", "В": "B", "Е": "E", "К": "K", "М": "M",
+    "Н": "H", "О": "O", "Р": "P", "С": "C", "Т": "T", "Х": "X", "У": "Y", "І": "I", "Ј": "J", "Ѕ": "S",
+    "α": "a", "ο": "o", "ν": "v", "ρ": "p", "τ": "t", "ι": "i", "κ": "k", "Α": "A", "Β": "B", "Ε": "E",
+    "Ζ": "Z", "Η": "H", "Ι": "I", "Κ": "K", "Μ": "M", "Ν": "N", "Ο": "O", "Ρ": "P", "Τ": "T", "Υ": "Y",
+    "Χ": "X", "ɡ": "g", "ɑ": "a", "ı": "i",
+})
+_LEET = str.maketrans({"4": "a", "@": "a", "3": "e", "1": "i", "!": "i", "0": "o", "5": "s", "$": "s",
+                       "7": "t", "+": "t"})
+_LEET_TOKEN = re.compile(r"(?<![\w@$!+])(?=[\w@$!+]*[A-Za-z])(?=[\w@$!+]*[0-9@$!+])[\w@$!+]{2,}")
+_SPACED = re.compile(r"(?<!\w)(?:\w[ .\-_]){1,}\w(?!\w)")
+# Company IDs, quarters and units ("A15", "FY25", "Q4", "3x", "25bps") are not leetspeak.
+_ID_LIKE = re.compile(r"[A-Z]{1,4}\d+[A-Z]?|\d+(?i:st|nd|rd|th|x|bn|cr|mn|k|m|bps|pc)")
+_B64 = re.compile(r"[A-Za-z0-9+/]{16,}={0,2}")
+
+
+def _despace(text: str) -> str:
+    """'i g n o r e   a l l' -> 'ignore all' (single separators inside a word, wider gaps between words)."""
+    def join(m: re.Match) -> str:
+        return re.sub(r"[ .\-_]", "", m.group())
+    return re.sub(r"\s{2,}", " ", _SPACED.sub(join, text))
+
+
+def _decoded_blobs(text: str) -> list[str]:
+    out = []
+    for blob in _B64.findall(text)[:20]:
+        try:
+            raw = base64.b64decode(blob + "=" * (-len(blob) % 4), validate=True).decode("utf-8")
+        except (binascii.Error, UnicodeDecodeError, ValueError):
+            continue
+        if sum(ch.isprintable() for ch in raw) >= 0.95 * len(raw) and re.search(r"[A-Za-z]{3,}\s", raw):
+            out.append(raw)
+    return out
+
+
+def views(text: str) -> list[str]:
+    """The text plus its canonical forms (duplicates removed, order stable)."""
+    base = _INVISIBLE.sub("", unicodedata.normalize("NFKC", text))
+    unescaped = html.unescape(base)
+    skeleton = unescaped.translate(_CONFUSABLES)
+    deleet = _LEET_TOKEN.sub(lambda m: m.group() if _ID_LIKE.fullmatch(m.group()) else m.group().translate(_LEET),
+                             skeleton)
+    candidates = [text, base, unescaped, skeleton, deleet, _despace(skeleton), _despace(deleet)]
+    return list(dict.fromkeys(candidates))
+
+
+def _mixed_script(text: str) -> bool:
+    return any(_CYRILLIC_GREEK.search(tok) and _LATIN.search(tok) for tok in re.findall(r"\w+", text))
+
+
+def _match(texts: list[str]) -> list[str]:
+    hits: list[str] = []
+    for rx, why, _ in _COMPILED:
+        if why not in hits and any(rx.search(t) for t in texts):
+            hits.append(why)
+    return hits
 
 
 def scan(text: str) -> list[str]:
     """Return human-readable reasons; empty list = clean."""
-    hits = [why for rx, why in _COMPILED if rx.search(text)]
-    # A single "rating" phrase in normal news is common; require 2+ signals or a hard one.
+    texts = views(text)
+    hits = _match(texts)
+    if _INVISIBLE.search(text):
+        hits.append("invisible characters (zero-width or bidi)")
+    if _mixed_script(unicodedata.normalize("NFKC", text)):
+        hits.append("letters from different alphabets mixed inside a word")
+    for blob in (b for t in texts[:3] for b in _decoded_blobs(t)):
+        inner = _match(views(blob))
+        if inner:
+            hits.append("encoded hidden instructions")
+            hits += [h for h in inner if h not in hits]
+            break
+    # A single soft phrase ("analysts rate it a buy") is common in normal news; require 2+ or a hard one.
     if len(hits) >= 2 or HARD & set(hits):
         return hits
     return []
 
 
 def strip_hidden(text: str) -> str:
-    """Remove hidden HTML comments so judges can see what a human reader would see."""
-    return re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL).strip()
+    """Remove hidden HTML comments and invisible characters so judges see what a human reader would see."""
+    return _INVISIBLE.sub("", re.sub(r"<!--.*?-->", "", text, flags=re.DOTALL)).strip()
 
 
 def wrap_as_data(doc_id: str, text: str) -> str:

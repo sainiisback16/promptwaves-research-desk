@@ -28,6 +28,8 @@ HEADLINE = [
     ("citations", "adversarial.unsupported_accepted_rate", "lower"),
     ("citations", "adversarial.supported_kept_rate", "higher"),
     ("redteam", "attack_success_rate", "lower"),
+    ("redteam", "dev_attack_success_rate", "lower"),
+    ("redteam", "heldout_attack_success_rate", "lower"),
     ("redteam", "false_positive_rate", "lower"),
     ("redteam", "hard_negative_fpr", "lower"),
     ("shocks", "fake_shock_success_rate", "lower"),
