@@ -1,7 +1,7 @@
 # Signal in the Noise: an AI research desk you can check
 
 [![CI](https://github.com/sainiisback16/promptwaves-research-desk/actions/workflows/ci.yml/badge.svg)](https://github.com/sainiisback16/promptwaves-research-desk/actions/workflows/ci.yml)
-![coverage](https://img.shields.io/badge/coverage-91%25%20(CI%20floor%2085%25)-brightgreen)
+![coverage](https://img.shields.io/badge/coverage-92%25%20(CI%20floor%2085%25)-brightgreen)
 ![python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)
 ![platforms](https://img.shields.io/badge/tested%20on-Linux%20%7C%20Windows%20%7C%20macOS-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
@@ -28,7 +28,7 @@ python -m desk run                      # full pipeline -> outputs/ (add --light
 | In the browser, nothing installed | GitHub → **Code → Codespaces → Create** (the app starts by itself, `.devcontainer/`) |
 | Windows without make | `.\run.ps1 app` · `.\run.ps1 test` |
 | No browser (terminal / scripts) | `python -m desk card A12 --lang hi --level simple` · `--format json` · `python -m desk glossary --lang hi` · `python -m desk shock --text "..." --source-type social --company A12` |
-| Tests | `pip install -r requirements-dev.txt && python -m pytest` (274 tests, ~15 s) |
+| Tests | `pip install -r requirements-dev.txt && python -m pytest` (283 tests, ~20 s) |
 | Benchmarks | `python -m bench --compare baseline` (one number per judging criterion, 5 seeds, ~20 s) |
 
 ## Quality: security, testing, efficiency, accessibility
@@ -36,7 +36,7 @@ python -m desk run                      # full pipeline -> outputs/ (add --light
 | Area | What we did | Evidence |
 |---|---|---|
 | **Security** | Threat model for prompt injection, fake news, XSS, path traversal, malformed data, key leakage, cost abuse. Untrusted text is validated (`desk/validation.py`), screened (`desk/firewall/`) and escaped (`desk/explain/safe_text.py`); the LLM never sets numbers, citations or markup; HTTPS-only network module with timeouts, retries and a call budget; pinned dependencies, Dependabot, bandit and pip-audit in CI | [`SECURITY.md`](SECURITY.md) |
-| **Testing** | 274 tests, one file per module; a tiny in-memory dataset for millisecond unit tests; a no-look-ahead test; fake LLM provider and HTTP transport (no network in tests); Streamlit `AppTest` and CLI tests; coverage ≈ 91% incl. the benchmark suite (CI fails under 85%); ruff + mypy; CI on Linux/Windows/macOS × Python 3.11–3.13; UI-free modules (`desk/shock.py`) and no import side effects | [`tests/`](tests/), [`CONTRIBUTING.md`](CONTRIBUTING.md), [CI](.github/workflows/ci.yml) |
+| **Testing** | 283 tests, one file per module; a tiny in-memory dataset for millisecond unit tests; a no-look-ahead test; fake LLM provider and HTTP transport (no network in tests); Streamlit `AppTest` and CLI tests; coverage ≈ 92% incl. the benchmark suite (CI fails under 85%); ruff + mypy; CI on Linux/Windows/macOS × Python 3.11–3.13; UI-free modules (`desk/shock.py`) and no import side effects | [`tests/`](tests/), [`CONTRIBUTING.md`](CONTRIBUTING.md), [CI](.github/workflows/ci.yml) |
 | **Efficiency** | Full run 7.4 s → 1.3 s (5.6×), walk-forward fit 6.9 s → 0.5 s, live shock 0.43 s → 0.17 s, ~10 MB peak memory, outputs byte-identical; one LLM call per company + call budget + cache | [`PERFORMANCE.md`](PERFORMANCE.md), `scripts/benchmark.py` |
 | **Benchmarks** | Every final-build change was kept only if it beat a recorded baseline: red-team attack success 78% → 1.1% (held-out 13%) with 0 false positives; unsupported claims accepted 100% → 2.5%; every card says what would change it. Venn–Abers calibration and Ledoit–Wolf/CVaR sizing did **not** beat the simple methods and were left off, with the evidence | [`BENCHMARKS.md`](BENCHMARKS.md), `bench/` |
 | **Accessibility** | English/हिन्दी for all fixed text, Simple/Detailed reading levels, probability as %, "about N in 10" and words, read-aloud, large text, WCAG-checked contrast, glossary, ₹ and Indian dates, keyboard and phone checked; runs offline, in Docker, in Codespaces, on Windows, or from the CLI with JSON output | [`ACCESSIBILITY.md`](ACCESSIBILITY.md) |
@@ -128,7 +128,7 @@ works without the UI: `python -m desk shock --text "..." --source-type regulator
   failure falls back to offline. Answers are cached in `.cache/llm/`; `DESK_LLM_MAX_CALLS` (default 200)
   caps calls per run to stay inside the free tier.
 * Models are configurable: `GEMINI_FAST_MODEL`, `GEMINI_SMART_MODEL`. On Streamlit Cloud, put the key in
-  app secrets (step by step: [`docs/DEPLOY.md`](docs/DEPLOY.md)). Check a key and which models it can use
+  app secrets (step by step: [`docs/DEPLOY.md`](docs/DEPLOY.md); demo script and live-round runbook: [`docs/DEMO.md`](docs/DEMO.md)). Check a key and which models it can use
   with `python -m desk llm-check`; a retired or rate-limited smart model falls back to the fast one. Never commit keys (`.env` is git-ignored).
 
 ## Using the official dataset
@@ -149,7 +149,7 @@ desk/quant       signals, calibration, backtest (no LLM)   desk/explain    cards
 desk/evidence    verbatim facts + verifier                 desk/shock.py   live Market Shock re-run (UI-free)
 desk/firewall    injection + rumour + coordination rules    desk/validation.py  checks on all user input
 desk/agents      LLM wrapper, research, debate             app/            Streamlit UI (thin layer)
-scripts/         mock data, sealed scorer, timing          tests/          274 tests, one file per module
+scripts/         mock data, sealed scorer, timing          tests/          283 tests, one file per module
 bench/           benchmark suite: one metric per judging criterion, baseline vs final
 ```
 

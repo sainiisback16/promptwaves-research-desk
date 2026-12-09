@@ -51,7 +51,7 @@
  },
  "citations": {
   "natural": {
-   "points": 1838,
+   "points": 1793,
    "support_precision": 1.0,
    "by_role": {
     "bull": 1.0,
@@ -229,11 +229,11 @@
  },
  "explain": {
   "cards": 50,
-  "flesch_reading_ease": 79.70131432036914,
-  "words_per_sentence": 7.669920738972838,
+  "flesch_reading_ease": 82.1502979563915,
+  "words_per_sentence": 7.594340647097129,
   "counterfactual_share": 1.0,
   "frequency_share": 1.0,
-  "runtime_seconds": 0.73,
+  "runtime_seconds": 0.72,
   "llm_calls": 0
  }
 }

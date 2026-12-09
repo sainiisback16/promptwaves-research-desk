@@ -12,6 +12,10 @@
   are missing, and makes one tiny test call. The key is never printed.
 - Streamlit secrets can now also set `GEMINI_FAST_MODEL`, `GEMINI_SMART_MODEL`, `DESK_LLM_MAX_CALLS` and
   `DESK_DATA`. New `docs/DEPLOY.md` (clean-install cold start 6 s, 214 MB RAM).
+- The same sentence from several documents is now one bullet with every citation, instead of repeated
+  bullets (Flesch 79.7 → 82.2 on the benchmark cards).
+- New `docs/DEMO.md` (3-minute video script mapped to the scoring weights, live Market Shock runbook,
+  submission checklist) and a full 2× screenshot set in `docs/screenshots/`.
 
 ## 1.2.0 (final build: benchmark-driven, research-backed)
 Every change was measured with a new benchmark suite (`bench/`, `BENCHMARKS.md`) and kept only if it

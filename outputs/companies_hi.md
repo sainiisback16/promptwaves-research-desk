@@ -5,8 +5,8 @@
 हमारा अनुमान: अगले 4 हफ़्तों में A01 के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0016]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0013]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0016] [F0013] [F0009]
+- A01, price trend vs the market over 6 months: value \+0.0659, pushing the score up (\+0.048). [F0001]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0012]
@@ -25,6 +25,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0016] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T14`, 06 May 2025)
 - [F0013] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T13`, 06 Feb 2025)
+- [F0009] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A01-T12`, 11 Nov 2024)
+- [F0001] "A01, price trend vs the market over 6 months: value \+0.0659, pushing the score up (\+0.048)." (Quant engine, from prices.csv, `CALC-A01-mom_6m`, 13 Jun 2025)
 - [F0012] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A01-T13`, 06 Feb 2025)
 
 
@@ -33,8 +35,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A02 के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0032]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0029]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0032] [F0029] [F0026]
+- A02, price trend vs the market over 6 months: value \+0.2097, pushing the score up (\+0.153). [F0017]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0025]
@@ -55,9 +57,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0032] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A02-T15`, 10 Jun 2025)
 - [F0029] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A02-T14`, 13 Mar 2025)
+- [F0026] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A02-T13`, 16 Dec 2024)
+- [F0017] "A02, price trend vs the market over 6 months: value \+0.2097, pushing the score up (\+0.153)." (Quant engine, from prices.csv, `CALC-A02-mom_6m`, 13 Jun 2025)
 - [F0025] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A02-T13`, 16 Dec 2024)
 - [F0019] "A02, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A02-sector_mom_1m`, 13 Jun 2025)
-- [F0017] "A02, price trend vs the market over 6 months: value \+0.2097, pushing the score up (\+0.153)." (Quant engine, from prices.csv, `CALC-A02-mom_6m`, 13 Jun 2025)
 
 
 ### A03 (Auto): कोई साफ़ बढ़त नहीं
@@ -65,8 +68,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A03 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0048]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0044]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0048] [F0044] [F0041]
+- A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030). [F0035]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0047]
@@ -87,9 +90,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0048] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T14`, 07 Apr 2025)
 - [F0044] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T13`, 08 Jan 2025)
+- [F0041] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T12`, 11 Oct 2024)
+- [F0035] "A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A03-sector_mom_1m`, 13 Jun 2025)
 - [F0047] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A03-T14`, 07 Apr 2025)
 - [F0033] "A03, price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A03-mom_6m`, 13 Jun 2025)
-- [F0035] "A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A03-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A04 (FMCG): नकारात्मक झुकाव
@@ -97,8 +101,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A04 के पूरे बाज़ार से बेहतर करने की **43% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0065]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0062]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0065] [F0062] [F0058]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0057]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0061]
@@ -118,6 +122,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0065] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A04-T15`, 02 Jun 2025)
 - [F0062] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A04-T14`, 05 Mar 2025)
+- [F0058] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A04-T13`, 06 Dec 2024)
+- [F0057] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A04-T13`, 06 Dec 2024)
 - [F0061] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A04-T14`, 05 Mar 2025)
 - [F0049] "A04, price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154)." (Quant engine, from prices.csv, `CALC-A04-mom_6m`, 13 Jun 2025)
 
@@ -127,8 +133,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A05 के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0081]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0078]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0081] [F0078] [F0074]
+- A05, price trend vs the market over 6 months: value \+0.1340, pushing the score up (\+0.098). [F0066]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0077]
@@ -152,9 +158,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0081] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A05-T14`, 17 Apr 2025)
 - [F0078] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A05-T13`, 20 Jan 2025)
+- [F0074] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A05-T12`, 23 Oct 2024)
+- [F0066] "A05, price trend vs the market over 6 months: value \+0.1340, pushing the score up (\+0.098)." (Quant engine, from prices.csv, `CALC-A05-mom_6m`, 13 Jun 2025)
 - [F0077] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A05-T13`, 20 Jan 2025)
 - [F0070] "A05, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0242, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-A05-idio_vol`, 13 Jun 2025)
-- [F0066] "A05, price trend vs the market over 6 months: value \+0.1340, pushing the score up (\+0.098)." (Quant engine, from prices.csv, `CALC-A05-mom_6m`, 13 Jun 2025)
 
 
 ### A06 (Pharma): हल्का सकारात्मक झुकाव
@@ -163,7 +170,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 **बेहतर करने के कारण**
 - We are seeing strong demand and have raised our full-year volume guidance. [F0096]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0097]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0097] [F0093] [F0090]
 
 **पीछे रहने के कारण**
 - A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
@@ -183,6 +190,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0096] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A06-T14`, 25 Mar 2025)
 - [F0097] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A06-T14`, 25 Mar 2025)
+- [F0093] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A06-T13`, 26 Dec 2024)
+- [F0090] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A06-T12`, 30 Sep 2024)
 - [F0084] "A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060)." (Quant engine, from prices.csv, `CALC-A06-sector_mom_1m`, 13 Jun 2025)
 - [F0082] "A06, price trend vs the market over 6 months: value \+0.2846, pushing the score up (\+0.207)." (Quant engine, from prices.csv, `CALC-A06-mom_6m`, 13 Jun 2025)
 
@@ -192,8 +201,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A07 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0114]
-- We are seeing strong demand and have raised our full-year volume guidance. [F0110]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0114] [F0111] [F0107]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0110] [F0106]
 
 **पीछे रहने के कारण**
 - A07, price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012). [F0098]
@@ -213,7 +222,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0114] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A07-T14`, 24 Apr 2025)
+- [F0111] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A07-T13`, 27 Jan 2025)
+- [F0107] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A07-T12`, 30 Oct 2024)
 - [F0110] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A07-T13`, 27 Jan 2025)
+- [F0106] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A07-T12`, 30 Oct 2024)
 - [F0098] "A07, price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012)." (Quant engine, from prices.csv, `CALC-A07-mom_6m`, 13 Jun 2025)
 - [F0099] "A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043)." (Quant engine, from prices.csv, `CALC-A07-mom_3m`, 13 Jun 2025)
 - [F0101] "A07, how close it trades to its 52-week high: value \+0.9086, pushing the score up (\+0.152)." (Quant engine, from prices.csv, `CALC-A07-near_high`, 13 Jun 2025)
@@ -224,8 +236,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A08 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0130]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0127]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0130] [F0127] [F0124]
+- A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244). [F0119]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0123]
@@ -246,9 +258,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0130] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T14`, 02 Apr 2025)
 - [F0127] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T13`, 03 Jan 2025)
+- [F0124] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T12`, 08 Oct 2024)
+- [F0119] "A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244)." (Quant engine, from prices.csv, `CALC-A08-idio_vol`, 13 Jun 2025)
 - [F0123] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A08-T12`, 08 Oct 2024)
 - [F0115] "A08, price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A08-mom_6m`, 13 Jun 2025)
-- [F0119] "A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244)." (Quant engine, from prices.csv, `CALC-A08-idio_vol`, 13 Jun 2025)
 
 
 ### A09 (Banking): कोई साफ़ बढ़त नहीं
@@ -256,8 +269,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A09 के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0146]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0143]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0146] [F0143] [F0139]
+- A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150). [F0133]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0142]
@@ -278,9 +291,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0146] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T15`, 09 Jun 2025)
 - [F0143] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T14`, 12 Mar 2025)
+- [F0139] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T13`, 13 Dec 2024)
+- [F0133] "A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150)." (Quant engine, from prices.csv, `CALC-A09-sector_mom_1m`, 13 Jun 2025)
 - [F0142] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A09-T14`, 12 Mar 2025)
 - [F0131] "A09, price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A09-mom_6m`, 13 Jun 2025)
-- [F0133] "A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150)." (Quant engine, from prices.csv, `CALC-A09-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A10 (Realty): हल्का सकारात्मक झुकाव
@@ -289,7 +303,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 **बेहतर करने के कारण**
 - We are seeing strong demand and have raised our full-year volume guidance. [F0161]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0162]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0162] [F0158] [F0155]
 
 **पीछे रहने के कारण**
 - A10, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0149]
@@ -310,6 +324,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0161] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A10-T14`, 22 Apr 2025)
 - [F0162] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A10-T14`, 22 Apr 2025)
+- [F0158] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A10-T13`, 23 Jan 2025)
+- [F0155] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A10-T12`, 28 Oct 2024)
 - [F0149] "A10, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A10-sector_mom_1m`, 13 Jun 2025)
 - [F0151] "A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068)." (Quant engine, from prices.csv, `CALC-A10-idio_vol`, 13 Jun 2025)
 - [F0147] "A10, price trend vs the market over 6 months: value \+0.2266, pushing the score up (\+0.165)." (Quant engine, from prices.csv, `CALC-A10-mom_6m`, 13 Jun 2025)
@@ -320,8 +336,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A11 के पूरे बाज़ार से बेहतर करने की **44% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0178]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0174]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0178] [F0174] [F0171]
+- A11, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030). [F0165]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0177]
@@ -341,6 +357,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0178] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A11-T15`, 09 Jun 2025)
 - [F0174] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A11-T14`, 12 Mar 2025)
+- [F0171] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A11-T13`, 13 Dec 2024)
+- [F0165] "A11, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A11-sector_mom_1m`, 13 Jun 2025)
 - [F0177] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A11-T15`, 09 Jun 2025)
 - [F0163] "A11, price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089)." (Quant engine, from prices.csv, `CALC-A11-mom_6m`, 13 Jun 2025)
 
@@ -382,12 +400,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A13 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0210]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0206]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0210] [F0206] [F0202]
+- A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335). [F0196]
 
 **पीछे रहने के कारण**
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0209]
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0205]
+- Demand remained soft this quarter and we expect pressure on margins to continue. [F0209] [F0205]
+- A13, price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038). [F0194]
 
 **सावधानी के कारण**
 - Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0196] [F0194]
@@ -404,9 +422,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0210] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A13-T14`, 16 Apr 2025)
 - [F0206] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A13-T13`, 17 Jan 2025)
+- [F0202] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A13-T12`, 22 Oct 2024)
+- [F0196] "A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A13-sector_mom_1m`, 13 Jun 2025)
 - [F0209] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T14`, 16 Apr 2025)
 - [F0205] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T13`, 17 Jan 2025)
-- [F0196] "A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A13-sector_mom_1m`, 13 Jun 2025)
 - [F0194] "A13, price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A13-mom_6m`, 13 Jun 2025)
 
 
@@ -415,8 +434,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A14 के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0225]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0222]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0225] [F0222] [F0219]
+- A14, price trend vs the market over 6 months: value \+0.3104, pushing the score up (\+0.226). [F0211]
 
 **पीछे रहने के कारण**
 - A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
@@ -436,8 +455,9 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0225] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A14-T14`, 21 Apr 2025)
 - [F0222] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A14-T13`, 22 Jan 2025)
-- [F0213] "A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060)." (Quant engine, from prices.csv, `CALC-A14-sector_mom_1m`, 13 Jun 2025)
+- [F0219] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A14-T12`, 25 Oct 2024)
 - [F0211] "A14, price trend vs the market over 6 months: value \+0.3104, pushing the score up (\+0.226)." (Quant engine, from prices.csv, `CALC-A14-mom_6m`, 13 Jun 2025)
+- [F0213] "A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060)." (Quant engine, from prices.csv, `CALC-A14-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A15 (Energy): हल्का नकारात्मक झुकाव
@@ -445,8 +465,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A15 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0241]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0237]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0241] [F0237] [F0234]
+- A15, price trend vs the market over 6 months: value \+0.0256, pushing the score up (\+0.019). [F0226]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0240]
@@ -467,9 +487,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0241] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A15-T15`, 30 May 2025)
 - [F0237] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A15-T14`, 04 Mar 2025)
+- [F0234] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A15-T13`, 05 Dec 2024)
+- [F0226] "A15, price trend vs the market over 6 months: value \+0.0256, pushing the score up (\+0.019)." (Quant engine, from prices.csv, `CALC-A15-mom_6m`, 13 Jun 2025)
 - [F0240] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A15-T15`, 30 May 2025)
 - [F0228] "A15, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A15-sector_mom_1m`, 13 Jun 2025)
-- [F0226] "A15, price trend vs the market over 6 months: value \+0.0256, pushing the score up (\+0.019)." (Quant engine, from prices.csv, `CALC-A15-mom_6m`, 13 Jun 2025)
 
 
 ### A16 (Metals): कोई साफ़ बढ़त नहीं
@@ -477,7 +498,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A16 के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0258]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0258] [F0255] [F0251]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0254]
 
 **पीछे रहने के कारण**
@@ -498,6 +519,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0258] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A16-T14`, 22 Apr 2025)
+- [F0255] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A16-T13`, 23 Jan 2025)
+- [F0251] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A16-T12`, 28 Oct 2024)
 - [F0254] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A16-T13`, 23 Jan 2025)
 - [F0250] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A16-T12`, 28 Oct 2024)
 - [F0244] "A16, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A16-sector_mom_1m`, 13 Jun 2025)
@@ -509,8 +532,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A17 के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0274]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0270]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0274] [F0270] [F0267]
+- A17, price trend vs the market over 6 months: value \+0.3825, pushing the score up (\+0.278). [F0259]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0273]
@@ -531,9 +554,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0274] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A17-T14`, 15 Apr 2025)
 - [F0270] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A17-T13`, 16 Jan 2025)
+- [F0267] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A17-T12`, 21 Oct 2024)
+- [F0259] "A17, price trend vs the market over 6 months: value \+0.3825, pushing the score up (\+0.278)." (Quant engine, from prices.csv, `CALC-A17-mom_6m`, 13 Jun 2025)
 - [F0273] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A17-T14`, 15 Apr 2025)
 - [F0264] "A17, the latest earnings surprise (markets under-react to earnings at first): value -2.3179, pushing the score down (-0.278)." (Quant engine, from earnings.csv, `CALC-A17-sue`, 13 Jun 2025)
-- [F0259] "A17, price trend vs the market over 6 months: value \+0.3825, pushing the score up (\+0.278)." (Quant engine, from prices.csv, `CALC-A17-mom_6m`, 13 Jun 2025)
 
 
 ### A18 (Realty): हल्का नकारात्मक झुकाव
@@ -541,12 +565,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A18 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0292]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0292] [F0288] [F0284]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0287]
 
 **पीछे रहने के कारण**
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0291]
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0283]
+- Demand remained soft this quarter and we expect pressure on margins to continue. [F0291] [F0283]
+- A18, price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028). [F0275]
 
 **सावधानी के कारण**
 - Mixed signals: how close it trades to its 52-week high is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0278] [F0275]
@@ -562,11 +586,13 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0292] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A18-T14`, 26 Mar 2025)
+- [F0288] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A18-T13`, 27 Dec 2024)
+- [F0284] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A18-T12`, 01 Oct 2024)
 - [F0287] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A18-T13`, 27 Dec 2024)
 - [F0291] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T14`, 26 Mar 2025)
 - [F0283] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T12`, 01 Oct 2024)
-- [F0278] "A18, how close it trades to its 52-week high: value \+0.7834, pushing the score up (\+0.016)." (Quant engine, from prices.csv, `CALC-A18-near_high`, 13 Jun 2025)
 - [F0275] "A18, price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028)." (Quant engine, from prices.csv, `CALC-A18-mom_6m`, 13 Jun 2025)
+- [F0278] "A18, how close it trades to its 52-week high: value \+0.7834, pushing the score up (\+0.016)." (Quant engine, from prices.csv, `CALC-A18-near_high`, 13 Jun 2025)
 
 
 ### A19 (Auto): कोई साफ़ बढ़त नहीं
@@ -574,7 +600,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A19 के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0308]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0308] [F0305] [F0301]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0304]
 
 **पीछे रहने के कारण**
@@ -594,6 +620,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0308] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A19-T14`, 06 May 2025)
+- [F0305] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A19-T13`, 06 Feb 2025)
+- [F0301] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A19-T12`, 11 Nov 2024)
 - [F0304] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A19-T13`, 06 Feb 2025)
 - [F0298] "A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161)." (Quant engine, from earnings.csv, `CALC-A19-sue`, 13 Jun 2025)
 - [F0293] "A19, price trend vs the market over 6 months: value \+0.3426, pushing the score up (\+0.249)." (Quant engine, from prices.csv, `CALC-A19-mom_6m`, 13 Jun 2025)
@@ -604,8 +632,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A20 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0325]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0321]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0325] [F0321] [F0318]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0317]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0324]
@@ -626,6 +654,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0325] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A20-T14`, 06 May 2025)
 - [F0321] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A20-T13`, 06 Feb 2025)
+- [F0318] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A20-T12`, 11 Nov 2024)
+- [F0317] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A20-T12`, 11 Nov 2024)
 - [F0324] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A20-T14`, 06 May 2025)
 - [F0309] "A20, price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019)." (Quant engine, from prices.csv, `CALC-A20-mom_6m`, 13 Jun 2025)
 - [F0312] "A20, how close it trades to its 52-week high: value \+0.8601, pushing the score up (\+0.099)." (Quant engine, from prices.csv, `CALC-A20-near_high`, 13 Jun 2025)
@@ -636,8 +666,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A21 के पूरे बाज़ार से बेहतर करने की **55% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0341]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0338]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0341] [F0338] [F0334]
+- A21, price trend vs the market over 6 months: value \+0.2874, pushing the score up (\+0.209). [F0326]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0337]
@@ -657,6 +687,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0341] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A21-T14`, 09 Apr 2025)
 - [F0338] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A21-T13`, 10 Jan 2025)
+- [F0334] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A21-T12`, 15 Oct 2024)
+- [F0326] "A21, price trend vs the market over 6 months: value \+0.2874, pushing the score up (\+0.209)." (Quant engine, from prices.csv, `CALC-A21-mom_6m`, 13 Jun 2025)
 - [F0337] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A21-T13`, 10 Jan 2025)
 - [F0330] "A21, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0213, pushing the score down (-0.139)." (Quant engine, from prices.csv, `CALC-A21-idio_vol`, 13 Jun 2025)
 
@@ -666,12 +698,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A22 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0358]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0355]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0358] [F0355] [F0351]
+- A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083). [F0343]
 
 **पीछे रहने के कारण**
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0354]
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0350]
+- Demand remained soft this quarter and we expect pressure on margins to continue. [F0354] [F0350]
+- A22, price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036). [F0342]
 
 **सावधानी के कारण**
 - Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0343] [F0342]
@@ -688,9 +720,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0358] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A22-T15`, 30 May 2025)
 - [F0355] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A22-T14`, 04 Mar 2025)
+- [F0351] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A22-T13`, 05 Dec 2024)
+- [F0343] "A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083)." (Quant engine, from prices.csv, `CALC-A22-mom_3m`, 13 Jun 2025)
 - [F0354] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T14`, 04 Mar 2025)
 - [F0350] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T13`, 05 Dec 2024)
-- [F0343] "A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083)." (Quant engine, from prices.csv, `CALC-A22-mom_3m`, 13 Jun 2025)
 - [F0342] "A22, price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036)." (Quant engine, from prices.csv, `CALC-A22-mom_6m`, 13 Jun 2025)
 
 
@@ -699,8 +732,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A23 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0374]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0370]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0374] [F0370] [F0367]
+- A23, price trend vs the market over 6 months: value \+0.0248, pushing the score up (\+0.018). [F0359]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0373]
@@ -725,9 +758,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0374] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A23-T14`, 24 Apr 2025)
 - [F0370] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A23-T13`, 27 Jan 2025)
+- [F0367] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A23-T12`, 30 Oct 2024)
+- [F0359] "A23, price trend vs the market over 6 months: value \+0.0248, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A23-mom_6m`, 13 Jun 2025)
 - [F0373] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A23-T14`, 24 Apr 2025)
 - [F0360] "A23, price trend vs the market over 3 months: value -0.1033, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A23-mom_3m`, 13 Jun 2025)
-- [F0359] "A23, price trend vs the market over 6 months: value \+0.0248, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A23-mom_6m`, 13 Jun 2025)
 
 
 ### A24 (Metals): कोई साफ़ बढ़त नहीं
@@ -736,7 +770,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 **बेहतर करने के कारण**
 - We are seeing strong demand and have raised our full-year volume guidance. [F0389]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0390]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0390] [F0386] [F0383]
 
 **पीछे रहने के कारण**
 - A24, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0377]
@@ -757,6 +791,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0389] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A24-T14`, 19 Mar 2025)
 - [F0390] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A24-T14`, 19 Mar 2025)
+- [F0386] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A24-T13`, 20 Dec 2024)
+- [F0383] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A24-T12`, 24 Sep 2024)
 - [F0377] "A24, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A24-sector_mom_1m`, 13 Jun 2025)
 - [F0379] "A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A24-idio_vol`, 13 Jun 2025)
 - [F0375] "A24, price trend vs the market over 6 months: value \+0.2408, pushing the score up (\+0.175)." (Quant engine, from prices.csv, `CALC-A24-mom_6m`, 13 Jun 2025)
@@ -767,8 +803,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A25 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0406]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0402]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0406] [F0402] [F0399]
+- A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103). [F0392]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0405]
@@ -789,9 +825,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0406] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T14`, 31 Mar 2025)
 - [F0402] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T13`, 01 Jan 2025)
+- [F0399] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T12`, 04 Oct 2024)
+- [F0392] "A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103)." (Quant engine, from prices.csv, `CALC-A25-mom_3m`, 13 Jun 2025)
 - [F0405] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A25-T14`, 31 Mar 2025)
 - [F0391] "A25, price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011)." (Quant engine, from prices.csv, `CALC-A25-mom_6m`, 13 Jun 2025)
-- [F0392] "A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103)." (Quant engine, from prices.csv, `CALC-A25-mom_3m`, 13 Jun 2025)
 
 
 ### A26 (Realty): हल्का नकारात्मक झुकाव
@@ -799,8 +836,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A26 के पूरे बाज़ार से बेहतर करने की **46% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0422]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0418]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0422] [F0418] [F0415]
+- A26, price trend vs the market over 6 months: value \+0.1692, pushing the score up (\+0.123). [F0407]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0421]
@@ -820,6 +857,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0422] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A26-T14`, 02 May 2025)
 - [F0418] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A26-T13`, 04 Feb 2025)
+- [F0415] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A26-T12`, 07 Nov 2024)
+- [F0407] "A26, price trend vs the market over 6 months: value \+0.1692, pushing the score up (\+0.123)." (Quant engine, from prices.csv, `CALC-A26-mom_6m`, 13 Jun 2025)
 - [F0421] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A26-T14`, 02 May 2025)
 - [F0408] "A26, price trend vs the market over 3 months: value -0.0271, pushing the score down (-0.014)." (Quant engine, from prices.csv, `CALC-A26-mom_3m`, 13 Jun 2025)
 
@@ -829,8 +868,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A27 के पूरे बाज़ार से बेहतर करने की **54% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0438]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0435]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0438] [F0435] [F0431]
+- A27, price trend vs the market over 6 months: value \+0.5036, pushing the score up (\+0.366). [F0423]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0434]
@@ -850,6 +889,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0438] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A27-T15`, 28 May 2025)
 - [F0435] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A27-T14`, 28 Feb 2025)
+- [F0431] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A27-T13`, 03 Dec 2024)
+- [F0423] "A27, price trend vs the market over 6 months: value \+0.5036, pushing the score up (\+0.366)." (Quant engine, from prices.csv, `CALC-A27-mom_6m`, 13 Jun 2025)
 - [F0434] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A27-T14`, 28 Feb 2025)
 - [F0427] "A27, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0201, pushing the score down (-0.086)." (Quant engine, from prices.csv, `CALC-A27-idio_vol`, 13 Jun 2025)
 
@@ -859,8 +900,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A28 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0453]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0450]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0453] [F0450] [F0447]
+- A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042). [F0440]
 
 **पीछे रहने के कारण**
 - A28, price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029). [F0439]
@@ -881,9 +922,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0453] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T15`, 28 May 2025)
 - [F0450] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T14`, 28 Feb 2025)
+- [F0447] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T13`, 03 Dec 2024)
+- [F0440] "A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042)." (Quant engine, from prices.csv, `CALC-A28-mom_3m`, 13 Jun 2025)
 - [F0439] "A28, price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029)." (Quant engine, from prices.csv, `CALC-A28-mom_6m`, 13 Jun 2025)
 - [F0441] "A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253)." (Quant engine, from prices.csv, `CALC-A28-sector_mom_1m`, 13 Jun 2025)
-- [F0440] "A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042)." (Quant engine, from prices.csv, `CALC-A28-mom_3m`, 13 Jun 2025)
 
 
 ### A29 (IT): हल्का सकारात्मक झुकाव
@@ -891,7 +933,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A29 के पूरे बाज़ार से बेहतर करने की **53% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0469]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0469] [F0466] [F0462]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0465]
 
 **पीछे रहने के कारण**
@@ -911,6 +953,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0469] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A29-T14`, 15 Apr 2025)
+- [F0466] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A29-T13`, 16 Jan 2025)
+- [F0462] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A29-T12`, 21 Oct 2024)
 - [F0465] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A29-T13`, 16 Jan 2025)
 - [F0459] "A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076)." (Quant engine, from earnings.csv, `CALC-A29-sue`, 13 Jun 2025)
 - [F0454] "A29, price trend vs the market over 6 months: value \+0.2359, pushing the score up (\+0.172)." (Quant engine, from prices.csv, `CALC-A29-mom_6m`, 13 Jun 2025)
@@ -921,12 +965,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A30 के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0487]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0483]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0487] [F0483] [F0479]
+- A30, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0176, pushing the score up (\+0.022). [F0474]
 
 **पीछे रहने के कारण**
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0486]
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0482]
+- Demand remained soft this quarter and we expect pressure on margins to continue. [F0486] [F0482] [F0478]
+- A30, price trend vs the market over 6 months: value -0.2725, pushing the score down (-0.099). [F0470]
 
 **सावधानी के कारण**
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0487]
@@ -942,8 +986,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0487] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A30-T15`, 12 Jun 2025)
 - [F0483] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A30-T14`, 17 Mar 2025)
+- [F0479] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A30-T13`, 18 Dec 2024)
+- [F0474] "A30, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0176, pushing the score up (\+0.022)." (Quant engine, from prices.csv, `CALC-A30-idio_vol`, 13 Jun 2025)
 - [F0486] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A30-T15`, 12 Jun 2025)
 - [F0482] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A30-T14`, 17 Mar 2025)
+- [F0478] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A30-T13`, 18 Dec 2024)
+- [F0470] "A30, price trend vs the market over 6 months: value -0.2725, pushing the score down (-0.099)." (Quant engine, from prices.csv, `CALC-A30-mom_6m`, 13 Jun 2025)
 
 
 ### A31 (Energy): कोई साफ़ बढ़त नहीं
@@ -951,8 +999,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A31 के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0503]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0500]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0503] [F0500] [F0497]
+- A31, price trend vs the market over 6 months: value \+0.0254, pushing the score up (\+0.018). [F0488]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0496]
@@ -980,9 +1028,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0503] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A31-T14`, 01 May 2025)
 - [F0500] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A31-T13`, 03 Feb 2025)
+- [F0497] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A31-T12`, 06 Nov 2024)
+- [F0488] "A31, price trend vs the market over 6 months: value \+0.0254, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A31-mom_6m`, 13 Jun 2025)
 - [F0496] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A31-T12`, 06 Nov 2024)
 - [F0489] "A31, price trend vs the market over 3 months: value -0.0908, pushing the score down (-0.048)." (Quant engine, from prices.csv, `CALC-A31-mom_3m`, 13 Jun 2025)
-- [F0488] "A31, price trend vs the market over 6 months: value \+0.0254, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A31-mom_6m`, 13 Jun 2025)
 
 
 ### A32 (Metals): हल्का नकारात्मक झुकाव
@@ -990,8 +1039,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A32 के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0518]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0515]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0518] [F0515] [F0512]
+- A32, the latest earnings surprise (markets under-react to earnings at first): value \+0.6160, pushing the score up (\+0.075). [F0509]
 
 **पीछे रहने के कारण**
 - A32, price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114). [F0504]
@@ -1011,6 +1060,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0518] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T14`, 02 Apr 2025)
 - [F0515] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T13`, 03 Jan 2025)
+- [F0512] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T12`, 08 Oct 2024)
+- [F0509] "A32, the latest earnings surprise (markets under-react to earnings at first): value \+0.6160, pushing the score up (\+0.075)." (Quant engine, from earnings.csv, `CALC-A32-sue`, 13 Jun 2025)
 - [F0504] "A32, price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114)." (Quant engine, from prices.csv, `CALC-A32-mom_6m`, 13 Jun 2025)
 - [F0505] "A32, price trend vs the market over 3 months: value -0.1714, pushing the score down (-0.090)." (Quant engine, from prices.csv, `CALC-A32-mom_3m`, 13 Jun 2025)
 
@@ -1020,7 +1071,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A33 के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0534]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0534] [F0531] [F0527]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0530]
 
 **पीछे रहने के कारण**
@@ -1041,6 +1092,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0534] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A33-T14`, 23 Apr 2025)
+- [F0531] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A33-T13`, 24 Jan 2025)
+- [F0527] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A33-T12`, 29 Oct 2024)
 - [F0530] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A33-T13`, 24 Jan 2025)
 - [F0523] "A33, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0210, pushing the score down (-0.128)." (Quant engine, from prices.csv, `CALC-A33-idio_vol`, 13 Jun 2025)
 - [F0524] "A33, the latest earnings surprise (markets under-react to earnings at first): value -0.8816, pushing the score down (-0.105)." (Quant engine, from earnings.csv, `CALC-A33-sue`, 13 Jun 2025)
@@ -1052,7 +1105,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A34 के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0550]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0550] [F0547] [F0543]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0546]
 
 **पीछे रहने के कारण**
@@ -1073,6 +1126,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0550] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A34-T14`, 27 Mar 2025)
+- [F0547] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A34-T13`, 30 Dec 2024)
+- [F0543] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A34-T12`, 02 Oct 2024)
 - [F0546] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A34-T13`, 30 Dec 2024)
 - [F0535] "A34, price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A34-mom_6m`, 13 Jun 2025)
 - [F0537] "A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A34-sector_mom_1m`, 13 Jun 2025)
@@ -1084,8 +1139,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A35 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- We are seeing strong demand and have raised our full-year volume guidance. [F0566]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0567]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0566] [F0562]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0567] [F0563] [F0559]
 
 **पीछे रहने के कारण**
 - A35, price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082). [F0551]
@@ -1105,7 +1160,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0566] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A35-T15`, 04 Jun 2025)
+- [F0562] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A35-T14`, 07 Mar 2025)
 - [F0567] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A35-T15`, 04 Jun 2025)
+- [F0563] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A35-T14`, 07 Mar 2025)
+- [F0559] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A35-T13`, 10 Dec 2024)
 - [F0551] "A35, price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082)." (Quant engine, from prices.csv, `CALC-A35-mom_6m`, 13 Jun 2025)
 - [F0552] "A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116)." (Quant engine, from prices.csv, `CALC-A35-mom_3m`, 13 Jun 2025)
 - [F0553] "A35, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A35-sector_mom_1m`, 13 Jun 2025)
@@ -1117,7 +1175,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 **बेहतर करने के कारण**
 - We are seeing strong demand and have raised our full-year volume guidance. [F0583]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0584]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0584] [F0580] [F0577]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0576]
@@ -1137,6 +1195,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0583] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A36-T14`, 16 Apr 2025)
 - [F0584] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A36-T14`, 16 Apr 2025)
+- [F0580] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A36-T13`, 17 Jan 2025)
+- [F0577] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A36-T12`, 22 Oct 2024)
 - [F0576] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A36-T12`, 22 Oct 2024)
 - [F0568] "A36, price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069)." (Quant engine, from prices.csv, `CALC-A36-mom_6m`, 13 Jun 2025)
 
@@ -1146,7 +1206,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A37 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0601]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0601] [F0597] [F0593]
 - We are seeing strong demand and have raised our full-year volume guidance. [F0596]
 
 **पीछे रहने के कारण**
@@ -1167,6 +1227,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0601] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A37-T14`, 06 May 2025)
+- [F0597] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A37-T13`, 06 Feb 2025)
+- [F0593] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A37-T12`, 11 Nov 2024)
 - [F0596] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A37-T13`, 06 Feb 2025)
 - [F0600] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A37-T14`, 06 May 2025)
 - [F0585] "A37, price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-A37-mom_6m`, 13 Jun 2025)
@@ -1178,8 +1240,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A38 के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0617]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0613]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0617] [F0613] [F0610]
+- A38, how close it trades to its 52-week high: value \+0.7904, pushing the score up (\+0.024). [F0605]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0616]
@@ -1199,6 +1261,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0617] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A38-T15`, 30 May 2025)
 - [F0613] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A38-T14`, 04 Mar 2025)
+- [F0610] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A38-T13`, 05 Dec 2024)
+- [F0605] "A38, how close it trades to its 52-week high: value \+0.7904, pushing the score up (\+0.024)." (Quant engine, from prices.csv, `CALC-A38-near_high`, 13 Jun 2025)
 - [F0616] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A38-T15`, 30 May 2025)
 - [F0602] "A38, price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062)." (Quant engine, from prices.csv, `CALC-A38-mom_6m`, 13 Jun 2025)
 
@@ -1208,8 +1272,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A39 के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0633]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0630]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0633] [F0630] [F0627]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0626]
 
 **पीछे रहने के कारण**
 - A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
@@ -1229,6 +1293,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0633] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A39-T14`, 25 Apr 2025)
 - [F0630] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A39-T13`, 28 Jan 2025)
+- [F0627] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A39-T12`, 31 Oct 2024)
+- [F0626] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A39-T12`, 31 Oct 2024)
 - [F0620] "A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A39-sector_mom_1m`, 13 Jun 2025)
 - [F0618] "A39, price trend vs the market over 6 months: value \+0.0358, pushing the score up (\+0.026)." (Quant engine, from prices.csv, `CALC-A39-mom_6m`, 13 Jun 2025)
 
@@ -1238,8 +1304,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A40 के पूरे बाज़ार से बेहतर करने की **46% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0649]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0646]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0649] [F0646] [F0643]
+- A40, price trend vs the market over 6 months: value \+0.0337, pushing the score up (\+0.025). [F0634]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0642]
@@ -1262,6 +1328,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0649] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A40-T14`, 16 Apr 2025)
 - [F0646] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A40-T13`, 17 Jan 2025)
+- [F0643] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A40-T12`, 22 Oct 2024)
+- [F0634] "A40, price trend vs the market over 6 months: value \+0.0337, pushing the score up (\+0.025)." (Quant engine, from prices.csv, `CALC-A40-mom_6m`, 13 Jun 2025)
 - [F0642] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A40-T12`, 22 Oct 2024)
 - [F0635] "A40, price trend vs the market over 3 months: value -0.2301, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A40-mom_3m`, 13 Jun 2025)
 
@@ -1271,8 +1339,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A41 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0666]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0663]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0666] [F0663] [F0659]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0658]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0662]
@@ -1293,6 +1361,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0666] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A41-T14`, 28 Apr 2025)
 - [F0663] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A41-T13`, 29 Jan 2025)
+- [F0659] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A41-T12`, 01 Nov 2024)
+- [F0658] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A41-T12`, 01 Nov 2024)
 - [F0662] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A41-T13`, 29 Jan 2025)
 - [F0650] "A41, price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032)." (Quant engine, from prices.csv, `CALC-A41-mom_6m`, 13 Jun 2025)
 - [F0651] "A41, price trend vs the market over 3 months: value \+0.0615, pushing the score up (\+0.064)." (Quant engine, from prices.csv, `CALC-A41-mom_3m`, 13 Jun 2025)
@@ -1304,7 +1374,7 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 **बेहतर करने के कारण**
 - We are seeing strong demand and have raised our full-year volume guidance. [F0682]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0683]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0683] [F0679] [F0676]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0675]
@@ -1325,6 +1395,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0682] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A42-T14`, 30 Apr 2025)
 - [F0683] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T14`, 30 Apr 2025)
+- [F0679] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T13`, 31 Jan 2025)
+- [F0676] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T12`, 05 Nov 2024)
 - [F0675] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A42-T12`, 05 Nov 2024)
 - [F0667] "A42, price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A42-mom_6m`, 13 Jun 2025)
 - [F0670] "A42, how close it trades to its 52-week high: value \+0.7989, pushing the score up (\+0.033)." (Quant engine, from prices.csv, `CALC-A42-near_high`, 13 Jun 2025)
@@ -1335,8 +1407,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A43 के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0699]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0696]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0699] [F0696] [F0693]
+- A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030). [F0686]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0692]
@@ -1357,9 +1429,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0699] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T15`, 12 Jun 2025)
 - [F0696] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T14`, 17 Mar 2025)
+- [F0693] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T13`, 18 Dec 2024)
+- [F0686] "A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A43-sector_mom_1m`, 13 Jun 2025)
 - [F0692] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A43-T13`, 18 Dec 2024)
 - [F0684] "A43, price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070)." (Quant engine, from prices.csv, `CALC-A43-mom_6m`, 13 Jun 2025)
-- [F0686] "A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A43-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A44 (FMCG): हल्का नकारात्मक झुकाव
@@ -1367,8 +1440,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A44 के पूरे बाज़ार से बेहतर करने की **46% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0715]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0712]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0715] [F0712] [F0708]
+- A44, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0115, pushing the score up (\+0.295). [F0704]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0711]
@@ -1388,6 +1461,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0715] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A44-T14`, 31 Mar 2025)
 - [F0712] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A44-T13`, 01 Jan 2025)
+- [F0708] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A44-T12`, 04 Oct 2024)
+- [F0704] "A44, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0115, pushing the score up (\+0.295)." (Quant engine, from prices.csv, `CALC-A44-idio_vol`, 13 Jun 2025)
 - [F0711] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A44-T13`, 01 Jan 2025)
 - [F0700] "A44, price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164)." (Quant engine, from prices.csv, `CALC-A44-mom_6m`, 13 Jun 2025)
 
@@ -1397,8 +1472,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A45 के पूरे बाज़ार से बेहतर करने की **53% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0730]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0727]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0730] [F0727] [F0724]
+- A45, price trend vs the market over 6 months: value \+0.3091, pushing the score up (\+0.225). [F0716]
 
 **पीछे रहने के कारण**
 - इस पक्ष में कोई ठोस बात नहीं।
@@ -1417,6 +1492,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0730] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T14`, 27 Mar 2025)
 - [F0727] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T13`, 30 Dec 2024)
+- [F0724] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A45-T12`, 02 Oct 2024)
+- [F0716] "A45, price trend vs the market over 6 months: value \+0.3091, pushing the score up (\+0.225)." (Quant engine, from prices.csv, `CALC-A45-mom_6m`, 13 Jun 2025)
 
 
 ### A46 (Pharma): हल्का नकारात्मक झुकाव
@@ -1424,12 +1501,12 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A46 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0748]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0744]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0748] [F0744] [F0740]
+- A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174). [F0735]
 
 **पीछे रहने के कारण**
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0747]
-- Demand remained soft this quarter and we expect pressure on margins to continue. [F0743]
+- Demand remained soft this quarter and we expect pressure on margins to continue. [F0747] [F0743] [F0739]
+- A46, price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080). [F0731]
 
 **सावधानी के कारण**
 - Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0735] [F0731]
@@ -1446,9 +1523,11 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0748] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A46-T15`, 05 Jun 2025)
 - [F0744] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A46-T14`, 10 Mar 2025)
+- [F0740] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A46-T13`, 11 Dec 2024)
+- [F0735] "A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174)." (Quant engine, from prices.csv, `CALC-A46-idio_vol`, 13 Jun 2025)
 - [F0747] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T15`, 05 Jun 2025)
 - [F0743] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T14`, 10 Mar 2025)
-- [F0735] "A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174)." (Quant engine, from prices.csv, `CALC-A46-idio_vol`, 13 Jun 2025)
+- [F0739] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T13`, 11 Dec 2024)
 - [F0731] "A46, price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080)." (Quant engine, from prices.csv, `CALC-A46-mom_6m`, 13 Jun 2025)
 
 
@@ -1457,8 +1536,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A47 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0764]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0761]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0764] [F0761] [F0757]
+- A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010). [F0750]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0760]
@@ -1479,9 +1558,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0764] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T15`, 13 Jun 2025)
 - [F0761] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T14`, 18 Mar 2025)
+- [F0757] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T13`, 19 Dec 2024)
+- [F0750] "A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010)." (Quant engine, from prices.csv, `CALC-A47-mom_3m`, 13 Jun 2025)
 - [F0760] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A47-T14`, 18 Mar 2025)
 - [F0749] "A47, price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021)." (Quant engine, from prices.csv, `CALC-A47-mom_6m`, 13 Jun 2025)
-- [F0750] "A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010)." (Quant engine, from prices.csv, `CALC-A47-mom_3m`, 13 Jun 2025)
 
 
 ### A48 (Metals): हल्का सकारात्मक झुकाव
@@ -1489,8 +1569,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A48 के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0779]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0776]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0779] [F0776] [F0773]
+- A48, price trend vs the market over 6 months: value \+0.5511, pushing the score up (\+0.401). [F0765]
 
 **पीछे रहने के कारण**
 - A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
@@ -1510,8 +1590,9 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0779] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A48-T14`, 14 Apr 2025)
 - [F0776] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A48-T13`, 15 Jan 2025)
-- [F0767] "A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A48-sector_mom_1m`, 13 Jun 2025)
+- [F0773] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A48-T12`, 18 Oct 2024)
 - [F0765] "A48, price trend vs the market over 6 months: value \+0.5511, pushing the score up (\+0.401)." (Quant engine, from prices.csv, `CALC-A48-mom_6m`, 13 Jun 2025)
+- [F0767] "A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A48-sector_mom_1m`, 13 Jun 2025)
 
 
 ### A49 (Banking): कोई साफ़ बढ़त नहीं
@@ -1519,8 +1600,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A49 के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **बेहतर करने के कारण**
-- We are seeing strong demand and have raised our full-year volume guidance. [F0796]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0797]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0796] [F0792]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0797] [F0793] [F0789]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0788]
@@ -1540,7 +1621,10 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 _नोट: प्रमाण के उद्धरण मूल भाषा (अंग्रेज़ी) में हैं, ताकि हर शब्द स्रोत से मिलाया जा सके।_
 
 - [F0796] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A49-T15`, 03 Jun 2025)
+- [F0792] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A49-T14`, 06 Mar 2025)
 - [F0797] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A49-T15`, 03 Jun 2025)
+- [F0793] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A49-T14`, 06 Mar 2025)
+- [F0789] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A49-T13`, 09 Dec 2024)
 - [F0788] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A49-T13`, 09 Dec 2024)
 - [F0780] "A49, price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-A49-mom_6m`, 13 Jun 2025)
 - [F0781] "A49, price trend vs the market over 3 months: value \+0.0509, pushing the score up (\+0.053)." (Quant engine, from prices.csv, `CALC-A49-mom_3m`, 13 Jun 2025)
@@ -1551,8 +1635,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 हमारा अनुमान: अगले 4 हफ़्तों में A50 के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **बेहतर करने के कारण**
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0814]
-- Our balance sheet remains healthy and capital expenditure is on plan. [F0811]
+- Our balance sheet remains healthy and capital expenditure is on plan. [F0814] [F0811] [F0807]
+- We are seeing strong demand and have raised our full-year volume guidance. [F0806]
 
 **पीछे रहने के कारण**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0810]
@@ -1573,6 +1657,8 @@ _नोट: प्रमाण के उद्धरण मूल भाषा 
 
 - [F0814] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A50-T14`, 24 Apr 2025)
 - [F0811] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A50-T13`, 27 Jan 2025)
+- [F0807] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A50-T12`, 30 Oct 2024)
+- [F0806] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A50-T12`, 30 Oct 2024)
 - [F0810] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A50-T13`, 27 Jan 2025)
 - [F0798] "A50, price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147)." (Quant engine, from prices.csv, `CALC-A50-mom_6m`, 13 Jun 2025)
 - [F0802] "A50, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.248)." (Quant engine, from prices.csv, `CALC-A50-idio_vol`, 13 Jun 2025)

@@ -108,3 +108,12 @@ def test_stance_words():
     assert stance_for(0.60) == "leans positive" and stance_for(0.40) == "leans negative"
     assert stance_for(0.53) == "slight positive lean" and stance_for(0.47) == "slight negative lean"
     assert stance_for(0.50) == "no clear edge"
+
+
+def test_identical_claims_from_two_sources_become_one_point():
+    from desk.agents.debate import validate_points
+    a = _fact("F1", "Our balance sheet remains healthy and capital expenditure is on plan.")
+    b = _fact("F2", "Our balance sheet remains healthy and capital expenditure is on plan.")
+    raw = {"points": [{"claim": a.passage, "fact_ids": ["F1"]}, {"claim": b.passage, "fact_ids": ["F2"]}]}
+    pts = validate_points(raw, [a, b])
+    assert len(pts) == 1 and pts[0].fact_ids == ["F1", "F2"]

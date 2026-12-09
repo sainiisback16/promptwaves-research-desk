@@ -68,7 +68,7 @@ def _validate(raw: object, facts: dict[str, Fact], unsupported: list[dict] | Non
     claim, cites at least one fact ID from the sheet, carries no injected instructions, and is
     supported by the passages it cites (desk.evidence.support). Dropped claims go to `unsupported`."""
     items = raw.get("points", []) if isinstance(raw, dict) else []
-    points = []
+    points: list[Point] = []
     for item in (items if isinstance(items, list) else [])[:MAX_POINTS]:
         if not isinstance(item, dict):
             continue
@@ -82,7 +82,10 @@ def _validate(raw: object, facts: dict[str, Fact], unsupported: list[dict] | Non
             continue
         ids = list(dict.fromkeys(ids))
         result = support.check(claim, [facts[i].passage for i in ids])
-        if result.supported:
+        same = next((pt for pt in points if pt.claim.casefold() == claim.casefold()), None)
+        if result.supported and same is not None:  # one claim, several sources: one bullet, all citations
+            same.fact_ids += [i for i in ids if i not in same.fact_ids]
+        elif result.supported:
             points.append(Point(claim, ids))
         elif unsupported is not None:
             unsupported.append({"claim": claim, "fact_ids": ids, "reason": result.reason})
@@ -95,9 +98,14 @@ def validate_points(raw: object, facts: list[Fact], unsupported: list[dict] | No
 
 
 def _offline_side(facts: list[Fact], sign: int) -> dict:
-    chosen = sorted([f for f in facts if f.stance == sign], key=lambda f: (f.source_type != "computed", f.date),
-                    reverse=True)[:3]
-    return {"points": [{"claim": f.passage, "fact_ids": [f.fact_id]} for f in chosen]}
+    """Up to three distinct passages; identical text from several documents becomes one cited point."""
+    ranked = sorted([f for f in facts if f.stance == sign], key=lambda f: (f.source_type != "computed", f.date),
+                    reverse=True)
+    by_text: dict[str, list[str]] = {}
+    for f in ranked:
+        if f.passage in by_text or len(by_text) < 3:
+            by_text.setdefault(f.passage, []).append(f.fact_id)
+    return {"points": [{"claim": text, "fact_ids": ids} for text, ids in by_text.items()]}
 
 
 def _offline_skeptic(facts: list[Fact], p: float, ignored: list[dict]) -> dict:
