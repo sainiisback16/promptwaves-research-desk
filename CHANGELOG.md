@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1
+- The 6-month momentum signal was labelled "strong price trend" even when its value was negative. It is now
+  "price trend vs the market over 6 months".
+- The skeptic's mixed-signals point is now worded "Mixed signals: X is pushing the score up, but Y is pushing
+  the score down." The old framing sat just under the claim-support bar once the label changed. A new
+  benchmark guard checks that every claim our own agents write passes the reference judge.
+
 ## 1.2.0 (final build: benchmark-driven, research-backed)
 Every change was measured with a new benchmark suite (`bench/`, `BENCHMARKS.md`) and kept only if it
 beat the recorded baseline.

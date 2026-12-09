@@ -24,6 +24,13 @@ def test_unsupported_claims_are_dropped_and_faithful_ones_kept():
     assert r["unsupported_accepted_rate"] <= 0.05 and r["supported_kept_rate"] >= 0.95
 
 
+def test_every_claim_our_agents_write_passes_the_reference_judge():
+    """Template wording or signal labels must not drift below the support bar (it happened once)."""
+    from bench import citations, data
+    r = citations.natural(seeds=data.SEEDS[:1])
+    assert r["support_precision"] == 1.0, r["unsupported_examples"]
+
+
 def test_bench_cli_compares_with_a_saved_run(tmp_path, monkeypatch, capsys):
     import json
 

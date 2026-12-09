@@ -34,7 +34,7 @@ predict performance on the official data. Re-run the suite on the official datas
 | Brier (20%) | Pooled walk-forward Brier, 6,500 strictly out-of-sample forecasts | 0.2500 | 0.2500 | unchanged (see 2) |
 | Portfolio (15%) | Walk-forward Sharpe / max drawdown / CVaR95, 130 rebalances | 0.36 / 10.8% / 3.0% | same | unchanged (see 4) |
 | Explainability (15%) | Cards that say what would change the view | 0% | **100%** | better |
-| | Flesch reading ease, simple English cards | 79.4 | **80.4** | better |
+| | Flesch reading ease, simple English cards | 79.4 | **79.7** | better |
 | Engineering (10%) | Full offline run | 0.83 s | 1.22 s | worse: hardened firewall, cached after first scan |
 
 \* The natural-output metric uses the same kind of rules as the runtime checker, so part of that gain

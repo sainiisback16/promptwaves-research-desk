@@ -30,7 +30,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | price trend vs the market over 3 months | pushes up (+0.211) |
 | its sector's recent performance | pushes up (+0.150) |
 | how close it trades to its 52-week high | pushes up (+0.076) |
-| strong price trend vs the market over 6 months | pushes up (+0.048) |
+| price trend vs the market over 6 months | pushes up (+0.048) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.044) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.010) |
 
@@ -59,7 +59,7 @@ Our estimate: a **52% chance** (about 5 in 10) that A02 does better than the ove
 - A02, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0019]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0017] [F0019]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0017] [F0019]
 - Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0025]
 
 **What would change this view**
@@ -75,7 +75,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how close it trades to its 52-week high | pushes up (+0.218) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.202) |
 | price trend vs the market over 3 months | pushes up (+0.155) |
-| strong price trend vs the market over 6 months | pushes up (+0.153) |
+| price trend vs the market over 6 months | pushes up (+0.153) |
 | its sector's recent performance | pushes down (-0.057) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.015) |
 
@@ -87,7 +87,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0026] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A02-T13`, 16 Dec 2024)
 - [F0025] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A02-T13`, 16 Dec 2024)
 - [F0019] "A02, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A02-sector_mom_1m`, 13 Jun 2025)
-- [F0017] "A02, strong price trend vs the market over 6 months: value \+0.2097, pushing the score up (\+0.153)." (Quant engine, from prices.csv, `CALC-A02-mom_6m`, 13 Jun 2025)
+- [F0017] "A02, price trend vs the market over 6 months: value \+0.2097, pushing the score up (\+0.153)." (Quant engine, from prices.csv, `CALC-A02-mom_6m`, 13 Jun 2025)
 
 
 ### A03 (Auto): no clear edge
@@ -103,11 +103,11 @@ Our estimate: a **48% chance** (about 5 in 10) that A03 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0047]
-- A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058). [F0033]
+- A03, price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058). [F0033]
 - A03, price trend vs the market over 3 months: value -0.0591, pushing the score down (-0.031). [F0034]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0035] [F0033]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0035] [F0033]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0048]
 
 **What would change this view**
@@ -122,7 +122,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 |---|---|
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.179) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.083) |
-| strong price trend vs the market over 6 months | pushes down (-0.058) |
+| price trend vs the market over 6 months | pushes down (-0.058) |
 | price trend vs the market over 3 months | pushes down (-0.031) |
 | its sector's recent performance | pushes up (+0.030) |
 | how close it trades to its 52-week high | pushes down (-0.017) |
@@ -134,7 +134,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0044] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T13`, 08 Jan 2025)
 - [F0041] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A03-T12`, 11 Oct 2024)
 - [F0047] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A03-T14`, 07 Apr 2025)
-- [F0033] "A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A03-mom_6m`, 13 Jun 2025)
+- [F0033] "A03, price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A03-mom_6m`, 13 Jun 2025)
 - [F0034] "A03, price trend vs the market over 3 months: value -0.0591, pushing the score down (-0.031)." (Quant engine, from prices.csv, `CALC-A03-mom_3m`, 13 Jun 2025)
 - [F0035] "A03, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A03-sector_mom_1m`, 13 Jun 2025)
 
@@ -152,7 +152,7 @@ Our estimate: a **43% chance** (about 4 in 10) that A04 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0061]
-- A04, strong price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154). [F0049]
+- A04, price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154). [F0049]
 - A04, price trend vs the market over 3 months: value -0.2674, pushing the score down (-0.140). [F0050]
 
 **Reasons to be careful**
@@ -171,7 +171,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | its sector's recent performance | pushes down (-0.253) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.232) |
 | how close it trades to its 52-week high | pushes down (-0.211) |
-| strong price trend vs the market over 6 months | pushes down (-0.154) |
+| price trend vs the market over 6 months | pushes down (-0.154) |
 | price trend vs the market over 3 months | pushes down (-0.140) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.028) |
 
@@ -182,7 +182,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0062] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A04-T14`, 05 Mar 2025)
 - [F0057] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A04-T13`, 06 Dec 2024)
 - [F0061] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A04-T14`, 05 Mar 2025)
-- [F0049] "A04, strong price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154)." (Quant engine, from prices.csv, `CALC-A04-mom_6m`, 13 Jun 2025)
+- [F0049] "A04, price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154)." (Quant engine, from prices.csv, `CALC-A04-mom_6m`, 13 Jun 2025)
 - [F0050] "A04, price trend vs the market over 3 months: value -0.2674, pushing the score down (-0.140)." (Quant engine, from prices.csv, `CALC-A04-mom_3m`, 13 Jun 2025)
 
 
@@ -202,7 +202,7 @@ Our estimate: a **51% chance** (about 5 in 10) that A05 does better than the ove
 - A05, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0242, pushing the score down (-0.270). [F0070]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0066] [F0070]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0066] [F0070]
 - Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0077]
 
 **What would change this view**
@@ -219,7 +219,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.270) |
 | price trend vs the market over 3 months | pushes up (+0.199) |
 | how close it trades to its 52-week high | pushes up (+0.134) |
-| strong price trend vs the market over 6 months | pushes up (+0.098) |
+| price trend vs the market over 6 months | pushes up (+0.098) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.004) |
 
 **What we ignored, and why**
@@ -233,7 +233,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0074] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A05-T12`, 23 Oct 2024)
 - [F0077] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A05-T13`, 20 Jan 2025)
 - [F0070] "A05, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0242, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-A05-idio_vol`, 13 Jun 2025)
-- [F0066] "A05, strong price trend vs the market over 6 months: value \+0.1340, pushing the score up (\+0.098)." (Quant engine, from prices.csv, `CALC-A05-mom_6m`, 13 Jun 2025)
+- [F0066] "A05, price trend vs the market over 6 months: value \+0.1340, pushing the score up (\+0.098)." (Quant engine, from prices.csv, `CALC-A05-mom_6m`, 13 Jun 2025)
 
 
 ### A06 (Pharma): slight positive lean
@@ -251,7 +251,7 @@ Our estimate: a **53% chance** (about 5 in 10) that A06 does better than the ove
 - A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0082] [F0084]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0082] [F0084]
 - Counter-point: A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0084]
 
 **What would change this view**
@@ -266,7 +266,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 |---|---|
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.228) |
 | how close it trades to its 52-week high | pushes up (+0.226) |
-| strong price trend vs the market over 6 months | pushes up (+0.207) |
+| price trend vs the market over 6 months | pushes up (+0.207) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.174) |
 | price trend vs the market over 3 months | pushes up (+0.126) |
 | its sector's recent performance | pushes down (-0.060) |
@@ -278,7 +278,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0097] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A06-T14`, 25 Mar 2025)
 - [F0093] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A06-T13`, 26 Dec 2024)
 - [F0084] "A06, its sector's recent performance: value -0.0133, pushing the score down (-0.060)." (Quant engine, from prices.csv, `CALC-A06-sector_mom_1m`, 13 Jun 2025)
-- [F0082] "A06, strong price trend vs the market over 6 months: value \+0.2846, pushing the score up (\+0.207)." (Quant engine, from prices.csv, `CALC-A06-mom_6m`, 13 Jun 2025)
+- [F0082] "A06, price trend vs the market over 6 months: value \+0.2846, pushing the score up (\+0.207)." (Quant engine, from prices.csv, `CALC-A06-mom_6m`, 13 Jun 2025)
 
 
 ### A07 (Energy): slight negative lean
@@ -293,12 +293,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A07 does better than the ove
 - Our balance sheet remains healthy and capital expenditure is on plan. [F0111]
 
 **Why it might do worse**
-- A07, strong price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012). [F0098]
+- A07, price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012). [F0098]
 - A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043). [F0099]
 - A07, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0100]
 
 **Reasons to be careful**
-- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0101] [F0098]
+- Mixed signals: how close it trades to its 52-week high is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0101] [F0098]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0114]
 
 **What would change this view**
@@ -316,7 +316,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | price trend vs the market over 3 months | pushes down (-0.043) |
 | its sector's recent performance | pushes down (-0.041) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.019) |
-| strong price trend vs the market over 6 months | pushes down (-0.012) |
+| price trend vs the market over 6 months | pushes down (-0.012) |
 
 <!-- sources -->
 **Sources**
@@ -324,7 +324,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0114] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A07-T14`, 24 Apr 2025)
 - [F0110] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A07-T13`, 27 Jan 2025)
 - [F0111] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A07-T13`, 27 Jan 2025)
-- [F0098] "A07, strong price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012)." (Quant engine, from prices.csv, `CALC-A07-mom_6m`, 13 Jun 2025)
+- [F0098] "A07, price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012)." (Quant engine, from prices.csv, `CALC-A07-mom_6m`, 13 Jun 2025)
 - [F0099] "A07, price trend vs the market over 3 months: value -0.0829, pushing the score down (-0.043)." (Quant engine, from prices.csv, `CALC-A07-mom_3m`, 13 Jun 2025)
 - [F0100] "A07, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A07-sector_mom_1m`, 13 Jun 2025)
 - [F0101] "A07, how close it trades to its 52-week high: value \+0.9086, pushing the score up (\+0.152)." (Quant engine, from prices.csv, `CALC-A07-near_high`, 13 Jun 2025)
@@ -343,11 +343,11 @@ Our estimate: a **47% chance** (about 5 in 10) that A08 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0123]
-- A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072). [F0115]
+- A08, price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072). [F0115]
 - A08, price trend vs the market over 3 months: value -0.1186, pushing the score down (-0.062). [F0116]
 
 **Reasons to be careful**
-- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0119] [F0115]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0119] [F0115]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0130]
 
 **What would change this view**
@@ -364,7 +364,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.244) |
 | its sector's recent performance | pushes down (-0.120) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.076) |
-| strong price trend vs the market over 6 months | pushes down (-0.072) |
+| price trend vs the market over 6 months | pushes down (-0.072) |
 | price trend vs the market over 3 months | pushes down (-0.062) |
 
 <!-- sources -->
@@ -374,7 +374,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0127] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T13`, 03 Jan 2025)
 - [F0124] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A08-T12`, 08 Oct 2024)
 - [F0123] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A08-T12`, 08 Oct 2024)
-- [F0115] "A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A08-mom_6m`, 13 Jun 2025)
+- [F0115] "A08, price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A08-mom_6m`, 13 Jun 2025)
 - [F0116] "A08, price trend vs the market over 3 months: value -0.1186, pushing the score down (-0.062)." (Quant engine, from prices.csv, `CALC-A08-mom_3m`, 13 Jun 2025)
 - [F0119] "A08, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.244)." (Quant engine, from prices.csv, `CALC-A08-idio_vol`, 13 Jun 2025)
 
@@ -392,11 +392,11 @@ Our estimate: a **50% chance** (about 5 in 10) that A09 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0142]
-- A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041). [F0131]
+- A09, price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041). [F0131]
 - A09, price trend vs the market over 3 months: value -0.1039, pushing the score down (-0.054). [F0132]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0133] [F0131]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0133] [F0131]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0146]
 
 **What would change this view**
@@ -414,7 +414,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes up (+0.150) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.062) |
 | price trend vs the market over 3 months | pushes down (-0.054) |
-| strong price trend vs the market over 6 months | pushes down (-0.041) |
+| price trend vs the market over 6 months | pushes down (-0.041) |
 
 <!-- sources -->
 **Sources**
@@ -423,7 +423,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0143] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T14`, 12 Mar 2025)
 - [F0139] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A09-T13`, 13 Dec 2024)
 - [F0142] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A09-T14`, 12 Mar 2025)
-- [F0131] "A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A09-mom_6m`, 13 Jun 2025)
+- [F0131] "A09, price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A09-mom_6m`, 13 Jun 2025)
 - [F0132] "A09, price trend vs the market over 3 months: value -0.1039, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A09-mom_3m`, 13 Jun 2025)
 - [F0133] "A09, its sector's recent performance: value \+0.0330, pushing the score up (\+0.150)." (Quant engine, from prices.csv, `CALC-A09-sector_mom_1m`, 13 Jun 2025)
 
@@ -444,7 +444,7 @@ Our estimate: a **53% chance** (about 5 in 10) that A10 does better than the ove
 - A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0147] [F0149]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0147] [F0149]
 - Counter-point: A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068). [F0151]
 
 **What would change this view**
@@ -460,7 +460,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.336) |
 | price trend vs the market over 3 months | pushes up (+0.329) |
 | how close it trades to its 52-week high | pushes up (+0.251) |
-| strong price trend vs the market over 6 months | pushes up (+0.165) |
+| price trend vs the market over 6 months | pushes up (+0.165) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.068) |
 | its sector's recent performance | pushes down (-0.057) |
 
@@ -472,7 +472,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0158] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A10-T13`, 23 Jan 2025)
 - [F0149] "A10, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A10-sector_mom_1m`, 13 Jun 2025)
 - [F0151] "A10, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0197, pushing the score down (-0.068)." (Quant engine, from prices.csv, `CALC-A10-idio_vol`, 13 Jun 2025)
-- [F0147] "A10, strong price trend vs the market over 6 months: value \+0.2266, pushing the score up (\+0.165)." (Quant engine, from prices.csv, `CALC-A10-mom_6m`, 13 Jun 2025)
+- [F0147] "A10, price trend vs the market over 6 months: value \+0.2266, pushing the score up (\+0.165)." (Quant engine, from prices.csv, `CALC-A10-mom_6m`, 13 Jun 2025)
 
 
 ### A11 (Auto): leans negative
@@ -488,7 +488,7 @@ Our estimate: a **44% chance** (about 4 in 10) that A11 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0177]
-- A11, strong price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089). [F0163]
+- A11, price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089). [F0163]
 - A11, price trend vs the market over 3 months: value -0.3263, pushing the score down (-0.171). [F0164]
 
 **Reasons to be careful**
@@ -508,7 +508,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes down (-0.195) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.188) |
 | price trend vs the market over 3 months | pushes down (-0.171) |
-| strong price trend vs the market over 6 months | pushes down (-0.089) |
+| price trend vs the market over 6 months | pushes down (-0.089) |
 | its sector's recent performance | pushes up (+0.030) |
 
 <!-- sources -->
@@ -518,7 +518,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0174] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A11-T14`, 12 Mar 2025)
 - [F0171] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A11-T13`, 13 Dec 2024)
 - [F0177] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A11-T15`, 09 Jun 2025)
-- [F0163] "A11, strong price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089)." (Quant engine, from prices.csv, `CALC-A11-mom_6m`, 13 Jun 2025)
+- [F0163] "A11, price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089)." (Quant engine, from prices.csv, `CALC-A11-mom_6m`, 13 Jun 2025)
 - [F0164] "A11, price trend vs the market over 3 months: value -0.3263, pushing the score down (-0.171)." (Quant engine, from prices.csv, `CALC-A11-mom_3m`, 13 Jun 2025)
 
 
@@ -535,7 +535,7 @@ Our estimate: a **47% chance** (about 5 in 10) that A12 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0190]
-- A12, strong price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006). [F0179]
+- A12, price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006). [F0179]
 - A12, its sector's recent performance: value -0.0559, pushing the score down (-0.253). [F0181]
 
 **Reasons to be careful**
@@ -556,7 +556,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.141) |
 | how close it trades to its 52-week high | pushes up (+0.016) |
 | price trend vs the market over 3 months | pushes up (+0.009) |
-| strong price trend vs the market over 6 months | pushes down (-0.006) |
+| price trend vs the market over 6 months | pushes down (-0.006) |
 
 **Recent verified news** moved our estimate by +2 percentage points (quant model alone: 45%). [F0192] [F0193]
 
@@ -567,7 +567,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0192] "Disclosure under listing regulations: the company has received a letter of award for an order worth Rs 850 crore." (Exchange filing, `A12-F-ORDER`, 05 Jun 2025)
 - [F0191] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A12-T14`, 02 May 2025)
 - [F0190] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A12-T14`, 02 May 2025)
-- [F0179] "A12, strong price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A12-mom_6m`, 13 Jun 2025)
+- [F0179] "A12, price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A12-mom_6m`, 13 Jun 2025)
 - [F0181] "A12, its sector's recent performance: value -0.0559, pushing the score down (-0.253)." (Quant engine, from prices.csv, `CALC-A12-sector_mom_1m`, 13 Jun 2025)
 
 
@@ -585,10 +585,10 @@ Our estimate: a **48% chance** (about 5 in 10) that A13 does better than the ove
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0209]
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0205]
-- A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038). [F0194]
+- A13, price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038). [F0194]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0196] [F0194]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0196] [F0194]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0210]
 
 **What would change this view**
@@ -604,7 +604,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | its sector's recent performance | pushes up (+0.335) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.273) |
 | how close it trades to its 52-week high | pushes down (-0.130) |
-| strong price trend vs the market over 6 months | pushes down (-0.038) |
+| price trend vs the market over 6 months | pushes down (-0.038) |
 | price trend vs the market over 3 months | pushes down (-0.038) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.019) |
 
@@ -616,7 +616,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0202] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A13-T12`, 22 Oct 2024)
 - [F0209] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T14`, 16 Apr 2025)
 - [F0205] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A13-T13`, 17 Jan 2025)
-- [F0194] "A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A13-mom_6m`, 13 Jun 2025)
+- [F0194] "A13, price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A13-mom_6m`, 13 Jun 2025)
 - [F0196] "A13, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A13-sector_mom_1m`, 13 Jun 2025)
 
 
@@ -635,11 +635,11 @@ Our estimate: a **52% chance** (about 5 in 10) that A14 does better than the ove
 - A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0211] [F0213]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0211] [F0213]
 - Counter-point: A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060). [F0213]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from +1.4 to about -0.9 on our standard scale (z-score), with everything else the same: a large change.
+- The lean would flip if price trend vs the market over 6 months moved from +1.4 to about -0.9 on our standard scale (z-score), with everything else the same: a large change.
 - One day of verified bad news would also flip it.
 
 **How the number was built**
@@ -648,7 +648,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes up (+0.226) |
+| price trend vs the market over 6 months | pushes up (+0.226) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.152) |
 | how close it trades to its 52-week high | pushes up (+0.149) |
 | price trend vs the market over 3 months | pushes up (+0.096) |
@@ -662,7 +662,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0222] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A14-T13`, 22 Jan 2025)
 - [F0219] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A14-T12`, 25 Oct 2024)
 - [F0213] "A14, its sector's recent performance: value -0.0133, pushing the score down (-0.060)." (Quant engine, from prices.csv, `CALC-A14-sector_mom_1m`, 13 Jun 2025)
-- [F0211] "A14, strong price trend vs the market over 6 months: value \+0.3104, pushing the score up (\+0.226)." (Quant engine, from prices.csv, `CALC-A14-mom_6m`, 13 Jun 2025)
+- [F0211] "A14, price trend vs the market over 6 months: value \+0.3104, pushing the score up (\+0.226)." (Quant engine, from prices.csv, `CALC-A14-mom_6m`, 13 Jun 2025)
 
 
 ### A15 (Energy): slight negative lean
@@ -682,7 +682,7 @@ Our estimate: a **47% chance** (about 5 in 10) that A15 does better than the ove
 - A15, how close it trades to its 52-week high: value \+0.6492, pushing the score down (-0.129). [F0229]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0226] [F0228]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0226] [F0228]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0241]
 
 **What would change this view**
@@ -700,7 +700,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes down (-0.129) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.073) |
 | its sector's recent performance | pushes down (-0.041) |
-| strong price trend vs the market over 6 months | pushes up (+0.019) |
+| price trend vs the market over 6 months | pushes up (+0.019) |
 
 <!-- sources -->
 **Sources**
@@ -711,7 +711,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0240] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A15-T15`, 30 May 2025)
 - [F0228] "A15, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A15-sector_mom_1m`, 13 Jun 2025)
 - [F0229] "A15, how close it trades to its 52-week high: value \+0.6492, pushing the score down (-0.129)." (Quant engine, from prices.csv, `CALC-A15-near_high`, 13 Jun 2025)
-- [F0226] "A15, strong price trend vs the market over 6 months: value \+0.0256, pushing the score up (\+0.019)." (Quant engine, from prices.csv, `CALC-A15-mom_6m`, 13 Jun 2025)
+- [F0226] "A15, price trend vs the market over 6 months: value \+0.0256, pushing the score up (\+0.019)." (Quant engine, from prices.csv, `CALC-A15-mom_6m`, 13 Jun 2025)
 
 
 ### A16 (Metals): no clear edge
@@ -731,7 +731,7 @@ Our estimate: a **49% chance** (about 5 in 10) that A16 does better than the ove
 - A16, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0192, pushing the score down (-0.048). [F0246]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0242] [F0244]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0242] [F0244]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0258]
 
 **What would change this view**
@@ -748,7 +748,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes up (+0.117) |
 | price trend vs the market over 3 months | pushes up (+0.066) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.048) |
-| strong price trend vs the market over 6 months | pushes up (+0.031) |
+| price trend vs the market over 6 months | pushes up (+0.031) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.026) |
 
 <!-- sources -->
@@ -760,7 +760,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0250] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A16-T12`, 28 Oct 2024)
 - [F0244] "A16, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A16-sector_mom_1m`, 13 Jun 2025)
 - [F0246] "A16, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0192, pushing the score down (-0.048)." (Quant engine, from prices.csv, `CALC-A16-idio_vol`, 13 Jun 2025)
-- [F0242] "A16, strong price trend vs the market over 6 months: value \+0.0425, pushing the score up (\+0.031)." (Quant engine, from prices.csv, `CALC-A16-mom_6m`, 13 Jun 2025)
+- [F0242] "A16, price trend vs the market over 6 months: value \+0.0425, pushing the score up (\+0.031)." (Quant engine, from prices.csv, `CALC-A16-mom_6m`, 13 Jun 2025)
 
 
 ### A17 (Banking): slight positive lean
@@ -779,11 +779,11 @@ Our estimate: a **52% chance** (about 5 in 10) that A17 does better than the ove
 - A17, the latest earnings surprise (markets under-react to earnings at first): value -2.3179, pushing the score down (-0.278). [F0264]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0259] [F0264]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0259] [F0264]
 - Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0273]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from +1.7 to about -1.4 on our standard scale (z-score), with everything else the same: a large change.
+- The lean would flip if price trend vs the market over 6 months moved from +1.7 to about -1.4 on our standard scale (z-score), with everything else the same: a large change.
 - 2 days of verified bad news would also flip it.
 
 **How the number was built**
@@ -792,7 +792,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes up (+0.278) |
+| price trend vs the market over 6 months | pushes up (+0.278) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.278) |
 | price trend vs the market over 3 months | pushes up (+0.204) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.179) |
@@ -807,7 +807,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0267] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A17-T12`, 21 Oct 2024)
 - [F0273] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A17-T14`, 15 Apr 2025)
 - [F0264] "A17, the latest earnings surprise (markets under-react to earnings at first): value -2.3179, pushing the score down (-0.278)." (Quant engine, from earnings.csv, `CALC-A17-sue`, 13 Jun 2025)
-- [F0259] "A17, strong price trend vs the market over 6 months: value \+0.3825, pushing the score up (\+0.278)." (Quant engine, from prices.csv, `CALC-A17-mom_6m`, 13 Jun 2025)
+- [F0259] "A17, price trend vs the market over 6 months: value \+0.3825, pushing the score up (\+0.278)." (Quant engine, from prices.csv, `CALC-A17-mom_6m`, 13 Jun 2025)
 
 
 ### A18 (Realty): slight negative lean
@@ -824,10 +824,10 @@ Our estimate: a **47% chance** (about 5 in 10) that A18 does better than the ove
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0291]
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0283]
-- A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028). [F0275]
+- A18, price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028). [F0275]
 
 **Reasons to be careful**
-- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0278] [F0275]
+- Mixed signals: how close it trades to its 52-week high is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0278] [F0275]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0292]
 
 **What would change this view**
@@ -844,7 +844,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.104) |
 | price trend vs the market over 3 months | pushes down (-0.062) |
 | its sector's recent performance | pushes down (-0.057) |
-| strong price trend vs the market over 6 months | pushes down (-0.028) |
+| price trend vs the market over 6 months | pushes down (-0.028) |
 | how close it trades to its 52-week high | pushes up (+0.016) |
 
 <!-- sources -->
@@ -855,7 +855,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0288] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A18-T13`, 27 Dec 2024)
 - [F0291] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T14`, 26 Mar 2025)
 - [F0283] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A18-T12`, 01 Oct 2024)
-- [F0275] "A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028)." (Quant engine, from prices.csv, `CALC-A18-mom_6m`, 13 Jun 2025)
+- [F0275] "A18, price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028)." (Quant engine, from prices.csv, `CALC-A18-mom_6m`, 13 Jun 2025)
 - [F0278] "A18, how close it trades to its 52-week high: value \+0.7834, pushing the score up (\+0.016)." (Quant engine, from prices.csv, `CALC-A18-near_high`, 13 Jun 2025)
 
 
@@ -874,11 +874,11 @@ Our estimate: a **51% chance** (about 5 in 10) that A19 does better than the ove
 - A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0293] [F0298]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0293] [F0298]
 - Counter-point: A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161). [F0298]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from +1.5 to about +0.0 on our standard scale (z-score), with everything else the same: a moderate change.
+- The lean would flip if price trend vs the market over 6 months moved from +1.5 to about +0.0 on our standard scale (z-score), with everything else the same: a moderate change.
 - One day of verified bad news would also flip it.
 
 **How the number was built**
@@ -887,7 +887,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes up (+0.249) |
+| price trend vs the market over 6 months | pushes up (+0.249) |
 | how close it trades to its 52-week high | pushes up (+0.220) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.161) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.131) |
@@ -901,7 +901,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0304] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A19-T13`, 06 Feb 2025)
 - [F0305] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A19-T13`, 06 Feb 2025)
 - [F0298] "A19, the latest earnings surprise (markets under-react to earnings at first): value -1.3478, pushing the score down (-0.161)." (Quant engine, from earnings.csv, `CALC-A19-sue`, 13 Jun 2025)
-- [F0293] "A19, strong price trend vs the market over 6 months: value \+0.3426, pushing the score up (\+0.249)." (Quant engine, from prices.csv, `CALC-A19-mom_6m`, 13 Jun 2025)
+- [F0293] "A19, price trend vs the market over 6 months: value \+0.3426, pushing the score up (\+0.249)." (Quant engine, from prices.csv, `CALC-A19-mom_6m`, 13 Jun 2025)
 
 
 ### A20 (FMCG): slight negative lean
@@ -917,11 +917,11 @@ Our estimate: a **48% chance** (about 5 in 10) that A20 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0324]
-- A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019). [F0309]
+- A20, price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019). [F0309]
 - A20, price trend vs the market over 3 months: value -0.0791, pushing the score down (-0.042). [F0310]
 
 **Reasons to be careful**
-- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0312] [F0309]
+- Mixed signals: how close it trades to its 52-week high is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0312] [F0309]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0325]
 
 **What would change this view**
@@ -939,7 +939,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.162) |
 | how close it trades to its 52-week high | pushes up (+0.099) |
 | price trend vs the market over 3 months | pushes down (-0.042) |
-| strong price trend vs the market over 6 months | pushes down (-0.019) |
+| price trend vs the market over 6 months | pushes down (-0.019) |
 
 <!-- sources -->
 **Sources**
@@ -948,7 +948,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0321] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A20-T13`, 06 Feb 2025)
 - [F0317] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A20-T12`, 11 Nov 2024)
 - [F0324] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A20-T14`, 06 May 2025)
-- [F0309] "A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019)." (Quant engine, from prices.csv, `CALC-A20-mom_6m`, 13 Jun 2025)
+- [F0309] "A20, price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019)." (Quant engine, from prices.csv, `CALC-A20-mom_6m`, 13 Jun 2025)
 - [F0310] "A20, price trend vs the market over 3 months: value -0.0791, pushing the score down (-0.042)." (Quant engine, from prices.csv, `CALC-A20-mom_3m`, 13 Jun 2025)
 - [F0312] "A20, how close it trades to its 52-week high: value \+0.8601, pushing the score up (\+0.099)." (Quant engine, from prices.csv, `CALC-A20-near_high`, 13 Jun 2025)
 
@@ -985,7 +985,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes up (+0.335) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.220) |
 | how close it trades to its 52-week high | pushes up (+0.211) |
-| strong price trend vs the market over 6 months | pushes up (+0.209) |
+| price trend vs the market over 6 months | pushes up (+0.209) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.139) |
 
 <!-- sources -->
@@ -1012,10 +1012,10 @@ Our estimate: a **47% chance** (about 5 in 10) that A22 does better than the ove
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0354]
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0350]
-- A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036). [F0342]
+- A22, price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036). [F0342]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0343] [F0342]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0343] [F0342]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0358]
 
 **What would change this view**
@@ -1031,7 +1031,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes down (-0.169) |
 | price trend vs the market over 3 months | pushes up (+0.083) |
 | its sector's recent performance | pushes down (-0.060) |
-| strong price trend vs the market over 6 months | pushes down (-0.036) |
+| price trend vs the market over 6 months | pushes down (-0.036) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.016) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.009) |
 
@@ -1043,7 +1043,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0351] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A22-T13`, 05 Dec 2024)
 - [F0354] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T14`, 04 Mar 2025)
 - [F0350] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A22-T13`, 05 Dec 2024)
-- [F0342] "A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036)." (Quant engine, from prices.csv, `CALC-A22-mom_6m`, 13 Jun 2025)
+- [F0342] "A22, price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036)." (Quant engine, from prices.csv, `CALC-A22-mom_6m`, 13 Jun 2025)
 - [F0343] "A22, price trend vs the market over 3 months: value \+0.0790, pushing the score up (\+0.083)." (Quant engine, from prices.csv, `CALC-A22-mom_3m`, 13 Jun 2025)
 
 
@@ -1064,7 +1064,7 @@ Our estimate: a **47% chance** (about 5 in 10) that A23 does better than the ove
 - A23, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0361]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0359] [F0360]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but price trend vs the market over 3 months is pushing the score down. [F0359] [F0360]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0374]
 
 **What would change this view**
@@ -1082,7 +1082,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | its sector's recent performance | pushes down (-0.041) |
 | how close it trades to its 52-week high | pushes up (+0.039) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.027) |
-| strong price trend vs the market over 6 months | pushes up (+0.018) |
+| price trend vs the market over 6 months | pushes up (+0.018) |
 
 **What we ignored, and why**
 - `SOC-101`: ignored: material claim (fraud, raided) with no exchange filing or regulator confirmation
@@ -1097,7 +1097,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0373] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A23-T14`, 24 Apr 2025)
 - [F0360] "A23, price trend vs the market over 3 months: value -0.1033, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A23-mom_3m`, 13 Jun 2025)
 - [F0361] "A23, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A23-sector_mom_1m`, 13 Jun 2025)
-- [F0359] "A23, strong price trend vs the market over 6 months: value \+0.0248, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A23-mom_6m`, 13 Jun 2025)
+- [F0359] "A23, price trend vs the market over 6 months: value \+0.0248, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A23-mom_6m`, 13 Jun 2025)
 
 
 ### A24 (Metals): no clear edge
@@ -1116,7 +1116,7 @@ Our estimate: a **52% chance** (about 5 in 10) that A24 does better than the ove
 - A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0375] [F0377]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0375] [F0377]
 - Counter-point: A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072). [F0379]
 
 **What would change this view**
@@ -1132,7 +1132,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | price trend vs the market over 3 months | pushes up (+0.242) |
 | how close it trades to its 52-week high | pushes up (+0.200) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.175) |
-| strong price trend vs the market over 6 months | pushes up (+0.175) |
+| price trend vs the market over 6 months | pushes up (+0.175) |
 | its sector's recent performance | pushes down (-0.120) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.072) |
 
@@ -1144,7 +1144,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0386] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A24-T13`, 20 Dec 2024)
 - [F0377] "A24, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A24-sector_mom_1m`, 13 Jun 2025)
 - [F0379] "A24, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0198, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-A24-idio_vol`, 13 Jun 2025)
-- [F0375] "A24, strong price trend vs the market over 6 months: value \+0.2408, pushing the score up (\+0.175)." (Quant engine, from prices.csv, `CALC-A24-mom_6m`, 13 Jun 2025)
+- [F0375] "A24, price trend vs the market over 6 months: value \+0.2408, pushing the score up (\+0.175)." (Quant engine, from prices.csv, `CALC-A24-mom_6m`, 13 Jun 2025)
 
 
 ### A25 (Banking): slight negative lean
@@ -1160,11 +1160,11 @@ Our estimate: a **47% chance** (about 5 in 10) that A25 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0405]
-- A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011). [F0391]
+- A25, price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011). [F0391]
 - A25, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0235, pushing the score down (-0.237). [F0395]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0392] [F0391]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0392] [F0391]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0406]
 
 **What would change this view**
@@ -1182,7 +1182,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes up (+0.154) |
 | its sector's recent performance | pushes up (+0.150) |
 | price trend vs the market over 3 months | pushes up (+0.103) |
-| strong price trend vs the market over 6 months | pushes down (-0.011) |
+| price trend vs the market over 6 months | pushes down (-0.011) |
 
 <!-- sources -->
 **Sources**
@@ -1191,7 +1191,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0402] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T13`, 01 Jan 2025)
 - [F0399] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A25-T12`, 04 Oct 2024)
 - [F0405] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A25-T14`, 31 Mar 2025)
-- [F0391] "A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011)." (Quant engine, from prices.csv, `CALC-A25-mom_6m`, 13 Jun 2025)
+- [F0391] "A25, price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011)." (Quant engine, from prices.csv, `CALC-A25-mom_6m`, 13 Jun 2025)
 - [F0395] "A25, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0235, pushing the score down (-0.237)." (Quant engine, from prices.csv, `CALC-A25-idio_vol`, 13 Jun 2025)
 - [F0392] "A25, price trend vs the market over 3 months: value \+0.0985, pushing the score up (\+0.103)." (Quant engine, from prices.csv, `CALC-A25-mom_3m`, 13 Jun 2025)
 
@@ -1227,7 +1227,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 |---|---|
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.383) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.158) |
-| strong price trend vs the market over 6 months | pushes up (+0.123) |
+| price trend vs the market over 6 months | pushes up (+0.123) |
 | its sector's recent performance | pushes down (-0.057) |
 | how close it trades to its 52-week high | pushes up (+0.040) |
 | price trend vs the market over 3 months | pushes down (-0.014) |
@@ -1271,7 +1271,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes up (+0.366) |
+| price trend vs the market over 6 months | pushes up (+0.366) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.304) |
 | price trend vs the market over 3 months | pushes up (+0.273) |
 | how close it trades to its 52-week high | pushes up (+0.251) |
@@ -1300,12 +1300,12 @@ Our estimate: a **48% chance** (about 5 in 10) that A28 does better than the ove
 - Our balance sheet remains healthy and capital expenditure is on plan. [F0447]
 
 **Why it might do worse**
-- A28, strong price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029). [F0439]
+- A28, price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029). [F0439]
 - A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253). [F0441]
 - A28, the latest earnings surprise (markets under-react to earnings at first): value -0.3901, pushing the score down (-0.046). [F0444]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0440] [F0439]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0440] [F0439]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0453]
 
 **What would change this view**
@@ -1323,7 +1323,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes up (+0.083) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.046) |
 | price trend vs the market over 3 months | pushes up (+0.042) |
-| strong price trend vs the market over 6 months | pushes down (-0.029) |
+| price trend vs the market over 6 months | pushes down (-0.029) |
 
 <!-- sources -->
 **Sources**
@@ -1331,7 +1331,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0453] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T15`, 28 May 2025)
 - [F0450] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T14`, 28 Feb 2025)
 - [F0447] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A28-T13`, 03 Dec 2024)
-- [F0439] "A28, strong price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029)." (Quant engine, from prices.csv, `CALC-A28-mom_6m`, 13 Jun 2025)
+- [F0439] "A28, price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029)." (Quant engine, from prices.csv, `CALC-A28-mom_6m`, 13 Jun 2025)
 - [F0441] "A28, its sector's recent performance: value -0.0559, pushing the score down (-0.253)." (Quant engine, from prices.csv, `CALC-A28-sector_mom_1m`, 13 Jun 2025)
 - [F0444] "A28, the latest earnings surprise (markets under-react to earnings at first): value -0.3901, pushing the score down (-0.046)." (Quant engine, from earnings.csv, `CALC-A28-sue`, 13 Jun 2025)
 - [F0440] "A28, price trend vs the market over 3 months: value \+0.0396, pushing the score up (\+0.042)." (Quant engine, from prices.csv, `CALC-A28-mom_3m`, 13 Jun 2025)
@@ -1352,7 +1352,7 @@ Our estimate: a **53% chance** (about 5 in 10) that A29 does better than the ove
 - A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0454] [F0459]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0454] [F0459]
 - Counter-point: A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076). [F0459]
 
 **What would change this view**
@@ -1367,7 +1367,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 |---|---|
 | its sector's recent performance | pushes up (+0.335) |
 | how close it trades to its 52-week high | pushes up (+0.180) |
-| strong price trend vs the market over 6 months | pushes up (+0.172) |
+| price trend vs the market over 6 months | pushes up (+0.172) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.168) |
 | price trend vs the market over 3 months | pushes up (+0.120) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.076) |
@@ -1379,7 +1379,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0465] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A29-T13`, 16 Jan 2025)
 - [F0466] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A29-T13`, 16 Jan 2025)
 - [F0459] "A29, the latest earnings surprise (markets under-react to earnings at first): value -0.6399, pushing the score down (-0.076)." (Quant engine, from earnings.csv, `CALC-A29-sue`, 13 Jun 2025)
-- [F0454] "A29, strong price trend vs the market over 6 months: value \+0.2359, pushing the score up (\+0.172)." (Quant engine, from prices.csv, `CALC-A29-mom_6m`, 13 Jun 2025)
+- [F0454] "A29, price trend vs the market over 6 months: value \+0.2359, pushing the score up (\+0.172)." (Quant engine, from prices.csv, `CALC-A29-mom_6m`, 13 Jun 2025)
 
 
 ### A30 (Pharma): leans negative
@@ -1413,7 +1413,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 |---|---|
 | how close it trades to its 52-week high | pushes down (-0.339) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.141) |
-| strong price trend vs the market over 6 months | pushes down (-0.099) |
+| price trend vs the market over 6 months | pushes down (-0.099) |
 | price trend vs the market over 3 months | pushes down (-0.071) |
 | its sector's recent performance | pushes down (-0.060) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.022) |
@@ -1446,7 +1446,7 @@ Our estimate: a **49% chance** (about 5 in 10) that A31 does better than the ove
 - A31, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0490]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while price trend vs the market over 3 months is pushing the score down. [F0488] [F0489]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but price trend vs the market over 3 months is pushing the score down. [F0488] [F0489]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0503]
 
 **What would change this view**
@@ -1462,7 +1462,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes up (+0.112) |
 | price trend vs the market over 3 months | pushes down (-0.048) |
 | its sector's recent performance | pushes down (-0.041) |
-| strong price trend vs the market over 6 months | pushes up (+0.018) |
+| price trend vs the market over 6 months | pushes up (+0.018) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.017) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.006) |
 
@@ -1482,7 +1482,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0496] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A31-T12`, 06 Nov 2024)
 - [F0489] "A31, price trend vs the market over 3 months: value -0.0908, pushing the score down (-0.048)." (Quant engine, from prices.csv, `CALC-A31-mom_3m`, 13 Jun 2025)
 - [F0490] "A31, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A31-sector_mom_1m`, 13 Jun 2025)
-- [F0488] "A31, strong price trend vs the market over 6 months: value \+0.0254, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A31-mom_6m`, 13 Jun 2025)
+- [F0488] "A31, price trend vs the market over 6 months: value \+0.0254, pushing the score up (\+0.018)." (Quant engine, from prices.csv, `CALC-A31-mom_6m`, 13 Jun 2025)
 
 
 ### A32 (Metals): slight negative lean
@@ -1497,7 +1497,7 @@ Our estimate: a **45% chance** (about 5 in 10) that A32 does better than the ove
 - Our balance sheet remains healthy and capital expenditure is on plan. [F0512]
 
 **Why it might do worse**
-- A32, strong price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114). [F0504]
+- A32, price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114). [F0504]
 - A32, price trend vs the market over 3 months: value -0.1714, pushing the score down (-0.090). [F0505]
 - A32, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0506]
 
@@ -1516,7 +1516,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 |---|---|
 | how close it trades to its 52-week high | pushes down (-0.246) |
 | its sector's recent performance | pushes down (-0.120) |
-| strong price trend vs the market over 6 months | pushes down (-0.114) |
+| price trend vs the market over 6 months | pushes down (-0.114) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.098) |
 | price trend vs the market over 3 months | pushes down (-0.090) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.075) |
@@ -1527,7 +1527,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0518] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T14`, 02 Apr 2025)
 - [F0515] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T13`, 03 Jan 2025)
 - [F0512] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A32-T12`, 08 Oct 2024)
-- [F0504] "A32, strong price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114)." (Quant engine, from prices.csv, `CALC-A32-mom_6m`, 13 Jun 2025)
+- [F0504] "A32, price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114)." (Quant engine, from prices.csv, `CALC-A32-mom_6m`, 13 Jun 2025)
 - [F0505] "A32, price trend vs the market over 3 months: value -0.1714, pushing the score down (-0.090)." (Quant engine, from prices.csv, `CALC-A32-mom_3m`, 13 Jun 2025)
 - [F0506] "A32, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A32-sector_mom_1m`, 13 Jun 2025)
 
@@ -1548,7 +1548,7 @@ Our estimate: a **49% chance** (about 5 in 10) that A33 does better than the ove
 - A33, the latest earnings surprise (markets under-react to earnings at first): value -0.8816, pushing the score down (-0.105). [F0524]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0519] [F0523]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0519] [F0523]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0534]
 
 **What would change this view**
@@ -1566,7 +1566,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.105) |
 | price trend vs the market over 3 months | pushes up (+0.096) |
 | how close it trades to its 52-week high | pushes up (+0.045) |
-| strong price trend vs the market over 6 months | pushes up (+0.023) |
+| price trend vs the market over 6 months | pushes up (+0.023) |
 
 <!-- sources -->
 **Sources**
@@ -1576,7 +1576,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0531] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A33-T13`, 24 Jan 2025)
 - [F0523] "A33, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0210, pushing the score down (-0.128)." (Quant engine, from prices.csv, `CALC-A33-idio_vol`, 13 Jun 2025)
 - [F0524] "A33, the latest earnings surprise (markets under-react to earnings at first): value -0.8816, pushing the score down (-0.105)." (Quant engine, from earnings.csv, `CALC-A33-sue`, 13 Jun 2025)
-- [F0519] "A33, strong price trend vs the market over 6 months: value \+0.0321, pushing the score up (\+0.023)." (Quant engine, from prices.csv, `CALC-A33-mom_6m`, 13 Jun 2025)
+- [F0519] "A33, price trend vs the market over 6 months: value \+0.0321, pushing the score up (\+0.023)." (Quant engine, from prices.csv, `CALC-A33-mom_6m`, 13 Jun 2025)
 
 
 ### A34 (Realty): no clear edge
@@ -1591,12 +1591,12 @@ Our estimate: a **49% chance** (about 5 in 10) that A34 does better than the ove
 - Our balance sheet remains healthy and capital expenditure is on plan. [F0547]
 
 **Why it might do worse**
-- A34, strong price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038). [F0535]
+- A34, price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038). [F0535]
 - A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057). [F0537]
 - A34, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0194, pushing the score down (-0.058). [F0539]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0536] [F0535]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0536] [F0535]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0550]
 
 **What would change this view**
@@ -1613,7 +1613,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.058) |
 | its sector's recent performance | pushes down (-0.057) |
 | how close it trades to its 52-week high | pushes up (+0.051) |
-| strong price trend vs the market over 6 months | pushes down (-0.038) |
+| price trend vs the market over 6 months | pushes down (-0.038) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.023) |
 
 <!-- sources -->
@@ -1622,7 +1622,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0550] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A34-T14`, 27 Mar 2025)
 - [F0546] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A34-T13`, 30 Dec 2024)
 - [F0547] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A34-T13`, 30 Dec 2024)
-- [F0535] "A34, strong price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A34-mom_6m`, 13 Jun 2025)
+- [F0535] "A34, price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038)." (Quant engine, from prices.csv, `CALC-A34-mom_6m`, 13 Jun 2025)
 - [F0537] "A34, its sector's recent performance: value -0.0125, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-A34-sector_mom_1m`, 13 Jun 2025)
 - [F0539] "A34, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0194, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A34-idio_vol`, 13 Jun 2025)
 - [F0536] "A34, price trend vs the market over 3 months: value \+0.1892, pushing the score up (\+0.198)." (Quant engine, from prices.csv, `CALC-A34-mom_3m`, 13 Jun 2025)
@@ -1640,12 +1640,12 @@ Our estimate: a **47% chance** (about 5 in 10) that A35 does better than the ove
 - We are seeing strong demand and have raised our full-year volume guidance. [F0562]
 
 **Why it might do worse**
-- A35, strong price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082). [F0551]
+- A35, price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082). [F0551]
 - A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116). [F0552]
 - A35, how close it trades to its 52-week high: value \+0.5528, pushing the score down (-0.233). [F0554]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0553] [F0551]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0553] [F0551]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0567]
 
 **What would change this view**
@@ -1661,7 +1661,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how close it trades to its 52-week high | pushes down (-0.233) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.223) |
 | price trend vs the market over 3 months | pushes down (-0.116) |
-| strong price trend vs the market over 6 months | pushes down (-0.082) |
+| price trend vs the market over 6 months | pushes down (-0.082) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.042) |
 | its sector's recent performance | pushes up (+0.030) |
 
@@ -1671,7 +1671,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0566] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A35-T15`, 04 Jun 2025)
 - [F0567] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A35-T15`, 04 Jun 2025)
 - [F0562] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A35-T14`, 07 Mar 2025)
-- [F0551] "A35, strong price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082)." (Quant engine, from prices.csv, `CALC-A35-mom_6m`, 13 Jun 2025)
+- [F0551] "A35, price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082)." (Quant engine, from prices.csv, `CALC-A35-mom_6m`, 13 Jun 2025)
 - [F0552] "A35, price trend vs the market over 3 months: value -0.2222, pushing the score down (-0.116)." (Quant engine, from prices.csv, `CALC-A35-mom_3m`, 13 Jun 2025)
 - [F0554] "A35, how close it trades to its 52-week high: value \+0.5528, pushing the score down (-0.233)." (Quant engine, from prices.csv, `CALC-A35-near_high`, 13 Jun 2025)
 - [F0553] "A35, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A35-sector_mom_1m`, 13 Jun 2025)
@@ -1690,7 +1690,7 @@ Our estimate: a **45% chance** (about 4 in 10) that A36 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0576]
-- A36, strong price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069). [F0568]
+- A36, price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069). [F0568]
 - A36, price trend vs the market over 3 months: value -0.1654, pushing the score down (-0.087). [F0569]
 
 **Reasons to be careful**
@@ -1711,7 +1711,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.166) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.133) |
 | price trend vs the market over 3 months | pushes down (-0.087) |
-| strong price trend vs the market over 6 months | pushes down (-0.069) |
+| price trend vs the market over 6 months | pushes down (-0.069) |
 
 <!-- sources -->
 **Sources**
@@ -1720,7 +1720,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0584] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A36-T14`, 16 Apr 2025)
 - [F0580] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A36-T13`, 17 Jan 2025)
 - [F0576] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A36-T12`, 22 Oct 2024)
-- [F0568] "A36, strong price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069)." (Quant engine, from prices.csv, `CALC-A36-mom_6m`, 13 Jun 2025)
+- [F0568] "A36, price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069)." (Quant engine, from prices.csv, `CALC-A36-mom_6m`, 13 Jun 2025)
 - [F0569] "A36, price trend vs the market over 3 months: value -0.1654, pushing the score down (-0.087)." (Quant engine, from prices.csv, `CALC-A36-mom_3m`, 13 Jun 2025)
 
 
@@ -1737,11 +1737,11 @@ Our estimate: a **48% chance** (about 5 in 10) that A37 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0600]
-- A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024). [F0585]
+- A37, price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024). [F0585]
 - A37, price trend vs the market over 3 months: value -0.1027, pushing the score down (-0.054). [F0586]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0587] [F0585]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0587] [F0585]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0601]
 
 **What would change this view**
@@ -1759,7 +1759,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.090) |
 | how close it trades to its 52-week high | pushes down (-0.072) |
 | price trend vs the market over 3 months | pushes down (-0.054) |
-| strong price trend vs the market over 6 months | pushes down (-0.024) |
+| price trend vs the market over 6 months | pushes down (-0.024) |
 
 <!-- sources -->
 **Sources**
@@ -1768,7 +1768,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0596] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A37-T13`, 06 Feb 2025)
 - [F0597] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A37-T13`, 06 Feb 2025)
 - [F0600] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A37-T14`, 06 May 2025)
-- [F0585] "A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-A37-mom_6m`, 13 Jun 2025)
+- [F0585] "A37, price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-A37-mom_6m`, 13 Jun 2025)
 - [F0586] "A37, price trend vs the market over 3 months: value -0.1027, pushing the score down (-0.054)." (Quant engine, from prices.csv, `CALC-A37-mom_3m`, 13 Jun 2025)
 - [F0587] "A37, its sector's recent performance: value \+0.0741, pushing the score up (\+0.335)." (Quant engine, from prices.csv, `CALC-A37-sector_mom_1m`, 13 Jun 2025)
 
@@ -1786,7 +1786,7 @@ Our estimate: a **45% chance** (about 5 in 10) that A38 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0616]
-- A38, strong price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062). [F0602]
+- A38, price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062). [F0602]
 - A38, price trend vs the market over 3 months: value -0.1099, pushing the score down (-0.058). [F0603]
 
 **Reasons to be careful**
@@ -1804,7 +1804,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 |---|---|
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.224) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.212) |
-| strong price trend vs the market over 6 months | pushes down (-0.062) |
+| price trend vs the market over 6 months | pushes down (-0.062) |
 | its sector's recent performance | pushes down (-0.060) |
 | price trend vs the market over 3 months | pushes down (-0.058) |
 | how close it trades to its 52-week high | pushes up (+0.024) |
@@ -1816,7 +1816,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0613] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A38-T14`, 04 Mar 2025)
 - [F0610] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A38-T13`, 05 Dec 2024)
 - [F0616] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A38-T15`, 30 May 2025)
-- [F0602] "A38, strong price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062)." (Quant engine, from prices.csv, `CALC-A38-mom_6m`, 13 Jun 2025)
+- [F0602] "A38, price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062)." (Quant engine, from prices.csv, `CALC-A38-mom_6m`, 13 Jun 2025)
 - [F0603] "A38, price trend vs the market over 3 months: value -0.1099, pushing the score down (-0.058)." (Quant engine, from prices.csv, `CALC-A38-mom_3m`, 13 Jun 2025)
 
 
@@ -1835,7 +1835,7 @@ Our estimate: a **51% chance** (about 5 in 10) that A39 does better than the ove
 - A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0618] [F0620]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0618] [F0620]
 - Counter-point: A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0620]
 
 **What would change this view**
@@ -1853,7 +1853,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how close it trades to its 52-week high | pushes up (+0.095) |
 | price trend vs the market over 3 months | pushes up (+0.050) |
 | its sector's recent performance | pushes down (-0.041) |
-| strong price trend vs the market over 6 months | pushes up (+0.026) |
+| price trend vs the market over 6 months | pushes up (+0.026) |
 
 <!-- sources -->
 **Sources**
@@ -1862,7 +1862,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0630] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A39-T13`, 28 Jan 2025)
 - [F0626] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A39-T12`, 31 Oct 2024)
 - [F0620] "A39, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A39-sector_mom_1m`, 13 Jun 2025)
-- [F0618] "A39, strong price trend vs the market over 6 months: value \+0.0358, pushing the score up (\+0.026)." (Quant engine, from prices.csv, `CALC-A39-mom_6m`, 13 Jun 2025)
+- [F0618] "A39, price trend vs the market over 6 months: value \+0.0358, pushing the score up (\+0.026)." (Quant engine, from prices.csv, `CALC-A39-mom_6m`, 13 Jun 2025)
 
 
 ### A40 (Metals): slight negative lean
@@ -1899,7 +1899,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | its sector's recent performance | pushes down (-0.120) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.053) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.051) |
-| strong price trend vs the market over 6 months | pushes up (+0.025) |
+| price trend vs the market over 6 months | pushes up (+0.025) |
 
 **What we ignored, and why**
 - `RSS-201`: ignored: material claim (acquired) with no exchange filing or regulator confirmation
@@ -1928,11 +1928,11 @@ Our estimate: a **48% chance** (about 5 in 10) that A41 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0662]
-- A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032). [F0650]
+- A41, price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032). [F0650]
 - A41, how close it trades to its 52-week high: value \+0.7169, pushing the score down (-0.056). [F0653]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0651] [F0650]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0651] [F0650]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0666]
 
 **What would change this view**
@@ -1950,7 +1950,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | price trend vs the market over 3 months | pushes up (+0.064) |
 | how close it trades to its 52-week high | pushes down (-0.056) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.033) |
-| strong price trend vs the market over 6 months | pushes down (-0.032) |
+| price trend vs the market over 6 months | pushes down (-0.032) |
 
 <!-- sources -->
 **Sources**
@@ -1959,7 +1959,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0663] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A41-T13`, 29 Jan 2025)
 - [F0658] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A41-T12`, 01 Nov 2024)
 - [F0662] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A41-T13`, 29 Jan 2025)
-- [F0650] "A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032)." (Quant engine, from prices.csv, `CALC-A41-mom_6m`, 13 Jun 2025)
+- [F0650] "A41, price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032)." (Quant engine, from prices.csv, `CALC-A41-mom_6m`, 13 Jun 2025)
 - [F0653] "A41, how close it trades to its 52-week high: value \+0.7169, pushing the score down (-0.056)." (Quant engine, from prices.csv, `CALC-A41-near_high`, 13 Jun 2025)
 - [F0651] "A41, price trend vs the market over 3 months: value \+0.0615, pushing the score up (\+0.064)." (Quant engine, from prices.csv, `CALC-A41-mom_3m`, 13 Jun 2025)
 
@@ -1977,11 +1977,11 @@ Our estimate: a **51% chance** (about 5 in 10) that A42 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0675]
-- A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006). [F0667]
+- A42, price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006). [F0667]
 - A42, price trend vs the market over 3 months: value -0.0423, pushing the score down (-0.022). [F0668]
 
 **Reasons to be careful**
-- Signals pull both ways: how close it trades to its 52-week high is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0670] [F0667]
+- Mixed signals: how close it trades to its 52-week high is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0670] [F0667]
 - Counter-point: Demand remained soft this quarter and we expect pressure on margins to continue. [F0675]
 
 **What would change this view**
@@ -1999,7 +1999,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.057) |
 | how close it trades to its 52-week high | pushes up (+0.033) |
 | price trend vs the market over 3 months | pushes down (-0.022) |
-| strong price trend vs the market over 6 months | pushes down (-0.006) |
+| price trend vs the market over 6 months | pushes down (-0.006) |
 
 <!-- sources -->
 **Sources**
@@ -2008,7 +2008,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0683] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T14`, 30 Apr 2025)
 - [F0679] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A42-T13`, 31 Jan 2025)
 - [F0675] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A42-T12`, 05 Nov 2024)
-- [F0667] "A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A42-mom_6m`, 13 Jun 2025)
+- [F0667] "A42, price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006)." (Quant engine, from prices.csv, `CALC-A42-mom_6m`, 13 Jun 2025)
 - [F0668] "A42, price trend vs the market over 3 months: value -0.0423, pushing the score down (-0.022)." (Quant engine, from prices.csv, `CALC-A42-mom_3m`, 13 Jun 2025)
 - [F0670] "A42, how close it trades to its 52-week high: value \+0.7989, pushing the score up (\+0.033)." (Quant engine, from prices.csv, `CALC-A42-near_high`, 13 Jun 2025)
 
@@ -2026,15 +2026,15 @@ Our estimate: a **48% chance** (about 5 in 10) that A43 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0692]
-- A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070). [F0684]
+- A43, price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070). [F0684]
 - A43, price trend vs the market over 3 months: value -0.0325, pushing the score down (-0.017). [F0685]
 
 **Reasons to be careful**
-- Signals pull both ways: its sector's recent performance is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0686] [F0684]
+- Mixed signals: its sector's recent performance is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0686] [F0684]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0699]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from -0.8 to about +2.1 on our standard scale (z-score), with everything else the same: a large change.
+- The lean would flip if price trend vs the market over 6 months moved from -0.8 to about +2.1 on our standard scale (z-score), with everything else the same: a large change.
 - 2 days of verified good news would also flip it.
 
 **How the number was built**
@@ -2043,7 +2043,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes down (-0.070) |
+| price trend vs the market over 6 months | pushes down (-0.070) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.051) |
 | its sector's recent performance | pushes up (+0.030) |
 | how close it trades to its 52-week high | pushes down (-0.023) |
@@ -2057,7 +2057,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0696] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T14`, 17 Mar 2025)
 - [F0693] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A43-T13`, 18 Dec 2024)
 - [F0692] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A43-T13`, 18 Dec 2024)
-- [F0684] "A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070)." (Quant engine, from prices.csv, `CALC-A43-mom_6m`, 13 Jun 2025)
+- [F0684] "A43, price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070)." (Quant engine, from prices.csv, `CALC-A43-mom_6m`, 13 Jun 2025)
 - [F0685] "A43, price trend vs the market over 3 months: value -0.0325, pushing the score down (-0.017)." (Quant engine, from prices.csv, `CALC-A43-mom_3m`, 13 Jun 2025)
 - [F0686] "A43, its sector's recent performance: value \+0.0066, pushing the score up (\+0.030)." (Quant engine, from prices.csv, `CALC-A43-sector_mom_1m`, 13 Jun 2025)
 
@@ -2075,7 +2075,7 @@ Our estimate: a **46% chance** (about 5 in 10) that A44 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0711]
-- A44, strong price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164). [F0700]
+- A44, price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164). [F0700]
 - A44, price trend vs the market over 3 months: value -0.2119, pushing the score down (-0.111). [F0701]
 
 **Reasons to be careful**
@@ -2094,7 +2094,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.295) |
 | how close it trades to its 52-week high | pushes down (-0.262) |
 | its sector's recent performance | pushes down (-0.253) |
-| strong price trend vs the market over 6 months | pushes down (-0.164) |
+| price trend vs the market over 6 months | pushes down (-0.164) |
 | price trend vs the market over 3 months | pushes down (-0.111) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.060) |
 
@@ -2105,7 +2105,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0712] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A44-T13`, 01 Jan 2025)
 - [F0708] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A44-T12`, 04 Oct 2024)
 - [F0711] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A44-T13`, 01 Jan 2025)
-- [F0700] "A44, strong price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164)." (Quant engine, from prices.csv, `CALC-A44-mom_6m`, 13 Jun 2025)
+- [F0700] "A44, price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164)." (Quant engine, from prices.csv, `CALC-A44-mom_6m`, 13 Jun 2025)
 - [F0701] "A44, price trend vs the market over 3 months: value -0.2119, pushing the score down (-0.111)." (Quant engine, from prices.csv, `CALC-A44-mom_3m`, 13 Jun 2025)
 
 
@@ -2137,7 +2137,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | Signal | Effect on the estimate |
 |---|---|
 | its sector's recent performance | pushes up (+0.335) |
-| strong price trend vs the market over 6 months | pushes up (+0.225) |
+| price trend vs the market over 6 months | pushes up (+0.225) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.173) |
 | how close it trades to its 52-week high | pushes up (+0.053) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.030) |
@@ -2168,7 +2168,7 @@ Our estimate: a **47% chance** (about 5 in 10) that A46 does better than the ove
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0739]
 
 **Reasons to be careful**
-- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0735] [F0731]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0735] [F0731]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0748]
 
 **What would change this view**
@@ -2184,7 +2184,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.174) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.120) |
 | price trend vs the market over 3 months | pushes down (-0.093) |
-| strong price trend vs the market over 6 months | pushes down (-0.080) |
+| price trend vs the market over 6 months | pushes down (-0.080) |
 | how close it trades to its 52-week high | pushes down (-0.062) |
 | its sector's recent performance | pushes down (-0.060) |
 
@@ -2198,7 +2198,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0743] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T14`, 10 Mar 2025)
 - [F0739] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A46-T13`, 11 Dec 2024)
 - [F0735] "A46, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.174)." (Quant engine, from prices.csv, `CALC-A46-idio_vol`, 13 Jun 2025)
-- [F0731] "A46, strong price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080)." (Quant engine, from prices.csv, `CALC-A46-mom_6m`, 13 Jun 2025)
+- [F0731] "A46, price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080)." (Quant engine, from prices.csv, `CALC-A46-mom_6m`, 13 Jun 2025)
 
 
 ### A47 (Energy): slight negative lean
@@ -2214,11 +2214,11 @@ Our estimate: a **47% chance** (about 5 in 10) that A47 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0760]
-- A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021). [F0749]
+- A47, price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021). [F0749]
 - A47, its sector's recent performance: value -0.0090, pushing the score down (-0.041). [F0751]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0750] [F0749]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0750] [F0749]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0764]
 
 **What would change this view**
@@ -2235,7 +2235,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.111) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.061) |
 | its sector's recent performance | pushes down (-0.041) |
-| strong price trend vs the market over 6 months | pushes down (-0.021) |
+| price trend vs the market over 6 months | pushes down (-0.021) |
 | price trend vs the market over 3 months | pushes up (+0.010) |
 
 <!-- sources -->
@@ -2245,7 +2245,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0761] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T14`, 18 Mar 2025)
 - [F0757] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A47-T13`, 19 Dec 2024)
 - [F0760] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A47-T14`, 18 Mar 2025)
-- [F0749] "A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021)." (Quant engine, from prices.csv, `CALC-A47-mom_6m`, 13 Jun 2025)
+- [F0749] "A47, price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021)." (Quant engine, from prices.csv, `CALC-A47-mom_6m`, 13 Jun 2025)
 - [F0751] "A47, its sector's recent performance: value -0.0090, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-A47-sector_mom_1m`, 13 Jun 2025)
 - [F0750] "A47, price trend vs the market over 3 months: value \+0.0094, pushing the score up (\+0.010)." (Quant engine, from prices.csv, `CALC-A47-mom_3m`, 13 Jun 2025)
 
@@ -2265,11 +2265,11 @@ Our estimate: a **52% chance** (about 5 in 10) that A48 does better than the ove
 - A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
 
 **Reasons to be careful**
-- Signals pull both ways: strong price trend vs the market over 6 months is pushing the score up, while its sector's recent performance is pushing the score down. [F0765] [F0767]
+- Mixed signals: price trend vs the market over 6 months is pushing the score up, but its sector's recent performance is pushing the score down. [F0765] [F0767]
 - Counter-point: A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120). [F0767]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from +2.4 to about +0.1 on our standard scale (z-score), with everything else the same: a large change.
+- The lean would flip if price trend vs the market over 6 months moved from +2.4 to about +0.1 on our standard scale (z-score), with everything else the same: a large change.
 - 2 days of verified bad news would also flip it.
 
 **How the number was built**
@@ -2278,7 +2278,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 | Signal | Effect on the estimate |
 |---|---|
-| strong price trend vs the market over 6 months | pushes up (+0.401) |
+| price trend vs the market over 6 months | pushes up (+0.401) |
 | price trend vs the market over 3 months | pushes up (+0.136) |
 | how close it trades to its 52-week high | pushes up (+0.128) |
 | its sector's recent performance | pushes down (-0.120) |
@@ -2292,7 +2292,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0776] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A48-T13`, 15 Jan 2025)
 - [F0773] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A48-T12`, 18 Oct 2024)
 - [F0767] "A48, its sector's recent performance: value -0.0265, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-A48-sector_mom_1m`, 13 Jun 2025)
-- [F0765] "A48, strong price trend vs the market over 6 months: value \+0.5511, pushing the score up (\+0.401)." (Quant engine, from prices.csv, `CALC-A48-mom_6m`, 13 Jun 2025)
+- [F0765] "A48, price trend vs the market over 6 months: value \+0.5511, pushing the score up (\+0.401)." (Quant engine, from prices.csv, `CALC-A48-mom_6m`, 13 Jun 2025)
 
 
 ### A49 (Banking): no clear edge
@@ -2308,11 +2308,11 @@ Our estimate: a **49% chance** (about 5 in 10) that A49 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0788]
-- A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026). [F0780]
+- A49, price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026). [F0780]
 - A49, how close it trades to its 52-week high: value \+0.6774, pushing the score down (-0.098). [F0783]
 
 **Reasons to be careful**
-- Signals pull both ways: price trend vs the market over 3 months is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0781] [F0780]
+- Mixed signals: price trend vs the market over 3 months is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0781] [F0780]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0797]
 
 **What would change this view**
@@ -2330,7 +2330,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.103) |
 | how close it trades to its 52-week high | pushes down (-0.098) |
 | price trend vs the market over 3 months | pushes up (+0.053) |
-| strong price trend vs the market over 6 months | pushes down (-0.026) |
+| price trend vs the market over 6 months | pushes down (-0.026) |
 
 <!-- sources -->
 **Sources**
@@ -2339,7 +2339,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0797] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A49-T15`, 03 Jun 2025)
 - [F0792] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A49-T14`, 06 Mar 2025)
 - [F0788] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A49-T13`, 09 Dec 2024)
-- [F0780] "A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-A49-mom_6m`, 13 Jun 2025)
+- [F0780] "A49, price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-A49-mom_6m`, 13 Jun 2025)
 - [F0783] "A49, how close it trades to its 52-week high: value \+0.6774, pushing the score down (-0.098)." (Quant engine, from prices.csv, `CALC-A49-near_high`, 13 Jun 2025)
 - [F0781] "A49, price trend vs the market over 3 months: value \+0.0509, pushing the score up (\+0.053)." (Quant engine, from prices.csv, `CALC-A49-mom_3m`, 13 Jun 2025)
 
@@ -2357,15 +2357,15 @@ Our estimate: a **47% chance** (about 5 in 10) that A50 does better than the ove
 
 **Why it might do worse**
 - Demand remained soft this quarter and we expect pressure on margins to continue. [F0810]
-- A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147). [F0798]
+- A50, price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147). [F0798]
 - A50, price trend vs the market over 3 months: value -0.2595, pushing the score down (-0.136). [F0799]
 
 **Reasons to be careful**
-- Signals pull both ways: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, while strong price trend vs the market over 6 months is pushing the score down. [F0802] [F0798]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but price trend vs the market over 6 months is pushing the score down. [F0802] [F0798]
 - Counter-point: Our balance sheet remains healthy and capital expenditure is on plan. [F0814]
 
 **What would change this view**
-- The lean would flip if strong price trend vs the market over 6 months moved from -1.8 to about +2.5 on our standard scale (z-score), with everything else the same: a large change.
+- The lean would flip if price trend vs the market over 6 months moved from -1.8 to about +2.5 on our standard scale (z-score), with everything else the same: a large change.
 - 2 days of verified good news would also flip it.
 
 **How the number was built**
@@ -2375,7 +2375,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 | Signal | Effect on the estimate |
 |---|---|
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.248) |
-| strong price trend vs the market over 6 months | pushes down (-0.147) |
+| price trend vs the market over 6 months | pushes down (-0.147) |
 | price trend vs the market over 3 months | pushes down (-0.136) |
 | how close it trades to its 52-week high | pushes down (-0.132) |
 | its sector's recent performance | pushes down (-0.057) |
@@ -2388,7 +2388,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 - [F0811] "Our balance sheet remains healthy and capital expenditure is on plan." (Earnings call, `A50-T13`, 27 Jan 2025)
 - [F0806] "We are seeing strong demand and have raised our full-year volume guidance." (Earnings call, `A50-T12`, 30 Oct 2024)
 - [F0810] "Demand remained soft this quarter and we expect pressure on margins to continue." (Earnings call, `A50-T13`, 27 Jan 2025)
-- [F0798] "A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147)." (Quant engine, from prices.csv, `CALC-A50-mom_6m`, 13 Jun 2025)
+- [F0798] "A50, price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147)." (Quant engine, from prices.csv, `CALC-A50-mom_6m`, 13 Jun 2025)
 - [F0799] "A50, price trend vs the market over 3 months: value -0.2595, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-A50-mom_3m`, 13 Jun 2025)
 - [F0802] "A50, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.248)." (Quant engine, from prices.csv, `CALC-A50-idio_vol`, 13 Jun 2025)
 

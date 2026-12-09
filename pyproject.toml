@@ -1,6 +1,6 @@
 [project]
 name = "promptwaves-research-desk"
-version = "1.2.0"
+version = "1.2.1"
 description = "Signal in the Noise: an autonomous, citation-checked AI research desk for an anonymised Indian market dataset (paper trading only)."
 readme = "README.md"
 license = { text = "MIT" }

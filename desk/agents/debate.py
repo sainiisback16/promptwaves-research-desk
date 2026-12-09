@@ -109,7 +109,7 @@ def _offline_skeptic(facts: list[Fact], p: float, ignored: list[dict]) -> dict:
     ups, downs = [f for f in calc if f.stance > 0], [f for f in calc if f.stance < 0]
     if ups and downs and abs(p - 0.5) < 0.04:
         up, down = ups[0], downs[0]
-        pts.append({"claim": f"Signals pull both ways: {_signal_label(up)} is pushing the score up, while "
+        pts.append({"claim": f"Mixed signals: {_signal_label(up)} is pushing the score up, but "
                              f"{_signal_label(down)} is pushing the score down.",
                     "fact_ids": [up.fact_id, down.fact_id]})
     against = -1 if p >= 0.5 else 1
@@ -122,7 +122,7 @@ def _offline_skeptic(facts: list[Fact], p: float, ignored: list[dict]) -> dict:
 
 
 def _signal_label(f: Fact) -> str:
-    """'A01, strong price trend vs the market over 6 months: value ...' -> the signal's plain name."""
+    """'A01, price trend vs the market over 6 months: value ...' -> the signal's plain name."""
     head = f.passage.split(": value", 1)[0]
     return head.split(", ", 1)[1] if ", " in head else head
 

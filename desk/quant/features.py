@@ -25,7 +25,7 @@ SIGNS = {
 MOMENTUM_SIGNALS = {"mom_6m", "mom_3m"}
 
 PLAIN_NAMES = {
-    "mom_6m": "strong price trend vs the market over 6 months",
+    "mom_6m": "price trend vs the market over 6 months",
     "mom_3m": "price trend vs the market over 3 months",
     "rev_1m": "last month's move (big recent jumps often cool off)",
     "sector_mom_1m": "its sector's recent performance",

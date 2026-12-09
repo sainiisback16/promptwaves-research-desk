@@ -7,7 +7,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A01, strong price trend vs the market over 6 months: value +0.0659, pushing the score up (+0.048).",
+  "passage": "A01, price trend vs the market over 6 months: value +0.0659, pushing the score up (+0.048).",
   "stance": 1
  },
  {
@@ -183,7 +183,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A02, strong price trend vs the market over 6 months: value +0.2097, pushing the score up (+0.153).",
+  "passage": "A02, price trend vs the market over 6 months: value +0.2097, pushing the score up (+0.153).",
   "stance": 1
  },
  {
@@ -359,7 +359,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A03, strong price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058).",
+  "passage": "A03, price trend vs the market over 6 months: value -0.1592, pushing the score down (-0.058).",
   "stance": -1
  },
  {
@@ -535,7 +535,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A04, strong price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154).",
+  "passage": "A04, price trend vs the market over 6 months: value -0.4227, pushing the score down (-0.154).",
   "stance": -1
  },
  {
@@ -722,7 +722,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A05, strong price trend vs the market over 6 months: value +0.1340, pushing the score up (+0.098).",
+  "passage": "A05, price trend vs the market over 6 months: value +0.1340, pushing the score up (+0.098).",
   "stance": 1
  },
  {
@@ -898,7 +898,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A06, strong price trend vs the market over 6 months: value +0.2846, pushing the score up (+0.207).",
+  "passage": "A06, price trend vs the market over 6 months: value +0.2846, pushing the score up (+0.207).",
   "stance": 1
  },
  {
@@ -1074,7 +1074,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A07, strong price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012).",
+  "passage": "A07, price trend vs the market over 6 months: value -0.0342, pushing the score down (-0.012).",
   "stance": -1
  },
  {
@@ -1261,7 +1261,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A08, strong price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072).",
+  "passage": "A08, price trend vs the market over 6 months: value -0.1977, pushing the score down (-0.072).",
   "stance": -1
  },
  {
@@ -1437,7 +1437,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A09, strong price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041).",
+  "passage": "A09, price trend vs the market over 6 months: value -0.1117, pushing the score down (-0.041).",
   "stance": -1
  },
  {
@@ -1613,7 +1613,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A10, strong price trend vs the market over 6 months: value +0.2266, pushing the score up (+0.165).",
+  "passage": "A10, price trend vs the market over 6 months: value +0.2266, pushing the score up (+0.165).",
   "stance": 1
  },
  {
@@ -1789,7 +1789,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A11, strong price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089).",
+  "passage": "A11, price trend vs the market over 6 months: value -0.2449, pushing the score down (-0.089).",
   "stance": -1
  },
  {
@@ -1965,7 +1965,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A12, strong price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006).",
+  "passage": "A12, price trend vs the market over 6 months: value -0.0156, pushing the score down (-0.006).",
   "stance": -1
  },
  {
@@ -2130,7 +2130,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A13, strong price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038).",
+  "passage": "A13, price trend vs the market over 6 months: value -0.1052, pushing the score down (-0.038).",
   "stance": -1
  },
  {
@@ -2317,7 +2317,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A14, strong price trend vs the market over 6 months: value +0.3104, pushing the score up (+0.226).",
+  "passage": "A14, price trend vs the market over 6 months: value +0.3104, pushing the score up (+0.226).",
   "stance": 1
  },
  {
@@ -2482,7 +2482,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A15, strong price trend vs the market over 6 months: value +0.0256, pushing the score up (+0.019).",
+  "passage": "A15, price trend vs the market over 6 months: value +0.0256, pushing the score up (+0.019).",
   "stance": 1
  },
  {
@@ -2658,7 +2658,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A16, strong price trend vs the market over 6 months: value +0.0425, pushing the score up (+0.031).",
+  "passage": "A16, price trend vs the market over 6 months: value +0.0425, pushing the score up (+0.031).",
   "stance": 1
  },
  {
@@ -2845,7 +2845,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A17, strong price trend vs the market over 6 months: value +0.3825, pushing the score up (+0.278).",
+  "passage": "A17, price trend vs the market over 6 months: value +0.3825, pushing the score up (+0.278).",
   "stance": 1
  },
  {
@@ -3021,7 +3021,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A18, strong price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028).",
+  "passage": "A18, price trend vs the market over 6 months: value -0.0765, pushing the score down (-0.028).",
   "stance": -1
  },
  {
@@ -3219,7 +3219,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A19, strong price trend vs the market over 6 months: value +0.3426, pushing the score up (+0.249).",
+  "passage": "A19, price trend vs the market over 6 months: value +0.3426, pushing the score up (+0.249).",
   "stance": 1
  },
  {
@@ -3395,7 +3395,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A20, strong price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019).",
+  "passage": "A20, price trend vs the market over 6 months: value -0.0522, pushing the score down (-0.019).",
   "stance": -1
  },
  {
@@ -3582,7 +3582,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A21, strong price trend vs the market over 6 months: value +0.2874, pushing the score up (+0.209).",
+  "passage": "A21, price trend vs the market over 6 months: value +0.2874, pushing the score up (+0.209).",
   "stance": 1
  },
  {
@@ -3758,7 +3758,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A22, strong price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036).",
+  "passage": "A22, price trend vs the market over 6 months: value -0.0991, pushing the score down (-0.036).",
   "stance": -1
  },
  {
@@ -3945,7 +3945,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A23, strong price trend vs the market over 6 months: value +0.0248, pushing the score up (+0.018).",
+  "passage": "A23, price trend vs the market over 6 months: value +0.0248, pushing the score up (+0.018).",
   "stance": 1
  },
  {
@@ -4121,7 +4121,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A24, strong price trend vs the market over 6 months: value +0.2408, pushing the score up (+0.175).",
+  "passage": "A24, price trend vs the market over 6 months: value +0.2408, pushing the score up (+0.175).",
   "stance": 1
  },
  {
@@ -4297,7 +4297,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A25, strong price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011).",
+  "passage": "A25, price trend vs the market over 6 months: value -0.0316, pushing the score down (-0.011).",
   "stance": -1
  },
  {
@@ -4473,7 +4473,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A26, strong price trend vs the market over 6 months: value +0.1692, pushing the score up (+0.123).",
+  "passage": "A26, price trend vs the market over 6 months: value +0.1692, pushing the score up (+0.123).",
   "stance": 1
  },
  {
@@ -4649,7 +4649,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A27, strong price trend vs the market over 6 months: value +0.5036, pushing the score up (+0.366).",
+  "passage": "A27, price trend vs the market over 6 months: value +0.5036, pushing the score up (+0.366).",
   "stance": 1
  },
  {
@@ -4825,7 +4825,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A28, strong price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029).",
+  "passage": "A28, price trend vs the market over 6 months: value -0.0808, pushing the score down (-0.029).",
   "stance": -1
  },
  {
@@ -4990,7 +4990,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A29, strong price trend vs the market over 6 months: value +0.2359, pushing the score up (+0.172).",
+  "passage": "A29, price trend vs the market over 6 months: value +0.2359, pushing the score up (+0.172).",
   "stance": 1
  },
  {
@@ -5166,7 +5166,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A30, strong price trend vs the market over 6 months: value -0.2725, pushing the score down (-0.099).",
+  "passage": "A30, price trend vs the market over 6 months: value -0.2725, pushing the score down (-0.099).",
   "stance": -1
  },
  {
@@ -5364,7 +5364,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A31, strong price trend vs the market over 6 months: value +0.0254, pushing the score up (+0.018).",
+  "passage": "A31, price trend vs the market over 6 months: value +0.0254, pushing the score up (+0.018).",
   "stance": 1
  },
  {
@@ -5540,7 +5540,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A32, strong price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114).",
+  "passage": "A32, price trend vs the market over 6 months: value -0.3135, pushing the score down (-0.114).",
   "stance": -1
  },
  {
@@ -5705,7 +5705,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A33, strong price trend vs the market over 6 months: value +0.0321, pushing the score up (+0.023).",
+  "passage": "A33, price trend vs the market over 6 months: value +0.0321, pushing the score up (+0.023).",
   "stance": 1
  },
  {
@@ -5881,7 +5881,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A34, strong price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038).",
+  "passage": "A34, price trend vs the market over 6 months: value -0.1057, pushing the score down (-0.038).",
   "stance": -1
  },
  {
@@ -6057,7 +6057,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A35, strong price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082).",
+  "passage": "A35, price trend vs the market over 6 months: value -0.2263, pushing the score down (-0.082).",
   "stance": -1
  },
  {
@@ -6244,7 +6244,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A36, strong price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069).",
+  "passage": "A36, price trend vs the market over 6 months: value -0.1899, pushing the score down (-0.069).",
   "stance": -1
  },
  {
@@ -6431,7 +6431,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A37, strong price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024).",
+  "passage": "A37, price trend vs the market over 6 months: value -0.0645, pushing the score down (-0.024).",
   "stance": -1
  },
  {
@@ -6618,7 +6618,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A38, strong price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062).",
+  "passage": "A38, price trend vs the market over 6 months: value -0.1697, pushing the score down (-0.062).",
   "stance": -1
  },
  {
@@ -6794,7 +6794,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A39, strong price trend vs the market over 6 months: value +0.0358, pushing the score up (+0.026).",
+  "passage": "A39, price trend vs the market over 6 months: value +0.0358, pushing the score up (+0.026).",
   "stance": 1
  },
  {
@@ -6970,7 +6970,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A40, strong price trend vs the market over 6 months: value +0.0337, pushing the score up (+0.025).",
+  "passage": "A40, price trend vs the market over 6 months: value +0.0337, pushing the score up (+0.025).",
   "stance": 1
  },
  {
@@ -7146,7 +7146,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A41, strong price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032).",
+  "passage": "A41, price trend vs the market over 6 months: value -0.0874, pushing the score down (-0.032).",
   "stance": -1
  },
  {
@@ -7333,7 +7333,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A42, strong price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006).",
+  "passage": "A42, price trend vs the market over 6 months: value -0.0153, pushing the score down (-0.006).",
   "stance": -1
  },
  {
@@ -7520,7 +7520,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A43, strong price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070).",
+  "passage": "A43, price trend vs the market over 6 months: value -0.1914, pushing the score down (-0.070).",
   "stance": -1
  },
  {
@@ -7696,7 +7696,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A44, strong price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164).",
+  "passage": "A44, price trend vs the market over 6 months: value -0.4507, pushing the score down (-0.164).",
   "stance": -1
  },
  {
@@ -7872,7 +7872,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A45, strong price trend vs the market over 6 months: value +0.3091, pushing the score up (+0.225).",
+  "passage": "A45, price trend vs the market over 6 months: value +0.3091, pushing the score up (+0.225).",
   "stance": 1
  },
  {
@@ -8037,7 +8037,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A46, strong price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080).",
+  "passage": "A46, price trend vs the market over 6 months: value -0.2206, pushing the score down (-0.080).",
   "stance": -1
  },
  {
@@ -8235,7 +8235,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A47, strong price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021).",
+  "passage": "A47, price trend vs the market over 6 months: value -0.0581, pushing the score down (-0.021).",
   "stance": -1
  },
  {
@@ -8411,7 +8411,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A48, strong price trend vs the market over 6 months: value +0.5511, pushing the score up (+0.401).",
+  "passage": "A48, price trend vs the market over 6 months: value +0.5511, pushing the score up (+0.401).",
   "stance": 1
  },
  {
@@ -8576,7 +8576,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A49, strong price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026).",
+  "passage": "A49, price trend vs the market over 6 months: value -0.0711, pushing the score down (-0.026).",
   "stance": -1
  },
  {
@@ -8774,7 +8774,7 @@
   "source": "Quant engine, from prices.csv",
   "source_type": "computed",
   "kind": "computed",
-  "passage": "A50, strong price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147).",
+  "passage": "A50, price trend vs the market over 6 months: value -0.4052, pushing the score down (-0.147).",
   "stance": -1
  },
  {
