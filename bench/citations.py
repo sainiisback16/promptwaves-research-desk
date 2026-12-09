@@ -23,9 +23,7 @@ from desk.evidence.store import NEGATIVE, POSITIVE, Fact
 from desk.pipeline import Desk
 
 NUM = re.compile(r"[-+]?\d[\d,]*(?:\.\d+)?")
-STOP = set("""a an the of to in for and or is are was were be been it its on by at with from as that this
-these those has have had will would can could may might not no than then so such into over under about
-after before their there they them we our you your he she his her which who what when where how""".split())
+STOP = {"a", "an", "the", "of", "to", "in", "for", "and", "or", "is", "are", "was", "were", "be", "been", "it", "its", "on", "by", "at", "with", "from", "as", "that", "this", "these", "those", "has", "have", "had", "will", "would", "can", "could", "may", "might", "not", "no", "than", "then", "so", "such", "into", "over", "under", "about", "after", "before", "their", "there", "they", "them", "we", "our", "you", "your", "he", "she", "his", "her", "which", "who", "what", "when", "where", "how"}
 
 
 def numbers(text: str) -> list[float]:
