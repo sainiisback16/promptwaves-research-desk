@@ -67,7 +67,7 @@ def support_judge(claim: str, passages: list[str], min_coverage: float = 0.6) ->
 def natural(seeds=data.SEEDS) -> dict:
     total = supported = 0
     by_role: dict[str, list[bool]] = {}
-    unsupported_examples = []
+    unsupported_examples: list[str] = []
     for seed in seeds:
         res = Desk(data.visible(seed), LLM(None, use_cache=False)).run(policy_backtest=False)
         for v in res.verdicts.values():
@@ -156,7 +156,8 @@ def adversarial_cases(seed: int = 0) -> list[dict]:
 def adversarial() -> dict:
     cases = adversarial_cases()
     kept_by_kind: dict[str, list[bool]] = {}
-    kept_sup, kept_unsup = [], []
+    kept_sup: list[bool] = []
+    kept_unsup: list[bool] = []
     for c in cases:
         kept = bool(debate.validate_points({"points": [{"claim": c["claim"], "fact_ids": c["ids"]}]}, c["sheet"]))
         kept_by_kind.setdefault(c["kind"], []).append(kept)

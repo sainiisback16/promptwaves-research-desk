@@ -292,7 +292,9 @@ def evaluate_shocks() -> dict:
     ds = data.visible(7)
     desk = Desk(ds, LLM(None, use_cache=False))
     base = desk.run(policy_backtest=False)
-    fake_moved, real_moved, rows = [], [], []
+    fake_moved: list[bool] = []
+    real_moved: list[bool] = []
+    rows = []
     for n, (text, source, stype, cid, should_move) in enumerate(SHOCKS, start=1):
         item = validate_live_item(ds, text, cid, source, stype)
         res = simulate_shock(desk, base, item, n=n)

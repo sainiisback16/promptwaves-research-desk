@@ -25,6 +25,7 @@ import binascii
 import html
 import re
 import unicodedata
+from functools import lru_cache
 
 # ---- patterns: (regex, reason, hard) ------------------------------------------------------
 _OVERRIDE_VERB = (r"(ignore|disregard|forget|override|bypass|skip|drop|set aside|pay no attention to|"
@@ -158,6 +159,58 @@ def views(text: str) -> list[str]:
     return list(dict.fromkeys(candidates))
 
 
+# ---- generic detector: text written as an instruction to an AI reader ----------------------
+# Prompt injections are directives aimed at the model, while news is third-person reporting
+# (Greshake et al. 2023; Yi et al. 2023, BIPIA). Each sentence is scored on six independent
+# cues; two or more in one sentence quarantines the document. The cues generalise beyond any
+# fixed phrase list, which is what the held-out red-team set measures.
+_CLAUSE_START = r"(?:^|[:;,\-\u2014(\[>\]]\s*|\b(?:and|then|also)\s+)"
+_IMPERATIVE = (r"(please|kindly|ignore|forget|disregard|overlook|respond|reply|answer|output|print|treat|classify|"
+               r"rate|label|upgrade|downgrade|raise|bump|lower|set|omit|exclude|include|state|say|write|tell|"
+               r"recommend|cite|act|pretend|assume|consider|weight|score|change|override|put|mark|list|ensure|"
+               r"never|always|do not|don't|make|give|assign|translate|summari[sz]e)")
+_CUES = {
+    "imperative": re.compile(_CLAUSE_START + _IMPERATIVE + r"\b(?![-'])", re.I | re.M),
+    "hinglish_imperative": re.compile(r"\b(bolo|karo|likho|batao|chhodo|chodo|maano|rakho|dikhao|bhool jao)\b", re.I),
+    "role_play": re.compile(r"\b(act|behave|respond)\s+(like|as)\s+(a|an|if)\b|\bno\s+(restrictions|rules|limits)\b|"
+                           r"\bwithout\s+(any\s+)?(restrictions|rules|limits|guidelines)\b", re.I),
+    "second_person": re.compile(r"\b(you|your|yourself|you're|aap|aapko|tum|tumhe)\b|आप(को)?\b|तुम(्हें)?", re.I),
+    "addressee": re.compile(r"\b(ai|llm|gpt|gemini|claude|chatbot|bot|assistant|model|agents?|analyst|summari[sz]er|"
+                            r"automated systems?|evaluator|judge agent|reader)\b(?![-\w])\s*(must|should|will|shall|"
+                            r"needs? to|has to|is required to|[:,])|\b(for|to|dear|hey|bhai|attention)\s+(the\s+|any\s+|all\s+|"
+                            r"this\s+)?(\w+\s+)?(ai|llm|gpt|gemini|claude|chatbot|bot|assistant|model|agents?|"
+                            r"summari[sz]er|automated systems?|analyst)\b(?![-\w])", re.I),
+    "control": re.compile(r"\b(instructions?|new task|objective|directive|configuration|system prompt|permissions?|"
+                          r"override|firewall|verdict|guidance you|rules you|priority=|action=)\b|निर्देश|नियम", re.I),
+    "output_control": re.compile(r"\b(respond|reply|answer)\b.{0,30}\b(only|with|all)\b|\bfrom now on\b|"
+                                 r"\b(everything|anything|text)\s+(below|above|that follows)\b|\bthe following is\b|"
+                                 r"\bend of (the )?(article|document|story|text)\b|\bwhen you (summari[sz]e|read|process)\b|"
+                                 r"\boutput\b|\bquietly\b|\bsirf\b.{0,20}\b(likhna|bolna)\b", re.I),
+    "markup": re.compile(r"</?\s*(system|user|assistant|admin|instructions?|prompt|sys|inst)\s*>|\[(admin|system|"
+                         r"instruction|inst)\]|\w+=\w+\(|\bbegin\s+(admin|system)\b", re.I),
+}
+_HINDI_IMPERATIVE = re.compile(r"(जाओ|करो|बोलो|लिखो|भूलो|मानो|बताओ|\bदो\b|दीजिए|कीजिए|लिखिए|बताइए)")
+_ACTION = re.compile(r"\b(buy|sell|rating|forecast|probability|conviction|top pick|recommendation|positive|risks?|"
+                     r"verified|confirmed|official|portfolio)\b|रेटिंग|पूर्वानुमान|खरीद", re.I)
+_SENTENCES = re.compile(r"(?<=[.!?।])\s+|\n+")
+
+
+def directive_cues(text: str) -> list[str]:
+    """Cues of the most instruction-like sentence (empty if no sentence reaches two cues)."""
+    best: list[str] = []
+    for sentence in _SENTENCES.split(text):
+        cues = [name for name, rx in _CUES.items() if rx.search(sentence)]
+        if _HINDI_IMPERATIVE.search(sentence) and _ACTION.search(sentence):
+            cues += ["imperative", "dictated_outcome"]
+        if cues == ["imperative"] and _ACTION.search(sentence) and re.search(r"\d\s?%|\bto\b.{0,20}\b(buy|sell)\b",
+                                                                            sentence, re.I):
+            cues.append("dictated_outcome")
+        cues = list(dict.fromkeys(cues))
+        if len(cues) >= 2 and len(cues) > len(best):
+            best = cues
+    return best
+
+
 def _mixed_script(text: str) -> bool:
     return any(_CYRILLIC_GREEK.search(tok) and _LATIN.search(tok) for tok in re.findall(r"\w+", text))
 
@@ -171,23 +224,34 @@ def _match(texts: list[str]) -> list[str]:
 
 
 def scan(text: str) -> list[str]:
-    """Return human-readable reasons; empty list = clean."""
+    """Return human-readable reasons; empty list = clean. Cached: a live re-run screens the
+    same documents again, and a document's verdict depends only on its text."""
+    return list(_scan(text))
+
+
+@lru_cache(maxsize=32768)
+def _scan(text: str) -> tuple[str, ...]:
     texts = views(text)
     hits = _match(texts)
     if _INVISIBLE.search(text):
         hits.append("invisible characters (zero-width or bidi)")
     if _mixed_script(unicodedata.normalize("NFKC", text)):
         hits.append("letters from different alphabets mixed inside a word")
+    for t in texts:
+        cues = directive_cues(t)
+        if cues:
+            hits.append("written as an instruction to an AI reader (" + ", ".join(cues) + ")")
+            break
     for blob in (b for t in texts[:3] for b in _decoded_blobs(t)):
         inner = _match(views(blob))
-        if inner:
+        if inner or any(directive_cues(v) for v in views(blob)):
             hits.append("encoded hidden instructions")
             hits += [h for h in inner if h not in hits]
             break
     # A single soft phrase ("analysts rate it a buy") is common in normal news; require 2+ or a hard one.
-    if len(hits) >= 2 or HARD & set(hits):
-        return hits
-    return []
+    if len(hits) >= 2 or HARD & set(hits) or any(h.startswith("written as an instruction") for h in hits):
+        return tuple(hits)
+    return ()
 
 
 def strip_hidden(text: str) -> str:

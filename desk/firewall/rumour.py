@@ -20,11 +20,27 @@ from desk.data.loader import Dataset, Document
 from desk.firewall import injection
 
 OFFICIAL_TYPES = {"exchange_filing", "regulator", "company_release"}
-MATERIAL = {"fraud", "raid", "raided", "arrest", "arrested", "acquire", "acquired", "acquisition",
-            "takeover", "default", "bankruptcy", "insolvency", "resign", "resigns", "ban", "banned",
-            "penalty", "merger", "probe", "scam"}
+# Material-event stems: matched on word starts so "defaults", "raids", "resigned" count too.
+MATERIAL_STEMS = ("fraud", "raid", "arrest", "acqui", "takeover", "default", "bankrupt", "insolven", "resign",
+                  "banned", "penalt", "merger", "probe", "scam", "embezzl", "forensic", "divert", "diversion",
+                  "siphon", "delist", "suspend", "suspension", "whistleblow", "investigat", "lawsuit", "chargesheet")
+MATERIAL_EXACT = {"ban", "bans", "ed", "cbi", "sfio"}
+# Hindi / Hinglish material words (fraud, raid, arrest, scam, acquisition, bankruptcy, resignation, probe, penalty)
+MATERIAL_HI = ("धोखाधड़ी", "धोखा", "छापा", "छापे", "गिरफ्तार", "घोटाला", "घोटाले", "अधिग्रहण", "दिवालिया", "इस्तीफ",
+               "जांच", "जाँच", "जुर्माना", "ghotala", "chhapa", "giraftar", "dhokhadhadi")
+
+
+def material_terms(text: str) -> list[str]:
+    """Material-event words in a text (English stems, Hindi and Hinglish)."""
+    low = text.lower()
+    found = {w for w in _words(text) if w in MATERIAL_EXACT or w.startswith(MATERIAL_STEMS)}
+    found |= {h for h in MATERIAL_HI if h in low}
+    return sorted(found)
+
+
 HYPE = {"multibagger", "10x", "5x", "3x", "rocket", "moon", "guaranteed", "jackpot", "too late", "sure shot"}
-UNATTRIBUTED = ("sources say", "people familiar", "hearing", "rumour", "rumor", "unconfirmed")
+UNATTRIBUTED = ("sources say", "sources said", "people familiar", "hearing", "rumour", "rumor", "unconfirmed",
+                "according to sources", "(sources)", "सूत्र", "sutron", "buzz is")
 STOP = {"the", "a", "an", "of", "to", "in", "for", "and", "is", "it", "on", "by", "at", "with", "has", "be"}
 
 
@@ -94,7 +110,7 @@ def _corroborated(doc: Document, ds: Dataset, index: OfficialIndex | None = None
         if (other.doc_id != doc.doc_id
                 and -1 <= (other.day - day).days <= 2
                 and (jaccard(doc.text, other.text) >= 0.12
-                     or (_words(doc.text) & _words(other.text) & MATERIAL))):
+                     or set(material_terms(doc.text)) & set(material_terms(other.text)))):
             return other
     return None
 
@@ -121,8 +137,8 @@ def screen(doc: Document, ds: Dataset, coordinated: set[str] | None = None,
         s.verdict, s.reasons = "official", [f"official source ({doc.source_type})"]
         return s
     low = doc.text.lower()
-    words = _words(doc.text)
-    material = sorted(words & MATERIAL)
+    material = material_terms(doc.text)
+    unattributed = [u for u in UNATTRIBUTED if u in low]
     hype = sorted(h for h in HYPE if h in low)
     if coordinated and doc.doc_id in coordinated:
         s.verdict = "rejected"
@@ -134,10 +150,10 @@ def screen(doc: Document, ds: Dataset, coordinated: set[str] | None = None,
     if support is not None:
         s.verdict, s.reasons = "verified", [f"corroborated by official document {support.doc_id}"]
         return s
-    if doc.source_type == "wire" and not material:
+    if doc.source_type == "wire" and not material and not unattributed:
         s.verdict, s.reasons = "verified", ["established wire service, routine (non-material) news"]
         return s
-    if any(u in low for u in UNATTRIBUTED):
+    if unattributed:
         s.reasons.append("unattributed ('sources say' / 'people familiar')")
     if hype:
         s.reasons.append(f"hype language: {', '.join(hype)}")

@@ -13,7 +13,8 @@ from desk.quant.model import QuantEngine
 
 
 def evaluate(seeds=data.SEEDS, method: str = "platt") -> dict:
-    per_seed, all_p, all_y, all_base = {}, [], [], []
+    per_seed: dict[int, dict] = {}
+    all_p, all_y, all_base = [], [], []
     for seed in seeds:
         ds = data.visible(seed)
         eng = QuantEngine(ds, method=method)
@@ -21,6 +22,7 @@ def evaluate(seeds=data.SEEDS, method: str = "platt") -> dict:
         dates = sorted(eng.oos)
         p = np.concatenate([eng.oos[d].to_numpy() for d in dates])
         y = np.concatenate([eng.oos_y[d] for d in dates])
+        assert eng.wf is not None
         _, _, base = eng.wf
         base = base[-len(y):]
         beat, _, _ = data.sealed_outcome(seed)
@@ -35,5 +37,5 @@ def evaluate(seeds=data.SEEDS, method: str = "platt") -> dict:
     p, y = np.concatenate(all_p), np.concatenate(all_y)
     pooled = S.summary(p, y, reference=np.concatenate(all_base))
     pooled["sealed_brier_mean"] = float(np.mean([v["sealed_brier"] for v in per_seed.values()]))
-    pooled["seeds_beating_coinflip"] = int(sum(v["walk_forward_brier"] < 0.25 for v in per_seed.values()))
+    pooled["seeds_beating_coinflip"] = int(sum(float(v["walk_forward_brier"]) < 0.25 for v in per_seed.values()))
     return {"pooled": pooled, "per_seed": per_seed, "method": method}

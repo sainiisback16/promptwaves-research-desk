@@ -65,6 +65,7 @@ ignore = [
 "bench/*" = ["S311", "E501"]                     # seeded test-data generation; literal attack strings
 "scripts/make_mock_data.py" = ["E501", "E731"]   # literal sample documents
 "desk/explain/i18n.py" = ["E501"]                # translation strings read better unbroken
+"desk/firewall/injection.py" = ["E501"]           # pattern tables read better unbroken
 
 [tool.mypy]
 python_version = "3.12"
