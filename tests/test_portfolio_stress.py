@@ -3,6 +3,7 @@ import numpy as np
 import pandas as pd
 
 from desk import config as C
+from desk.quant.model import MIN_FIT_DATES
 from desk.risk import portfolio as P
 from desk.risk import stress
 
@@ -56,5 +57,10 @@ def test_mock_portfolio_limits_and_policy(result, desk):
     lim = result.limits
     assert lim["position_limit_ok"] and lim["sector_limit_ok"] and lim["cash_ok"]
     pol = P.backtest_policy(desk.engine)
-    assert pol["periods"] == len(desk.engine.backtest_dates())
-    assert set(pol["portfolio"]) == {"total_return", "sharpe", "max_drawdown"}
+    # Walk-forward: only dates after the first MIN_FIT_DATES have an out-of-sample forecast.
+    assert pol["walk_forward"] and pol["periods"] == len(desk.engine.backtest_dates()) - MIN_FIT_DATES
+    assert set(pol["portfolio"]) == {"total_return", "sharpe", "max_drawdown", "cvar_95"}
+    first = desk.engine.oos[min(desk.engine.oos)]
+    assert (first == 0.5).all()  # no past forecasts yet -> fully shrunk -> no position
+    ins = P.backtest_policy(desk.engine, in_sample=True)
+    assert ins["periods"] == len(desk.engine.backtest_dates()) and not ins["walk_forward"]

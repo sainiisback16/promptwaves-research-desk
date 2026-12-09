@@ -78,6 +78,11 @@ def _validate(raw: object, sheet_ids: set[str]) -> list[Point]:
     return points
 
 
+def validate_points(raw: object, facts: list[Fact]) -> list[Point]:
+    """Public entry point used by the debate and the benchmark: schema + citation checks."""
+    return _validate(raw, {f.fact_id for f in facts})
+
+
 def _offline_side(facts: list[Fact], sign: int) -> dict:
     chosen = sorted([f for f in facts if f.stance == sign], key=lambda f: (f.source_type != "computed", f.date),
                     reverse=True)[:3]

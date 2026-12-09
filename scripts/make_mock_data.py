@@ -34,8 +34,9 @@ SECTORS = {
 }
 
 
-def main(out_root: Path = ROOT / "data") -> None:
-    rng = np.random.default_rng(SEED)
+def main(out_root: Path = ROOT / "data", seed: int = SEED, name: str = "mock") -> None:
+    """Write `<name>/` (visible) and `<name>_future/` (sealed). Other seeds feed the benchmark suite."""
+    rng = np.random.default_rng(seed)
     total = N_DAYS + N_FUTURE
     dates = pd.bdate_range("2022-01-03", periods=total)
 
@@ -189,9 +190,9 @@ def main(out_root: Path = ROOT / "data") -> None:
                     fh.write(json.dumps(doc, ensure_ascii=False) + "\n")
 
     visible = lambda doc: pd.Timestamp(doc["date"]).normalize() <= T
-    write(out_root / "mock", N_DAYS, visible)
-    write(out_root / "mock_future", total, lambda doc: True)
-    print(f"Wrote data/mock (T = {T.date()}, {len(ids)} companies) and data/mock_future (sealed +{N_FUTURE} days)")
+    write(out_root / name, N_DAYS, visible)
+    write(out_root / f"{name}_future", total, lambda doc: True)
+    print(f"Wrote {name} (T = {T.date()}, {len(ids)} companies) and {name}_future (sealed +{N_FUTURE} days)")
 
 
 if __name__ == "__main__":

@@ -114,14 +114,34 @@ def brier(p, y) -> float:
     return float(np.mean((p - y) ** 2))
 
 
+def fit_calibrator(method: str, scores: np.ndarray, labels: np.ndarray):
+    """Fit a score -> probability map. Returns a function of a score array."""
+    if method == "platt":
+        a, b = fit_platt(scores, labels)
+        return lambda s: _sigmoid(a * np.asarray(s, float) + b)
+    raise ValueError(f"unknown calibration method: {method}")
+
+
 @dataclass
 class Calibration:
     a: float
     b: float
     lam: float
+    method: str = "platt"
+    fn: object = field(default=None, repr=False, compare=False)
+
+    @classmethod
+    def fitted(cls, method: str, scores: np.ndarray, labels: np.ndarray, lam: float) -> Calibration:
+        a, b = fit_platt(scores, labels)
+        fn = None if method == "platt" else fit_calibrator(method, scores, labels)
+        return cls(a, b, lam, method, fn)
+
+    def raw(self, score) -> np.ndarray:
+        s = np.asarray(score, float)
+        return self.fn(s) if callable(self.fn) else _sigmoid(self.a * s + self.b)
 
     def apply(self, score: pd.Series) -> pd.Series:
-        p = 0.5 + self.lam * (_sigmoid(self.a * score + self.b) - 0.5)
+        p = 0.5 + self.lam * (pd.Series(self.raw(score), index=score.index) - 0.5)
         return p.clip(C.PROB_FLOOR, C.PROB_CEIL)
 
 
@@ -143,8 +163,13 @@ class BacktestReport:
 
 
 class QuantEngine:
-    def __init__(self, ds: Dataset):
+    def __init__(self, ds: Dataset, method: str = "platt"):
         self.ds = ds
+        self.method = method
+        self.oos: dict[pd.Timestamp, pd.Series] = {}
+        self.oos_y: dict[pd.Timestamp, np.ndarray] = {}
+        self.wf: tuple[np.ndarray, np.ndarray, np.ndarray] | None = None
+        self._ids: list[list[str]] = []
         self.panels = F.price_panels(ds)
         self.panels["sue"] = F.sue_panel(ds)
         self.labels = F.forward_beat(ds)
@@ -174,6 +199,7 @@ class QuantEngine:
         signal's information coefficient (rank correlation with the forward return)."""
         fwd_ret = F.forward_relative_return(self.ds)
         zs, labels = [], []
+        self._ids = []
         ics: dict[str, list[float]] = {k: [] for k in F.SIGNS}
         cols: list[str] = []
         for d in dates:
@@ -184,6 +210,7 @@ class QuantEngine:
             cols = list(z.columns)
             zs.append(z.to_numpy())
             labels.append(y[ok].to_numpy())
+            self._ids.append(list(z.index))
             fwd_rank = fwd_ret.loc[d].rank()
             for name, sign in F.SIGNS.items():
                 good = name in sig and sig[name].notna().sum() > 5 and sig[name].std() > 0
@@ -191,18 +218,32 @@ class QuantEngine:
         return zs, labels, ics, cols
 
     def _walk_forward(self, zs: list[np.ndarray], labels: list[np.ndarray], ics: dict[str, list[float]],
-                      cols: list[str]) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-        """Refit the sign gate and Platt scaling at every date using only earlier dates."""
+                      cols: list[str]) -> tuple[list[np.ndarray], list[np.ndarray], list[np.ndarray]]:
+        """Refit the sign gate and the calibrator at every date using only earlier dates.
+        Returns per-date lists (raw calibrated p, labels, base-rate p), dates MIN_FIT_DATES onward."""
         wf_p, wf_y, base_p = [], [], []
         for k in range(MIN_FIT_DATES, len(zs)):
             active = gate_signals({n: v[:k] for n, v in ics.items()})
             past = np.concatenate([_fast_scores(zs[i], cols, active) for i in range(k)])
             past_y = np.concatenate(labels[:k])
-            a, b = fit_platt(past, past_y)
-            wf_p.append(_sigmoid(a * _fast_scores(zs[k], cols, active) + b))
+            cal = fit_calibrator(self.method, past, past_y)
+            wf_p.append(cal(_fast_scores(zs[k], cols, active)))
             wf_y.append(labels[k])
             base_p.append(np.full(len(labels[k]), past_y.mean()))
-        return np.concatenate(wf_p), np.concatenate(wf_y), np.concatenate(base_p)
+        return wf_p, wf_y, base_p
+
+    @staticmethod
+    def _rolling_lambda(wf_p: list[np.ndarray], wf_y: list[np.ndarray]) -> list[float]:
+        """Shrinkage chosen at each date from earlier walk-forward forecasts only (strictly
+        out-of-sample). With no history the forecast is shrunk all the way to 0.5."""
+        lams = []
+        for k in range(len(wf_p)):
+            if k < 2:
+                lams.append(0.0)
+                continue
+            p, y = np.concatenate(wf_p[:k]), np.concatenate(wf_y[:k])
+            lams.append(float(min(LAMBDA_GRID, key=lambda l: brier(0.5 + l * (p - 0.5), y))))
+        return lams
 
     @staticmethod
     def _calibration_table(p: np.ndarray, y: np.ndarray) -> list[dict]:
@@ -219,14 +260,23 @@ class QuantEngine:
     def fit(self) -> BacktestReport:
         dates = self.backtest_dates()
         zs, labels, ics, cols = self._collect(dates)
-        wf_p, wf_y, base_p = self._walk_forward(zs, labels, ics, cols)
+        wf_list, wf_y_list, base_list = self._walk_forward(zs, labels, ics, cols)
+        wf_p, wf_y, base_p = np.concatenate(wf_list), np.concatenate(wf_y_list), np.concatenate(base_list)
 
         lam = min(LAMBDA_GRID, key=lambda l: brier(0.5 + l * (wf_p - 0.5), wf_y))
         final_p = np.clip(0.5 + lam * (wf_p - 0.5), C.PROB_FLOOR, C.PROB_CEIL)
+        # Strictly out-of-sample version (shrinkage also chosen from the past only): used by the
+        # benchmark and the walk-forward portfolio backtest, so neither sees the future.
+        lams = self._rolling_lambda(wf_list, wf_y_list)
+        oos_dates = dates[MIN_FIT_DATES:]
+        self.oos = {
+            d: pd.Series(np.clip(0.5 + lk * (pk - 0.5), C.PROB_FLOOR, C.PROB_CEIL), index=ids)
+            for d, lk, pk, ids in zip(oos_dates, lams, wf_list, self._ids[MIN_FIT_DATES:], strict=True)}
+        self.oos_y = dict(zip(oos_dates, wf_y_list, strict=True))
+        self.wf = (final_p, wf_y, base_p)
         self.active = gate_signals(ics)
         all_scores = np.concatenate([_fast_scores(z, cols, self.active) for z in zs])
-        a, b = fit_platt(all_scores, np.concatenate(labels))
-        self.calibration = Calibration(a, b, float(lam))
+        self.calibration = Calibration.fitted(self.method, all_scores, np.concatenate(labels), float(lam))
         self.report = BacktestReport(
             dates=[str(d.date()) for d in dates],
             brier_model=round(brier(final_p, wf_y), 4),

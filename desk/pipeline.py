@@ -234,12 +234,15 @@ def _report_portfolio(res: DeskResult) -> list[str]:
 def _report_policy(pol: dict) -> list[str]:
     if not pol:
         return []
-    return ["### Policy backtest (same rules applied at each past rebalance; in-sample calibration)", "",
-            "| | Total return | Sharpe | Max drawdown |", "|---|---|---|---|",
-            f"| Paper portfolio | {pol['portfolio']['total_return']:+.1%} | {pol['portfolio']['sharpe']} | "
-            f"{pol['portfolio']['max_drawdown']:.1%} |",
-            f"| Index | {pol['index']['total_return']:+.1%} | {pol['index']['sharpe']} | "
-            f"{pol['index']['max_drawdown']:.1%} |", ""]
+    how = ("walk-forward: each date uses a calibration fitted on earlier dates only"
+           if pol.get("walk_forward") else "in-sample calibration")
+    rows = [(name, pol[key]) for name, key in (("Paper portfolio", "portfolio"), ("Index", "index"))]
+    return [f"### Policy backtest ({pol['periods']} rebalances; {how})", "",
+            "| | Total return | Sharpe | Max drawdown | CVaR 95% (4 weeks) |", "|---|---|---|---|---|",
+            *[f"| {name} | {s['total_return']:+.1%} | {s['sharpe']} | {s['max_drawdown']:.1%} | "
+              f"{s.get('cvar_95', 0):.1%} |" for name, s in rows],
+            "", f"Information ratio vs index: {pol.get('information_ratio', 0)}; "
+            f"average one-way turnover per rebalance: {pol.get('avg_turnover', 0):.0%}.", ""]
 
 
 def _report_firewall(res: DeskResult) -> list[str]:

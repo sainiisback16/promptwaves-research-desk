@@ -13,6 +13,7 @@ import pandas as pd
 
 from desk import config as C
 from desk.data.loader import STATIC, Dataset
+from desk.risk import metrics as M
 
 if TYPE_CHECKING:
     from desk.quant.model import QuantEngine
@@ -56,34 +57,45 @@ def check_limits(port: pd.DataFrame) -> dict:
     }
 
 
-def backtest_policy(engine: QuantEngine) -> dict:
-    """Walk the same rebalance dates as the forecast backtest, hold for HORIZON days,
-    compare with the index. Probabilities use the engine's final calibration, so this
-    is an in-sample illustration of the policy, not a sealed-outcome score."""
+def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False) -> dict:
+    """Walk the rebalance dates, hold each portfolio for HORIZON days, compare with the index.
+
+    Default: strictly walk-forward. At each date the probabilities come from a calibration
+    fitted on earlier dates only (engine.oos), and volatility uses prices up to that date, so
+    the result is an honest out-of-sample record of the policy. `in_sample=True` reproduces
+    the older illustration that used the final calibration everywhere."""
     ds = engine.ds
-    rel_ret, idx_ret, dates_used = [], [], []
-    for d in engine.backtest_dates():  # signals are memoised by the engine during fit
-        p, _, _ = engine.probabilities(d)
+    builder = builder or build
+    if engine.calibration is None:
+        engine.fit()
+    dates = engine.backtest_dates() if in_sample else sorted(engine.oos)
+    port_ret, idx_ret, dates_used, turnover = [], [], [], []
+    prev = pd.Series(dtype=float)
+    for d in dates:
+        p = engine.probabilities(d)[0] if in_sample else engine.oos[d]
         f = pd.DataFrame({"company_id": p.index, "p_final": p.values,
                           "sector": [ds.sector_of(c) for c in p.index]})
-        port = build(f, ds, at=d)
+        port = builder(f, ds, at=d)
+        w = port.set_index("company_id")["weight"] if len(port) else pd.Series(dtype=float)
         i = ds.close.index.get_loc(d)
         end = ds.close.index[i + C.HORIZON_DAYS]
         stock_ret = ds.close.loc[end] / ds.close.loc[d] - 1
-        r_port = float((port.set_index("company_id")["weight"] * stock_ret.reindex(port["company_id"]).values).sum()) \
-            if len(port) else 0.0
-        r_idx = float(ds.index_close.loc[end] / ds.index_close.loc[d] - 1)
-        rel_ret.append(r_port)
-        idx_ret.append(r_idx)
+        port_ret.append(float((w * stock_ret.reindex(w.index)).sum()) if len(w) else 0.0)
+        idx_ret.append(float(ds.index_close.loc[end] / ds.index_close.loc[d] - 1))
+        turnover.append(float(w.sub(prev, fill_value=0.0).abs().sum() / 2))
+        prev = w
         dates_used.append(str(d.date()))
-    r, m = np.array(rel_ret), np.array(idx_ret)
+    r, m = np.array(port_ret), np.array(idx_ret)
     periods = 252 / C.HORIZON_DAYS
 
     def stats(x):
-        curve = np.cumprod(1 + x)
-        dd = 1 - curve / np.maximum.accumulate(curve)
-        sharpe = x.mean() / x.std(ddof=1) * np.sqrt(periods) if x.std(ddof=1) > 0 else 0.0
-        return {"total_return": round(float(curve[-1] - 1), 4), "sharpe": round(float(sharpe), 2),
-                "max_drawdown": round(float(dd.max()), 4)}
+        s = M.summary(x, periods)
+        return {"total_return": round(s["total_return"], 4), "sharpe": round(s["sharpe"], 2),
+                "max_drawdown": round(s["max_drawdown"], 4), "cvar_95": round(s["cvar_95"], 4)}
 
-    return {"periods": len(r), "portfolio": stats(r), "index": stats(m), "dates": dates_used}
+    active = r - m
+    return {"periods": len(r), "walk_forward": not in_sample, "portfolio": stats(r), "index": stats(m),
+            "information_ratio": round(M.sharpe(active, periods), 2),
+            "avg_turnover": round(float(np.mean(turnover)) if turnover else 0.0, 4),
+            "returns": [round(float(x), 6) for x in r], "index_returns": [round(float(x), 6) for x in m],
+            "dates": dates_used}
