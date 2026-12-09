@@ -117,6 +117,10 @@ class Calibration:
         s = np.asarray(score, float)
         return self.fn(s) if callable(self.fn) else _sigmoid(self.a * s + self.b)
 
+    def apply_array(self, score) -> np.ndarray:
+        """NumPy version of `apply` (same arithmetic) for hot loops."""
+        return np.clip(0.5 + self.lam * (self.raw(score) - 0.5), C.PROB_FLOOR, C.PROB_CEIL)
+
     def apply(self, score: pd.Series) -> pd.Series:
         p = 0.5 + self.lam * (pd.Series(self.raw(score), index=score.index) - 0.5)
         return p.clip(C.PROB_FLOOR, C.PROB_CEIL)

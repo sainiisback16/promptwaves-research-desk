@@ -17,6 +17,8 @@ from desk.agents.llm import LLM
 from desk.agents.research import computed_facts, macro_fact, research_company
 from desk.data.loader import Dataset, Document
 from desk.evidence.store import EvidenceStore
+from desk.explain import counterfactual
+from desk.explain.counterfactual import Flip
 from desk.explain.explainer import company_card
 from desk.explain.guardrails import DISCLAIMER, with_disclaimer
 from desk.explain.safe_text import md_code, md_escape
@@ -41,6 +43,7 @@ class DeskResult:
     macro: dict | None
     llm: str
     notes: list[str] = field(default_factory=list)
+    flips: dict[str, Flip] = field(default_factory=dict)
 
 
 class Desk:
@@ -63,14 +66,26 @@ class Desk:
         store = EvidenceStore(self.ds)
         targets = companies or list(forecasts["company_id"])
         verdicts = self._debate_all(forecasts, targets, screenings, store, macro_info)
+        flips = self._flips(forecasts, verdicts)
         cards = {cid: company_card(v, self.ds.sector_of(cid), store, level="detailed",
-                                   drivers=_drivers(forecasts, cid)) for cid, v in verdicts.items()}
+                                   drivers=_drivers(forecasts, cid), flip=flips.get(cid))
+                 for cid, v in verdicts.items()}
         f = _apply_verdicts(forecasts, verdicts)
         port, st, notes = self._portfolio(f)
         policy = P.backtest_policy(self.engine) if policy_backtest else {}
         report = asdict(self.engine.report) if self.engine.report is not None else {}
         return DeskResult(f, verdicts, cards, screenings, store, port, P.check_limits(port), st,
-                          report, policy, macro_info, self.llm.describe(), notes)
+                          report, policy, macro_info, self.llm.describe(), notes, flips)
+
+    def _flips(self, forecasts: pd.DataFrame, verdicts: dict[str, Verdict]) -> dict[str, Flip]:
+        """Exact counterfactual per company: what would flip the lean (desk.explain.counterfactual)."""
+        cal = self.engine.calibration
+        if cal is None:  # pragma: no cover  run() fits first
+            return {}
+        rows = forecasts.set_index("company_id")
+        targets: dict[float, float | None] = {}
+        return {cid: counterfactual.compute(v.p_final, v.adjustment, rows.at[cid, "score"], rows.at[cid, "drivers"],
+                                            cal, targets) for cid, v in verdicts.items()}
 
     def _debate_all(self, forecasts: pd.DataFrame, targets: list[str], screenings: dict[str, Screening],
                     store: EvidenceStore, macro_info: dict | None) -> dict[str, Verdict]:
@@ -117,7 +132,7 @@ def _apply_verdicts(forecasts: pd.DataFrame, verdicts: dict[str, Verdict]) -> pd
 def card_for(res: DeskResult, ds: Dataset, cid: str, lang: str = "en", level: str = "simple") -> str:
     """Re-render one company's card in another language or reading level (no re-run needed)."""
     return company_card(res.verdicts[cid], ds.sector_of(cid), res.store, lang=lang, level=level,
-                        drivers=_drivers(res.forecasts, cid))
+                        drivers=_drivers(res.forecasts, cid), flip=res.flips.get(cid))
 
 
 # ---- live items (Market Shock round) ------------------------------------------

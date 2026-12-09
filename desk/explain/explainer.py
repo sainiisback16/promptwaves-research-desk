@@ -10,8 +10,11 @@ poisoned feed item cannot inject HTML, scripts or links into the page.
 """
 from __future__ import annotations
 
+import html
+
 from desk.agents.debate import Point, Verdict
 from desk.evidence.store import EvidenceStore
+from desk.explain.counterfactual import Flip
 from desk.explain.guardrails import sanitize
 from desk.explain.i18n import fmt_date, in_ten, pct, signal_name, stance_text, t
 from desk.explain.safe_text import md_code, md_escape
@@ -52,6 +55,37 @@ def _drivers_table(drivers: dict[str, float], lang: str) -> list[str]:
     return lines
 
 
+def _size(change: float) -> str:
+    return "size_small" if change < 0.75 else "size_moderate" if change < 1.75 else "size_large"
+
+
+def counterfactual_lines(flip: Flip, lang: str = "en", level: str = "simple") -> list[str]:
+    """Plain-language 'what would flip this' bullets (see desk.explain.counterfactual)."""
+    if not flip.lean:
+        return [f"- {t('cf_none', lang)}"]
+    lines = []
+    if not flip.quant_can_flip:
+        lines.append(f"- {t('cf_locked', lang)}")
+    elif flip.signal and flip.one_signal_enough:
+        size = t(_size(abs(flip.z_needed - flip.z_now)), lang)
+        name = md_escape(signal_name(flip.signal, lang))
+        if level == "detailed":
+            text = t("cf_signal_detailed", lang, signal=name, now=f"{flip.z_now:+.1f}",
+                     needed=f"{flip.z_needed:+.1f}", size=size)
+            lines.append(f"- {text}")
+        else:
+            direction = t("weaker" if flip.lean > 0 else "stronger", lang)
+            lines.append(f"- {t('cf_signal_simple', lang, signal=name, direction=direction, size=size)}")
+    else:
+        lines.append(f"- {t('cf_many', lang)}")
+    if flip.news_days_needed:
+        key = "cf_news_one" if flip.news_days_needed == 1 else "cf_news"
+        lines.append(f"- {t(key, lang, n=flip.news_days_needed, kind=t('bad' if flip.lean > 0 else 'good', lang))}")
+    else:
+        lines.append(f"- {t('cf_news_no', lang)}")
+    return lines
+
+
 def _cited_ids(v: Verdict, limit: int | None = None) -> list[str]:
     """Fact IDs in the order they appear on the card (only the points actually shown)."""
     cited: list[str] = []
@@ -67,7 +101,7 @@ def source_line(store: EvidenceStore, fact_id: str) -> str:
 
 
 def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en", level: str = "simple",
-                 drivers: dict[str, float] | None = None) -> str:
+                 drivers: dict[str, float] | None = None, flip: Flip | None = None) -> str:
     validate_choice(lang, tuple(LANGS), "Language")
     validate_choice(level, LEVELS, "Reading level")
     limit = SIMPLE_MAX_POINTS if level == "simple" else None
@@ -78,6 +112,8 @@ def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en"
     lines += [f"**{t('why_up', lang)}**", _bullets(v.bull, lang, limit),
               f"**{t('why_down', lang)}**", _bullets(v.bear, lang, limit),
               f"**{t('careful', lang)}**", _bullets(v.skeptic, lang, limit)]
+    if flip is not None:
+        lines += [f"**{t('cf_title', lang)}**", *counterfactual_lines(flip, lang, level), ""]
     if level == "detailed" and drivers:
         lines += [f"**{t('how_built', lang)}**", "", t("how_built_note", lang, pq=pct(v.p_quant)), "",
                   *_drivers_table(drivers, lang), ""]
@@ -99,6 +135,22 @@ def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en"
             lines += [t("quote_note", lang), ""]
         lines += [source_line(store, fid) for fid in cited] + [""]
     return "\n".join(lines)
+
+
+def icon_array_html(p: float, lang: str = "en") -> str:
+    """100-dot icon array (Galesic, Garcia-Retamero & Gigerenzer 2009): filled dot = beats the market.
+    Filled vs hollow carries the meaning (not colour alone); the label is read by screen readers.
+    Only numbers are interpolated, so this markup is safe to render as HTML."""
+    n = max(0, min(100, int(round(float(p) * 100))))
+    label = html.escape(t("icon_label", lang, n=n, m=100 - n), quote=True)
+    dot = ("<span style='display:inline-block;width:10px;height:10px;margin:1px;border-radius:50%;"
+           "border:1.5px solid #0B5394;background:{bg}'></span>")
+    rows = []
+    for r in range(10):
+        cells = [dot.format(bg="#0B5394" if r * 10 + c < n else "transparent") for c in range(10)]
+        rows.append("<div style='line-height:0'>" + "".join(cells) + "</div>")
+    return (f"<figure role='img' aria-label='{label}' style='margin:4px 0'>{''.join(rows)}"
+            f"<figcaption style='font-size:0.9rem' aria-hidden='true'>{label}</figcaption></figure>")
 
 
 def split_sources(card: str) -> tuple[str, str]:

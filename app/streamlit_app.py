@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from desk import config as C  # noqa: E402
 from desk.data.loader import DatasetError, load  # noqa: E402
-from desk.explain.explainer import plain_headline, split_sources  # noqa: E402
+from desk.explain.explainer import icon_array_html, plain_headline, split_sources  # noqa: E402
 from desk.explain.guardrails import DISCLAIMER, DISCLAIMER_HI  # noqa: E402
 from desk.explain.i18n import (  # noqa: E402
     GLOSSARY,
@@ -104,6 +104,7 @@ def read_aloud_button(text: str, lang: str) -> None:
 def show_card(cid: str, result, dataset, lang: str, level: str, speak: bool = True) -> None:
     body, sources = split_sources(card_for(result, dataset, cid, lang, level))
     st.markdown(body)  # escaped in desk.explain; HTML is never enabled
+    st.html(icon_array_html(result.verdicts[cid].p_final, lang))  # numbers only, built by us
     if speak:
         read_aloud_button(plain_headline(result.verdicts[cid], lang), lang)
     if sources.strip():
