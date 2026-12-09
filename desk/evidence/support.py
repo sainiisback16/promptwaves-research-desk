@@ -80,14 +80,14 @@ def check(claim: str, passages: list[str], min_coverage: float = MIN_COVERAGE) -
         min_coverage = min(min_coverage, ANCHORED_COVERAGE)
     for cid in set(_CID.findall(claim)) - set(_CID.findall(evidence)):
         return SupportResult(False, f"{cid} is not mentioned in the cited facts")
-    cw, ew = content_words(claim), content_words(evidence)
-    coverage = len(cw & ew) / len(cw) if cw else 1.0
-    if coverage < min_coverage:
-        return SupportResult(False, f"only {coverage:.0%} of the claim's words come from the cited facts", coverage)
     claim_words = set(re.findall(r"[a-z]+", claim.lower()))
     ev_words = set(re.findall(r"[a-z]+", evidence.lower()))
     added = claim_words - ev_words
     if (added & _POS and ev_words & _NEG) or (added & _NEG and ev_words & _POS):
         flipped = sorted(added & (_POS | _NEG))
-        return SupportResult(False, f"tone word not in the evidence: {', '.join(flipped)}", coverage)
+        return SupportResult(False, f"tone word not in the evidence: {', '.join(flipped)}")
+    cw, ew = content_words(claim), content_words(evidence)
+    coverage = len(cw & ew) / len(cw) if cw else 1.0
+    if coverage < min_coverage:
+        return SupportResult(False, f"only {coverage:.0%} of the claim's words come from the cited facts", coverage)
     return SupportResult(True, "", coverage)
