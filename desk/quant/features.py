@@ -9,7 +9,7 @@ import numpy as np
 import pandas as pd
 
 from desk import config as C
-from desk.data.loader import Dataset
+from desk.data.loader import STATIC, Dataset
 
 # +1: higher value -> more likely to beat the index; -1: the opposite.
 SIGNS = {
@@ -37,14 +37,18 @@ PLAIN_NAMES = {
 
 
 def relative_log_price(ds: Dataset) -> pd.DataFrame:
-    """log(stock) - log(index): its changes are market-adjusted returns."""
-    idx = ds.index_close.reindex(ds.close.index)
-    return np.log(ds.close).sub(np.log(idx), axis=0)
+    """log(stock) - log(index): its changes are market-adjusted returns (computed once per dataset)."""
+    return ds.rel_log_price
 
 
 def price_panels(ds: Dataset) -> dict[str, pd.DataFrame]:
+    """Price-based signal panels. Computed once per dataset and shared with live-item copies."""
+    return dict(ds.memo(STATIC + "price_panels", lambda: _price_panels(ds)))
+
+
+def _price_panels(ds: Dataset) -> dict[str, pd.DataFrame]:
     close = ds.close
-    rel = relative_log_price(ds)
+    rel = ds.rel_log_price
     daily_rel = rel.diff()
     sectors = ds.companies.set_index("company_id")["sector"].reindex(close.columns)
     rev = rel - rel.shift(C.REVERSAL_DAYS)
@@ -68,6 +72,7 @@ def sue_table(ds: Dataset) -> pd.DataFrame:
     rows = []
     for cid, g in ds.earnings.sort_values("announce_date").groupby("company_id"):
         eps = g["eps"].to_numpy()
+        announce = g["announce_date"].to_numpy()
         diffs = eps[4:] - eps[:-4]
         for k in range(len(diffs)):
             past = diffs[:k]
@@ -76,53 +81,72 @@ def sue_table(ds: Dataset) -> pd.DataFrame:
             sd = past.std(ddof=1)
             if sd <= 0:
                 continue
-            sue = (diffs[k] - past.mean()) / sd
-            rows.append(dict(company_id=cid, announce_date=g["announce_date"].iloc[k + 4], sue=sue))
+            rows.append((cid, announce[k + 4], (diffs[k] - past.mean()) / sd))
     return pd.DataFrame(rows, columns=["company_id", "announce_date", "sue"])
+
+
+def _sue_weights(n: int) -> np.ndarray:
+    """Weight of an earnings surprise `since` days after it was announced (0..n-1)."""
+    since = np.arange(n)
+    fade = np.clip((C.SUE_FADE_END_DAYS - since) / (C.SUE_FADE_END_DAYS - C.SUE_FULL_WEIGHT_DAYS), 0, 1)
+    fade[since <= C.SUE_FULL_WEIGHT_DAYS] = 1.0
+    next_in_window = (C.QUARTER_DAYS - since <= C.HORIZON_DAYS) & (since < C.QUARTER_DAYS)
+    return fade * np.where(next_in_window, C.SUE_NEXT_ANNOUNCEMENT_BUMP, 1.0)
 
 
 def sue_panel(ds: Dataset) -> pd.DataFrame:
     """SUE carried forward from each announcement, faded with time and bumped when
     the next announcement is likely inside the forecast window."""
+    return ds.memo(STATIC + "sue_panel", lambda: _sue_panel(ds))
+
+
+def _sue_panel(ds: Dataset) -> pd.DataFrame:
     dates = ds.close.index
-    out = pd.DataFrame(np.nan, index=dates, columns=ds.close.columns)
-    table = sue_table(ds)
-    for cid, g in table.groupby("company_id"):
-        if cid not in out.columns:
+    weights = _sue_weights(len(dates))
+    values = np.full((len(dates), len(ds.close.columns)), np.nan)
+    col = {c: j for j, c in enumerate(ds.close.columns)}
+    table = sue_table(ds).sort_values("announce_date", kind="stable")
+    for cid, announce, sue in table.itertuples(index=False):
+        j = col.get(cid)
+        start = dates.searchsorted(announce)
+        if j is None or start >= len(dates):
             continue
-        values = np.full(len(dates), np.nan)
-        for _, row in g.iterrows():
-            start = dates.searchsorted(row["announce_date"])
-            if start >= len(dates):
+        values[start:, j] = sue * weights[: len(dates) - start]
+    return pd.DataFrame(values, index=dates, columns=ds.close.columns)
+
+
+def rbi_event_moves(ds: Dataset) -> list[tuple[pd.Timestamp, pd.Series]]:
+    """For every past RBI surprise: (date its HORIZON window closes, sector move per +25bp).
+
+    Computed once per dataset (it depends on macro_events, so a live RBI item gets a fresh copy)."""
+    def compute() -> list[tuple[pd.Timestamp, pd.Series]]:
+        rel = ds.rel_log_price
+        dates = rel.index
+        sectors = ds.companies.set_index("company_id")["sector"]
+        ev = ds.macro_events
+        ev = ev[(ev["event"] == "rbi_policy") & (ev["rate_change_bps"] != ev["expected_bps"])]
+        out = []
+        for e in ev.itertuples(index=False):
+            i = dates.searchsorted(e.date)
+            if i == 0 or i + C.HORIZON_DAYS >= len(dates):
                 continue
-            since = np.arange(len(dates) - start)
-            fade = np.clip((C.SUE_FADE_END_DAYS - since) / (C.SUE_FADE_END_DAYS - C.SUE_FULL_WEIGHT_DAYS), 0, 1)
-            fade[since <= C.SUE_FULL_WEIGHT_DAYS] = 1.0
-            next_in_window = (C.QUARTER_DAYS - since <= C.HORIZON_DAYS) & (since < C.QUARTER_DAYS)
-            weight = fade * np.where(next_in_window, C.SUE_NEXT_ANNOUNCEMENT_BUMP, 1.0)
-            values[start:] = row["sue"] * weight
-        out[cid] = values
-    return out
+            surprise = (e.rate_change_bps - e.expected_bps) / 25
+            move = rel.iloc[i + C.HORIZON_DAYS] - rel.iloc[i - 1]
+            out.append((dates[i + C.HORIZON_DAYS], move.groupby(sectors.reindex(move.index)).mean() / surprise))
+        return out
+    return ds.memo("rbi_event_moves", compute)
 
 
 def sector_rbi_sensitivity(ds: Dataset, before: pd.Timestamp) -> pd.Series:
     """Event study: average market-adjusted sector return over the HORIZON after past
     RBI surprises, per +25bp of surprise. Uses only events whose window closed before `before`.
     Shrunk toward zero by n/(n+2) because we only see a handful of events."""
-    rel = relative_log_price(ds)
-    dates = rel.index
-    sectors = ds.companies.set_index("company_id")["sector"]
-    samples: dict[str, list[float]] = {s: [] for s in sectors.unique()}
-    ev = ds.macro_events
-    ev = ev[(ev["event"] == "rbi_policy") & (ev["rate_change_bps"] != ev["expected_bps"])]
-    for _, e in ev.iterrows():
-        i = dates.searchsorted(e["date"])
-        if i == 0 or i + C.HORIZON_DAYS >= len(dates) or dates[i + C.HORIZON_DAYS] >= before:
+    samples: dict[str, list[float]] = {s: [] for s in ds.companies["sector"].unique()}
+    for window_end, by_sector in rbi_event_moves(ds):
+        if window_end >= before:
             continue
-        surprise = (e["rate_change_bps"] - e["expected_bps"]) / 25
-        move = rel.iloc[i + C.HORIZON_DAYS] - rel.iloc[i - 1]
-        for sector, m in move.groupby(sectors.reindex(move.index)).mean().items():
-            samples[sector].append(m / surprise)
+        for sector, m in by_sector.items():
+            samples[sector].append(m)
     out = {}
     for s, xs in samples.items():
         n = len(xs)
@@ -155,6 +179,10 @@ def macro_exposure(ds: Dataset, at: pd.Timestamp) -> tuple[pd.Series, dict | Non
 
 def forward_beat(ds: Dataset) -> pd.DataFrame:
     """Label for the backtest: 1 if the stock beats the index over the next HORIZON days."""
-    rel = relative_log_price(ds)
-    fwd = rel.shift(-C.HORIZON_DAYS) - rel
+    fwd = forward_relative_return(ds)
     return (fwd > 0).astype(float).where(fwd.notna())
+
+
+def forward_relative_return(ds: Dataset) -> pd.DataFrame:
+    """Market-adjusted log return over the next HORIZON days (backtest labels only, never a signal)."""
+    return ds.memo(STATIC + "fwd_rel", lambda: ds.rel_log_price.shift(-C.HORIZON_DAYS) - ds.rel_log_price)

@@ -1,0 +1,15 @@
+# Accessible theme: every text/background pair meets WCAG 2.1 AA contrast (checked in
+# tests/test_accessibility.py). No telemetry is sent from the app.
+[theme]
+base = "light"
+primaryColor = "#0B5394"            # 7.6:1 on white
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#111111"               # 18.9:1 on white
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 1                   # MB; the app takes no uploads
+enableXsrfProtection = true

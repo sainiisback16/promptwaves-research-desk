@@ -3,6 +3,8 @@
 Each constant cites the reason it has its value, so judges (and coding
 assistants) can see why it is not arbitrary.
 """
+from __future__ import annotations
+
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,16 +54,31 @@ GEMINI_FAST_MODEL = "gemini-2.5-flash"
 GEMINI_SMART_MODEL = "gemini-2.5-pro"
 
 
-def _load_dotenv(path: Path = ROOT / ".env") -> None:
-    """Minimal .env reader (no extra dependency). Real environment variables win."""
+# ---- Safety limits ---------------------------------------------------------
+DATASET_NAME_PATTERN = r"^[A-Za-z0-9_-]{1,64}$"  # dataset folder names; blocks path traversal
+MAX_LIVE_TEXT_CHARS = 2000      # judge-injected feed item
+MAX_SOURCE_CHARS = 80
+MAX_LIVE_ITEMS_PER_SESSION = 20
+LIVE_RERUN_COOLDOWN_SECONDS = 3
+LLM_MAX_CALLS_PER_RUN = 200     # override with DESK_LLM_MAX_CALLS; protects the free tier
+LLM_MAX_RESPONSE_CHARS = 20_000
+LLM_TIMEOUT_SECONDS = 30
+LLM_RETRIES = 2
+MODEL_NAME_PATTERN = r"^[a-z0-9][a-z0-9.\-]{0,63}$"
+
+
+def load_env(path: Path | None = None) -> None:
+    """Read a local .env file into os.environ. Real environment variables win.
+
+    Called explicitly by the CLI and the app only, never on import, so importing
+    `desk` has no side effects and tests stay isolated. Minimal parser, no dependency.
+    """
     import os
-    if not path.exists():
+    path = path or ROOT / ".env"
+    if not path.is_file():
         return
-    for line in path.read_text().splitlines():
+    for line in path.read_text(encoding="utf-8").splitlines():
         line = line.strip()
         if line and not line.startswith("#") and "=" in line:
             k, v = line.split("=", 1)
             os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
-
-
-_load_dotenv()

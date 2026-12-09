@@ -53,10 +53,10 @@ def main(out_root: Path = ROOT / "data") -> None:
     rets = np.zeros((total, N_COMPANIES))
     alpha = np.zeros(N_COMPANIES)
     phi, alpha_sd = 0.995, 0.0008 * np.sqrt(1 - 0.995 ** 2)
-    for t in range(total):
+    sector_matrix = np.column_stack([sector_f[s] for s in sectors])        # (days, companies)
+    for t in range(total):  # the AR(1) alpha is sequential; each day is vectorised across companies
         alpha = phi * alpha + rng.normal(0, alpha_sd, N_COMPANIES)
-        for j in range(N_COMPANIES):
-            rets[t, j] = beta[j] * market[t] + sector_f[sectors[j]][t] + alpha[j] + rng.normal(0, idio[j])
+        rets[t] = beta * market[t] + sector_matrix[t] + alpha + rng.normal(0, idio)
 
     # ---- RBI policy events (every ~42 trading days) -----------------------
     macro_rows, docs = [], []

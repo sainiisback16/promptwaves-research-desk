@@ -21,38 +21,69 @@ from desk.quant.features import PLAIN_NAMES
 BOILERPLATE = re.compile(r"^(good (morning|evening)|welcome|thank you)", re.I)
 MAX_DOCS_PER_COMPANY = 6
 MAX_FACTS_PER_DOC = 3
+MAX_QUOTE_CHARS = 600
 
-EXTRACT_PROMPT = """From the document below, copy up to {n} sentences that matter most to an investor
-(results, guidance, orders, risks). Copy them EXACTLY, character for character.
-Return JSON: {{"facts": [{{"quote": "<exact sentence>", "stance": 1 | 0 | -1}}]}}
+EXTRACT_PROMPT = """Below are {k} documents about one company. From EACH document, copy up to {n}
+sentences that matter most to an investor (results, guidance, orders, risks).
+Copy them EXACTLY, character for character, and say which document each came from.
+Return JSON: {{"facts": [{{"doc_id": "<id>", "quote": "<exact sentence>", "stance": 1 | 0 | -1}}]}}
 stance: 1 = good for the company, -1 = bad, 0 = neutral.
 
-{doc}"""
+{docs}"""
 
 
-def _offline_pick(doc: Document) -> dict:
+def _offline_pick(doc: Document) -> list[dict]:
     picks = []
     for s in sentences(doc):
         if BOILERPLATE.match(s):
             continue
         if re.search(r"\d", s) or stance_of(s) != 0:
-            picks.append({"quote": s, "stance": stance_of(s)})
-    return {"facts": picks[:MAX_FACTS_PER_DOC]}
+            picks.append({"doc_id": doc.doc_id, "quote": s, "stance": stance_of(s)})
+    return picks[:MAX_FACTS_PER_DOC]
+
+
+def _offline_extract(docs: list[Document]) -> dict:
+    return {"facts": [item for d in docs for item in _offline_pick(d)]}
+
+
+def _valid_items(raw: object, docs: list[Document]) -> list[tuple[Document, str, int | None]]:
+    """Schema check of the model's reply: known doc IDs, string quotes of sane length,
+    at most MAX_FACTS_PER_DOC per document, reply order preserved."""
+    by_id = {d.doc_id: d for d in docs}
+    per_doc: dict[str, int] = {}
+    out = []
+    items = raw.get("facts", []) if isinstance(raw, dict) else []
+    for item in items if isinstance(items, list) else []:
+        if not isinstance(item, dict):
+            continue
+        doc = by_id.get(str(item.get("doc_id", "")))
+        quote = item.get("quote")
+        if doc is None or not isinstance(quote, str) or len(quote) > MAX_QUOTE_CHARS:
+            continue
+        if per_doc.get(doc.doc_id, 0) >= MAX_FACTS_PER_DOC:
+            continue
+        per_doc[doc.doc_id] = per_doc.get(doc.doc_id, 0) + 1
+        stance = item.get("stance") if item.get("stance") in (-1, 0, 1) else None
+        out.append((doc, quote, stance))
+    return out
 
 
 def research_company(cid: str, ds: Dataset, store: EvidenceStore, screenings: dict[str, Screening],
                      llm: LLM) -> list[Fact]:
+    """One LLM call per company (all usable documents together) to save API quota.
+    Every quote is then verified word-for-word by code; anything else is dropped."""
     usable = [d for d in ds.docs_for(cid) if screenings.get(d.doc_id) and screenings[d.doc_id].usable]
     usable = sorted(usable, key=lambda d: d.date)[-MAX_DOCS_PER_COMPANY:]
+    if not usable:
+        return []
+    prompt = EXTRACT_PROMPT.format(k=len(usable), n=MAX_FACTS_PER_DOC,
+                                   docs="\n\n".join(wrap_as_data(d.doc_id, d.text) for d in usable))
+    out = llm.json(SYSTEM_RULES, prompt, fallback=lambda: _offline_extract(usable))
     facts = []
-    for doc in usable:
-        out = llm.json(SYSTEM_RULES, EXTRACT_PROMPT.format(n=MAX_FACTS_PER_DOC, doc=wrap_as_data(doc.doc_id, doc.text)),
-                       fallback=lambda d=doc: _offline_pick(d))
-        for item in (out or {}).get("facts", [])[:MAX_FACTS_PER_DOC]:
-            stance = item.get("stance") if item.get("stance") in (-1, 0, 1) else None
-            fact = store.add_passage(doc, str(item.get("quote", "")), stance)
-            if fact:
-                facts.append(fact)
+    for doc, quote, stance in _valid_items(out, usable):
+        fact = store.add_passage(doc, quote, stance)
+        if fact:
+            facts.append(fact)
     return facts
 
 

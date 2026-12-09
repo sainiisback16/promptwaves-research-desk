@@ -6,7 +6,7 @@ Agents never write citations; they pick Fact IDs, and code attaches the passage.
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass, asdict
+from dataclasses import asdict, dataclass
 
 from desk.data.loader import Dataset, Document
 from desk.evidence.verifier import verify_quote

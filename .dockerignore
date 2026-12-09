@@ -1,0 +1,14 @@
+.git
+.github
+.venv
+.cache
+.pytest_cache
+.mypy_cache
+.ruff_cache
+__pycache__
+*.pyc
+.env
+.streamlit/secrets.toml
+coverage.xml
+.coverage
+htmlcov

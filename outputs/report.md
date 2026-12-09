@@ -48,7 +48,7 @@ Calibration (forecast bucket vs what actually happened):
 | A11 | Auto | 0.437 | +0.00 | 0.437 | leans negative |
 | A04 | FMCG | 0.429 | +0.00 | 0.429 | leans negative |
 
-Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md`.
+Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
 ## 3. Paper portfolio
 

@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
+from functools import lru_cache
 
 import pandas as pd
 
@@ -39,8 +40,10 @@ class Screening:
         return self.verdict in {"official", "verified"}
 
 
-def _words(text: str) -> set[str]:
-    return {w for w in re.findall(r"[a-z0-9']+", text.lower()) if w not in STOP}
+@lru_cache(maxsize=8192)
+def _words(text: str) -> frozenset[str]:
+    """Content words of a text (cached: the same document is compared many times)."""
+    return frozenset(w for w in re.findall(r"[a-z0-9']+", text.lower()) if w not in STOP)
 
 
 def jaccard(a: str, b: str) -> float:
@@ -49,27 +52,46 @@ def jaccard(a: str, b: str) -> float:
 
 
 def _coordinated_groups(posts: list[Document]) -> set[str]:
-    """Doc IDs of near-identical posts from different accounts inside a short window."""
+    """Doc IDs of near-identical posts from different accounts inside a short window.
+
+    Posts are sorted by time, so for each post we only scan forward until the window
+    closes (instead of comparing every pair)."""
     flagged: set[str] = set()
     posts = sorted(posts, key=lambda d: d.date)
+    times = [pd.Timestamp(p.date) for p in posts]
+    window = pd.Timedelta(hours=C.COORDINATED_WINDOW_HOURS)
     for i, p in enumerate(posts):
-        t0 = pd.Timestamp(p.date)
-        group = [q for q in posts[i:]
-                 if pd.Timestamp(q.date) - t0 <= pd.Timedelta(hours=C.COORDINATED_WINDOW_HOURS)
-                 and jaccard(p.text, q.text) >= C.NEAR_DUPLICATE_JACCARD]
+        group = []
+        for j in range(i, len(posts)):
+            if times[j] - times[i] > window:
+                break
+            if jaccard(p.text, posts[j].text) >= C.NEAR_DUPLICATE_JACCARD:
+                group.append(posts[j])
         if len(group) >= C.COORDINATED_MIN_POSTS and len({q.author for q in group}) >= C.COORDINATED_MIN_POSTS:
             flagged |= {q.doc_id for q in group}
     return flagged
 
 
-def _corroborated(doc: Document, ds: Dataset) -> Document | None:
+OfficialIndex = dict[str, list[Document]]
+
+
+def official_index(ds: Dataset) -> OfficialIndex:
+    """Official documents grouped by company, in dataset order (built once per screening pass)."""
+    out: OfficialIndex = {}
+    for d in ds.documents:
+        if d.company_id is not None and d.source_type in OFFICIAL_TYPES:
+            out.setdefault(d.company_id, []).append(d)
+    return out
+
+
+def _corroborated(doc: Document, ds: Dataset, index: OfficialIndex | None = None) -> Document | None:
     """An official document about the same company within [-1, +2] days that shares content."""
     if doc.company_id is None:
         return None
+    candidates = (index if index is not None else official_index(ds)).get(doc.company_id, [])
     day = doc.day
-    for other in ds.documents:
-        if (other.doc_id != doc.doc_id and other.company_id == doc.company_id
-                and other.source_type in OFFICIAL_TYPES
+    for other in candidates:
+        if (other.doc_id != doc.doc_id
                 and -1 <= (other.day - day).days <= 2
                 and (jaccard(doc.text, other.text) >= 0.12
                      or (_words(doc.text) & _words(other.text) & MATERIAL))):
@@ -84,10 +106,12 @@ def screen_all(ds: Dataset) -> dict[str, Screening]:
             social_by_company.setdefault(d.company_id, []).append(d)
     coordinated = set().union(*(_coordinated_groups(v) for v in social_by_company.values())) \
         if social_by_company else set()
-    return {d.doc_id: screen(d, ds, coordinated) for d in ds.documents}
+    index = official_index(ds)
+    return {d.doc_id: screen(d, ds, coordinated, index) for d in ds.documents}
 
 
-def screen(doc: Document, ds: Dataset, coordinated: set[str] | None = None) -> Screening:
+def screen(doc: Document, ds: Dataset, coordinated: set[str] | None = None,
+           index: OfficialIndex | None = None) -> Screening:
     s = Screening(doc.doc_id, doc.company_id, "unverified")
     hits = injection.scan(doc.text)
     if hits:
@@ -106,7 +130,7 @@ def screen(doc: Document, ds: Dataset, coordinated: set[str] | None = None) -> S
         if hype:
             s.reasons.append(f"hype language: {', '.join(hype)}")
         return s
-    support = _corroborated(doc, ds)
+    support = _corroborated(doc, ds, index)
     if support is not None:
         s.verdict, s.reasons = "verified", [f"corroborated by official document {support.doc_id}"]
         return s

@@ -22,6 +22,20 @@ def _betas(ds: Dataset, ids: list[str]) -> pd.Series:
     return r.apply(lambda col: col.cov(m) / m.var())
 
 
+def monte_carlo(rets: np.ndarray, weights: np.ndarray, seed: int = 11,
+                n_paths: int = N_PATHS) -> tuple[np.ndarray, np.ndarray]:
+    """Block bootstrap of HORIZON-day windows, all paths at once (no Python loop).
+
+    rets: (days, stocks) daily returns; weights: (stocks,). Returns (path return, path max drawdown)."""
+    rng = np.random.default_rng(seed)
+    starts = rng.integers(0, len(rets) - C.HORIZON_DAYS, n_paths)
+    portfolio_daily = rets @ weights                                   # (days,)
+    windows = portfolio_daily[starts[:, None] + np.arange(C.HORIZON_DAYS)]  # (paths, horizon)
+    curve = np.cumprod(1 + windows, axis=1)
+    drawdown = (1 - curve / np.maximum.accumulate(curve, axis=1)).max(axis=1)
+    return curve[:, -1] - 1, drawdown
+
+
 def run(port: pd.DataFrame, ds: Dataset, seed: int = 11) -> dict:
     if port.empty:
         return {"scenarios": {}, "monte_carlo": {}, "breach": False}
@@ -36,20 +50,10 @@ def run(port: pd.DataFrame, ds: Dataset, seed: int = 11) -> dict:
         "Market falls 10%": float((w * betas * -0.10).sum()),
         f"Largest sector ({largest}) falls 20%": float(-0.20 * w[sectors == largest].sum()),
     }
-    rets = ds.close[list(w.index)].pct_change().dropna().to_numpy()
-    rng = np.random.default_rng(seed)
-    starts = rng.integers(0, len(rets) - C.HORIZON_DAYS, N_PATHS)
-    weights = w.to_numpy()
-    path_ret, path_dd = [], []
-    for s in starts:
-        daily = rets[s:s + C.HORIZON_DAYS] @ weights
-        curve = np.cumprod(1 + daily)
-        path_ret.append(curve[-1] - 1)
-        path_dd.append(float((1 - curve / np.maximum.accumulate(curve)).max()))
-    pr, pdd = np.array(path_ret), np.array(path_dd)
+    pr, pdd = monte_carlo(ds.close[list(w.index)].pct_change().dropna().to_numpy(), w.to_numpy(), seed)
     var95 = float(-np.quantile(pr, 0.05))
     mc = {
-        "paths": N_PATHS,
+        "paths": int(len(pr)),
         "var_95": round(var95, 4),
         "expected_shortfall_95": round(float(-pr[pr <= -var95].mean()), 4),
         "prob_drawdown_over_10pct": round(float((pdd > 0.10).mean()), 4),

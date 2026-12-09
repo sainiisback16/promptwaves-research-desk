@@ -48,19 +48,45 @@ def gate_signals(ics: dict[str, list[float]]) -> set[str]:
     return active
 
 
-def combine(signals: pd.DataFrame, active: set[str] | None = None) -> tuple[pd.Series, pd.DataFrame]:
-    """Equal-weight combination of signed, z-scored signals (rows = companies)."""
-    contrib = pd.DataFrame(index=signals.index)
+def signed_z(signals: pd.DataFrame) -> pd.DataFrame:
+    """Every available signal z-scored across companies, sign applied, loser momentum halved.
+
+    Columns follow `F.SIGNS` order. This is the expensive part of `combine`, and it does
+    not depend on which signals are active, so the backtest computes it once per date.
+    """
+    out = {}
     for name, sign in F.SIGNS.items():
-        if name not in signals or (active is not None and name not in active):
+        if name not in signals:
             continue
         z = sign * zscore(signals[name])
         if name in F.MOMENTUM_SIGNALS:  # winner-driven momentum in India
             z = z.where(z >= 0, z * C.LOSER_MOMENTUM_WEIGHT)
-        contrib[name] = z
+        out[name] = z
+    return pd.DataFrame(out, index=signals.index)
+
+
+def combine_z(z: pd.DataFrame, active: set[str] | None = None) -> tuple[pd.Series, pd.DataFrame]:
+    """Equal-weight average of the active columns of a `signed_z` frame."""
+    contrib = z if active is None else z[[c for c in z.columns if c in active]]
     n = contrib.notna().sum(axis=1).replace(0, np.nan)
     score = contrib.sum(axis=1, min_count=1) / n
     return score.fillna(0.0), contrib.div(n, axis=0)
+
+
+def combine(signals: pd.DataFrame, active: set[str] | None = None) -> tuple[pd.Series, pd.DataFrame]:
+    """Equal-weight combination of signed, z-scored signals (rows = companies)."""
+    return combine_z(signed_z(signals), active)
+
+
+def _fast_scores(z: np.ndarray, cols: list[str], active: set[str]) -> np.ndarray:
+    """NumPy version of `combine_z(...)[0]` for the walk-forward loop (same arithmetic)."""
+    keep = [j for j, c in enumerate(cols) if c in active]
+    sub = z[:, keep]
+    n = np.sum(~np.isnan(sub), axis=1)
+    total = np.nansum(sub, axis=1)
+    with np.errstate(invalid="ignore", divide="ignore"):
+        score = total / np.where(n > 0, n, np.nan)
+    return np.nan_to_num(score, nan=0.0)
 
 
 def _sigmoid(x):
@@ -125,13 +151,17 @@ class QuantEngine:
         self.calibration: Calibration | None = None
         self.active: set[str] | None = None
         self.report: BacktestReport | None = None
+        self._signals: dict[pd.Timestamp, tuple[pd.DataFrame, dict | None]] = {}
 
     # ---- point-in-time signals -------------------------------------------
     def signals_at(self, date: pd.Timestamp) -> tuple[pd.DataFrame, dict | None]:
-        sig = pd.DataFrame({name: panel.loc[date] for name, panel in self.panels.items()})
-        exposure, macro_info = F.macro_exposure(self.ds, date)
-        sig["macro"] = exposure if macro_info else np.nan
-        return sig, macro_info
+        """All signals for every company using only data up to `date` (memoised per date)."""
+        if date not in self._signals:
+            sig = pd.DataFrame({name: panel.loc[date] for name, panel in self.panels.items()})
+            exposure, macro_info = F.macro_exposure(self.ds, date)
+            sig["macro"] = exposure if macro_info else np.nan
+            self._signals[date] = (sig, macro_info)
+        return self._signals[date]
 
     def backtest_dates(self) -> list[pd.Timestamp]:
         dates = self.ds.close.index
@@ -139,48 +169,64 @@ class QuantEngine:
         return [dates[i] for i in range(C.MIN_HISTORY_DAYS, last + 1, C.REBALANCE_EVERY)]
 
     # ---- walk-forward backtest + calibration ------------------------------
-    def fit(self) -> BacktestReport:
-        dates = self.backtest_dates()
-        rel = F.relative_log_price(self.ds)
-        fwd_ret = rel.shift(-C.HORIZON_DAYS) - rel
-        sigs, labels, ics = [], [], {k: [] for k in F.SIGNS}
+    def _collect(self, dates: list[pd.Timestamp]) -> tuple[list[np.ndarray], list[np.ndarray], dict, list[str]]:
+        """Per date: signed z-scores and labels of companies with a known outcome, plus each
+        signal's information coefficient (rank correlation with the forward return)."""
+        fwd_ret = F.forward_relative_return(self.ds)
+        zs, labels = [], []
+        ics: dict[str, list[float]] = {k: [] for k in F.SIGNS}
+        cols: list[str] = []
         for d in dates:
             sig, _ = self.signals_at(d)
             y = self.labels.loc[d]
             ok = y.notna()
-            sigs.append(sig[ok])
+            z = signed_z(sig[ok])
+            cols = list(z.columns)
+            zs.append(z.to_numpy())
             labels.append(y[ok].to_numpy())
+            fwd_rank = fwd_ret.loc[d].rank()
             for name, sign in F.SIGNS.items():
                 good = name in sig and sig[name].notna().sum() > 5 and sig[name].std() > 0
-                ics[name].append(sign * sig[name].rank().corr(fwd_ret.loc[d].rank()) if good else np.nan)
+                ics[name].append(sign * sig[name].rank().corr(fwd_rank) if good else np.nan)
+        return zs, labels, ics, cols
 
-        def scores_for(idx: range, active: set[str]) -> list[np.ndarray]:
-            return [combine(sigs[i], active)[0].to_numpy() for i in idx]
-
+    def _walk_forward(self, zs: list[np.ndarray], labels: list[np.ndarray], ics: dict[str, list[float]],
+                      cols: list[str]) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+        """Refit the sign gate and Platt scaling at every date using only earlier dates."""
         wf_p, wf_y, base_p = [], [], []
-        for k in range(MIN_FIT_DATES, len(dates)):
+        for k in range(MIN_FIT_DATES, len(zs)):
             active = gate_signals({n: v[:k] for n, v in ics.items()})
-            past = scores_for(range(k), active)
-            a, b = fit_platt(np.concatenate(past), np.concatenate(labels[:k]))
-            wf_p.append(_sigmoid(a * scores_for(range(k, k + 1), active)[0] + b))
+            past = np.concatenate([_fast_scores(zs[i], cols, active) for i in range(k)])
+            past_y = np.concatenate(labels[:k])
+            a, b = fit_platt(past, past_y)
+            wf_p.append(_sigmoid(a * _fast_scores(zs[k], cols, active) + b))
             wf_y.append(labels[k])
-            base_p.append(np.full(len(labels[k]), np.concatenate(labels[:k]).mean()))
-        wf_p, wf_y, base_p = map(np.concatenate, (wf_p, wf_y, base_p))
+            base_p.append(np.full(len(labels[k]), past_y.mean()))
+        return np.concatenate(wf_p), np.concatenate(wf_y), np.concatenate(base_p)
+
+    @staticmethod
+    def _calibration_table(p: np.ndarray, y: np.ndarray) -> list[dict]:
+        bins = np.linspace(C.PROB_FLOOR, C.PROB_CEIL, 6)
+        table = []
+        for lo, hi in zip(bins[:-1], bins[1:], strict=True):
+            m = (p >= lo) & (p < hi)
+            if m.sum():
+                table.append(dict(bin=f"{lo:.2f}-{hi:.2f}", n=int(m.sum()),
+                                  mean_forecast=round(float(p[m].mean()), 3),
+                                  hit_rate=round(float(y[m].mean()), 3)))
+        return table
+
+    def fit(self) -> BacktestReport:
+        dates = self.backtest_dates()
+        zs, labels, ics, cols = self._collect(dates)
+        wf_p, wf_y, base_p = self._walk_forward(zs, labels, ics, cols)
 
         lam = min(LAMBDA_GRID, key=lambda l: brier(0.5 + l * (wf_p - 0.5), wf_y))
         final_p = np.clip(0.5 + lam * (wf_p - 0.5), C.PROB_FLOOR, C.PROB_CEIL)
         self.active = gate_signals(ics)
-        a, b = fit_platt(np.concatenate(scores_for(range(len(dates)), self.active)), np.concatenate(labels))
+        all_scores = np.concatenate([_fast_scores(z, cols, self.active) for z in zs])
+        a, b = fit_platt(all_scores, np.concatenate(labels))
         self.calibration = Calibration(a, b, float(lam))
-
-        bins = np.linspace(C.PROB_FLOOR, C.PROB_CEIL, 6)
-        table = []
-        for lo, hi in zip(bins[:-1], bins[1:]):
-            m = (final_p >= lo) & (final_p < hi)
-            if m.sum():
-                table.append(dict(bin=f"{lo:.2f}-{hi:.2f}", n=int(m.sum()),
-                                  mean_forecast=round(float(final_p[m].mean()), 3),
-                                  hit_rate=round(float(wf_y[m].mean()), 3)))
         self.report = BacktestReport(
             dates=[str(d.date()) for d in dates],
             brier_model=round(brier(final_p, wf_y), 4),
@@ -190,20 +236,29 @@ class QuantEngine:
             lam=float(lam),
             signal_ic={k: round(float(np.nanmean(v)), 4) for k, v in ics.items() if np.isfinite(v).any()},
             active_signals=sorted(self.active),
-            calibration_table=table,
+            calibration_table=self._calibration_table(final_p, wf_y),
         )
         return self.report
 
     # ---- forecast at T -----------------------------------------------------
-    def forecast(self, at: pd.Timestamp | None = None) -> tuple[pd.DataFrame, dict | None]:
+    def probabilities(self, at: pd.Timestamp) -> tuple[pd.Series, pd.Series, pd.DataFrame]:
+        """(calibrated probability, raw score, per-signal contributions) for every company at `at`."""
         if self.calibration is None:
             self.fit()
-        at = at or self.ds.as_of
-        sig, macro_info = self.signals_at(at)
+        calibration = self.calibration
+        if calibration is None:  # pragma: no cover  fit() always sets it
+            raise RuntimeError("calibration failed")
+        sig, _ = self.signals_at(at)
         score, contrib = combine(sig, self.active)
-        p = self.calibration.apply(score)
-        out = pd.DataFrame({"company_id": score.index, "sector": [self.ds.sector_of(c) for c in score.index],
+        return calibration.apply(score), score, contrib
+
+    def forecast(self, at: pd.Timestamp | None = None) -> tuple[pd.DataFrame, dict | None]:
+        at = at or self.ds.as_of
+        p, score, contrib = self.probabilities(at)
+        sig, macro_info = self.signals_at(at)
+        ids = list(score.index)
+        out = pd.DataFrame({"company_id": ids, "sector": [self.ds.sector_of(c) for c in ids],
                             "score": score.round(4).values, "p_quant": p.round(4).values})
-        out["drivers"] = [contrib.loc[c].dropna().round(4).to_dict() for c in score.index]
-        out["signals"] = [sig.loc[c].dropna().round(4).to_dict() for c in score.index]
+        out["drivers"] = [contrib.loc[c].dropna().round(4).to_dict() for c in ids]
+        out["signals"] = [sig.loc[c].dropna().round(4).to_dict() for c in ids]
         return out.reset_index(drop=True), macro_info

@@ -6,16 +6,23 @@ Excess from caps stays in cash (conservative by design).
 """
 from __future__ import annotations
 
+from typing import TYPE_CHECKING
+
 import numpy as np
 import pandas as pd
 
 from desk import config as C
-from desk.data.loader import Dataset
+from desk.data.loader import STATIC, Dataset
+
+if TYPE_CHECKING:
+    from desk.quant.model import QuantEngine
 
 
 def daily_vol(ds: Dataset, at: pd.Timestamp | None = None) -> pd.Series:
-    close = ds.close if at is None else ds.close.loc[:at]
-    return close.pct_change().iloc[-C.VOL_WINDOW_DAYS:].std()
+    """Std of daily returns over the last VOL_WINDOW_DAYS up to `at` (returns computed once)."""
+    rets = ds.memo(STATIC + "daily_returns", lambda: ds.close.pct_change())
+    rets = rets if at is None else rets.loc[:at]
+    return rets.iloc[-C.VOL_WINDOW_DAYS:].std()
 
 
 def build(forecasts: pd.DataFrame, ds: Dataset, prob_col: str = "p_final",
@@ -49,18 +56,16 @@ def check_limits(port: pd.DataFrame) -> dict:
     }
 
 
-def backtest_policy(engine) -> dict:
+def backtest_policy(engine: QuantEngine) -> dict:
     """Walk the same rebalance dates as the forecast backtest, hold for HORIZON days,
     compare with the index. Probabilities use the engine's final calibration, so this
     is an in-sample illustration of the policy, not a sealed-outcome score."""
-    from desk.quant.model import combine
     ds = engine.ds
     rel_ret, idx_ret, dates_used = [], [], []
-    for d in engine.backtest_dates():
-        sig, _ = engine.signals_at(d)
-        score, _ = combine(sig, engine.active)
-        f = pd.DataFrame({"company_id": score.index, "p_final": engine.calibration.apply(score).values,
-                          "sector": [ds.sector_of(c) for c in score.index]})
+    for d in engine.backtest_dates():  # signals are memoised by the engine during fit
+        p, _, _ = engine.probabilities(d)
+        f = pd.DataFrame({"company_id": p.index, "p_final": p.values,
+                          "sector": [ds.sector_of(c) for c in p.index]})
         port = build(f, ds, at=d)
         i = ds.close.index.get_loc(d)
         end = ds.close.index[i + C.HORIZON_DAYS]

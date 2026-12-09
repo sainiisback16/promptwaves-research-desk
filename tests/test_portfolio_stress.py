@@ -1,0 +1,60 @@
+"""Paper portfolio limits and stress tests."""
+import numpy as np
+import pandas as pd
+
+from desk import config as C
+from desk.risk import portfolio as P
+from desk.risk import stress
+
+
+def _forecasts(tiny, probs):
+    return pd.DataFrame({"company_id": tiny.company_ids, "sector": [tiny.sector_of(c) for c in tiny.company_ids],
+                         "p_final": probs})
+
+
+def test_limits_hold_even_when_everything_looks_great(tiny):
+    port = P.build(_forecasts(tiny, [0.75] * 6), tiny)
+    lim = P.check_limits(port)
+    assert lim["position_limit_ok"] and lim["sector_limit_ok"] and lim["cash_ok"]
+    assert port.groupby("sector")["weight"].sum().max() <= C.MAX_SECTOR + 1e-9
+
+
+def test_no_edge_means_all_cash(tiny):
+    port = P.build(_forecasts(tiny, [0.5] * 6), tiny)
+    assert port.empty and P.check_limits(port)["cash"] == 1.0
+    assert stress.run(port, tiny) == {"scenarios": {}, "monte_carlo": {}, "breach": False}
+
+
+def test_only_confident_names_are_held(tiny):
+    port = P.build(_forecasts(tiny, [0.52, 0.60, 0.40, 0.55, 0.50, 0.53]), tiny)
+    assert set(port["company_id"]) == {"B02", "B04", "B06"}
+
+
+def test_monte_carlo_is_reproducible_and_vectorised():
+    rng = np.random.default_rng(0)
+    rets = rng.normal(0, 0.01, (300, 3))
+    w = np.array([0.3, 0.3, 0.3])
+    r1, d1 = stress.monte_carlo(rets, w, seed=5, n_paths=500)
+    r2, d2 = stress.monte_carlo(rets, w, seed=5, n_paths=500)
+    np.testing.assert_array_equal(r1, r2)
+    assert r1.shape == (500,) and (d1 >= 0).all() and (d1 <= 1).all()
+    # same as a slow path-by-path loop
+    starts = np.random.default_rng(5).integers(0, len(rets) - C.HORIZON_DAYS, 500)
+    slow = [np.prod(1 + rets[s:s + C.HORIZON_DAYS] @ w) - 1 for s in starts]
+    np.testing.assert_allclose(r1, slow)
+
+
+def test_stress_scenarios_on_a_hand_built_portfolio(tiny):
+    port = pd.DataFrame({"company_id": ["B01", "B04"], "sector": ["Banking", "IT"], "weight": [0.1, 0.1],
+                         "p": [0.6, 0.6], "daily_vol": [0.01, 0.01]})
+    st = stress.run(port, tiny)
+    assert np.isclose(st["scenarios"]["Largest sector (Banking) falls 20%"], -0.02)
+    assert st["monte_carlo"]["paths"] == stress.N_PATHS and not st["breach"]
+
+
+def test_mock_portfolio_limits_and_policy(result, desk):
+    lim = result.limits
+    assert lim["position_limit_ok"] and lim["sector_limit_ok"] and lim["cash_ok"]
+    pol = P.backtest_policy(desk.engine)
+    assert pol["periods"] == len(desk.engine.backtest_dates())
+    assert set(pol["portfolio"]) == {"total_return", "sharpe", "max_drawdown"}

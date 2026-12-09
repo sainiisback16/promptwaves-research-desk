@@ -1,0 +1,15 @@
+# docker compose up  ->  http://localhost:8501
+services:
+  desk:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      DESK_LLM: ${DESK_LLM:-offline}          # set to gemini and provide GEMINI_API_KEY to use the LLM
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      DESK_DATA: ${DESK_DATA:-mock}
+    read_only: true
+    tmpfs:                                   # writable scratch space for the non-root user (uid 10001)
+      - /tmp
+      - /home/desk:uid=10001,gid=10001
+      - /app/.cache:uid=10001,gid=10001

@@ -5,3 +5,4 @@ Rules:    Injection = quarantine. Material claim (fraud, raid, takeover...) with
           document within days = reject. Near-identical posts from several accounts within hours = reject.
           Only official/verified items can become evidence. Every verdict carries human-readable reasons.
 Scores:   Req 05 rejects manipulation · Manipulation resistance (20%, tie-breaker)
+Tests:    `tests/test_firewall.py`, `tests/test_shock.py`

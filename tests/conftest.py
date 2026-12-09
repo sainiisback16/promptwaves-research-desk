@@ -1,3 +1,12 @@
+"""Shared fixtures.
+
+* `tiny` - a 6-company, 400-day dataset built in memory in milliseconds, for fast unit tests.
+* `ds`, `desk`, `result` - the full mock dataset (50 companies), for integration tests.
+
+No test touches the network: the LLM runs offline or through `FakeProvider`.
+"""
+from __future__ import annotations
+
 import sys
 from pathlib import Path
 
@@ -6,8 +15,21 @@ import pytest
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from desk.data.loader import load  # noqa: E402
+from desk.data.loader import Dataset, load  # noqa: E402
 from desk.pipeline import Desk  # noqa: E402
+from tests.factories import make_tiny  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _offline(monkeypatch):
+    """Every test runs offline unless it injects its own provider."""
+    monkeypatch.setenv("DESK_LLM", "offline")
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+
+
+@pytest.fixture
+def tiny() -> Dataset:
+    return make_tiny()
 
 
 @pytest.fixture(scope="session")

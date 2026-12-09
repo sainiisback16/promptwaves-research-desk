@@ -16,11 +16,14 @@ import pandas as pd
 from desk import config as C
 from desk.agents.llm import LLM, SYSTEM_RULES
 from desk.evidence.store import EvidenceStore, Fact
+from desk.firewall import injection
 from desk.firewall.rumour import Screening
 
 EVENT_KINDS = {"news", "filing"}
 EVENT_WINDOW_DAYS = 14
 EVENT_STEP = 0.02
+MAX_POINTS = 3
+MAX_CLAIM_CHARS = 400
 
 ROLE_PROMPT = """You are the {role} on a research desk. Company: {cid} (sector {sector}).
 Quant probability that {cid} beats the index over the next 4 weeks: {p:.0%}.
@@ -56,13 +59,22 @@ def _sheet(facts: list[Fact]) -> str:
                      f"({f.source}, {f.date[:10]}): {f.passage}" for f in facts)
 
 
-def _validate(raw, sheet_ids: set[str]) -> list[Point]:
+def _validate(raw: object, sheet_ids: set[str]) -> list[Point]:
+    """Schema-check an agent's reply. A point survives only if it has a short plain-text claim,
+    cites at least one fact ID from the sheet, and does not itself carry injected instructions."""
+    items = raw.get("points", []) if isinstance(raw, dict) else []
     points = []
-    for item in (raw or {}).get("points", [])[:3]:
-        ids = [i for i in item.get("fact_ids", []) if i in sheet_ids]
-        claim = str(item.get("claim", "")).strip()
-        if ids and claim:
-            points.append(Point(claim, ids))
+    for item in (items if isinstance(items, list) else [])[:MAX_POINTS]:
+        if not isinstance(item, dict):
+            continue
+        raw_ids = item.get("fact_ids", [])
+        ids = [i for i in raw_ids if isinstance(i, str) and i in sheet_ids] if isinstance(raw_ids, list) else []
+        claim = item.get("claim")
+        if not isinstance(claim, str):
+            continue
+        claim = " ".join(claim.split())
+        if ids and claim and len(claim) <= MAX_CLAIM_CHARS and not injection.scan(claim):
+            points.append(Point(claim, list(dict.fromkeys(ids))))
     return points
 
 
@@ -122,7 +134,11 @@ def run_debate(row: pd.Series, facts: list[Fact], screenings: list[Screening], s
 
     adj, adj_ids = event_adjustment(facts, as_of)
     p_final = round(min(C.PROB_CEIL, max(C.PROB_FLOOR, p + adj)), 4)
-    stance = ("leans positive" if p_final >= 0.55 else "leans negative" if p_final <= 0.45
-              else "slight positive lean" if p_final > 0.52 else "slight negative lean" if p_final < 0.48
-              else "no clear edge")
-    return Verdict(cid, p, p_final, adj, adj_ids, stance, bull, bear, skeptic, ignored)
+    return Verdict(cid, p, p_final, adj, adj_ids, stance_for(p_final), bull, bear, skeptic, ignored)
+
+
+def stance_for(p_final: float) -> str:
+    """A word for the lean, so meaning never depends on colour or a number alone."""
+    return ("leans positive" if p_final >= 0.55 else "leans negative" if p_final <= 0.45
+            else "slight positive lean" if p_final > 0.52 else "slight negative lean" if p_final < 0.48
+            else "no clear edge")

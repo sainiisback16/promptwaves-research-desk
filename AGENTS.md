@@ -18,5 +18,9 @@ does, its inputs and outputs, its rules, and which hackathon score it serves.
 ## Conventions
 - Prefer code over LLM for anything checkable (maths, matching, rules, limits).
 - Put tunable numbers in `desk/config.py` with the reason or paper next to them.
-- Run `python -m pytest -q` before committing; regenerate `outputs/` with `python -m desk run`.
+- Run `make check` (ruff, mypy, bandit, pytest with coverage) before committing; regenerate `outputs/`
+  with `python -m desk run`. Add a test for every change (`CONTRIBUTING.md`).
+- All user input goes through `desk/validation.py`; all untrusted text shown in the UI goes through
+  `desk/explain/safe_text.py`. Never use `unsafe_allow_html`, `eval`, `pickle` or `shell=True`.
+- New fixed text goes into `desk/explain/i18n.py` in English AND Hindi (a test enforces this).
 - Disclose any AI tool you use in the README's "AI tools disclosure" section.
