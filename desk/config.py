@@ -30,6 +30,10 @@ SUE_NEXT_ANNOUNCEMENT_BUMP = 1.3  # 25-40% of drift clusters at next announcemen
 QUARTER_DAYS = 63
 
 # ---- Probability hygiene ---------------------------------------------------
+# Calibrator: "platt" | "isotonic" | "venn_abers" (desk/quant/calibration.py). Benchmarked on five
+# mock seeds (bench/forecast.compare_methods): no method beat Platt significantly (date-clustered
+# Diebold-Mariano |t| < 0.4), so the simplest stays. Re-run the comparison on the official data.
+CALIBRATION_METHOD = "platt"
 PROB_FLOOR, PROB_CEIL = 0.25, 0.75  # hard safety clip; calibration should keep us well inside
 MAX_EVENT_ADJUSTMENT = 0.05         # debate/news may move p by at most +/-0.05, with a citation
 

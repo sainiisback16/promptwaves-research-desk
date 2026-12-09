@@ -16,6 +16,7 @@ import pandas as pd
 from desk import config as C
 from desk.data.loader import Dataset
 from desk.quant import features as F
+from desk.quant.calibration import fit_calibrator, fit_platt
 
 MIN_FIT_DATES = 6
 LAMBDA_GRID = np.round(np.arange(0.0, 1.01, 0.05), 2)
@@ -93,33 +94,9 @@ def _sigmoid(x):
     return 1 / (1 + np.exp(-x))
 
 
-def fit_platt(scores: np.ndarray, labels: np.ndarray, l2: float = 1e-2) -> tuple[float, float]:
-    """Logistic regression of label on score (Newton's method, tiny ridge for stability)."""
-    a, b = 0.0, 0.0
-    for _ in range(50):
-        p = _sigmoid(a * scores + b)
-        w = p * (1 - p)
-        g = np.array([np.sum((p - labels) * scores) + l2 * a, np.sum(p - labels)])
-        H = np.array([[np.sum(w * scores ** 2) + l2, np.sum(w * scores)],
-                      [np.sum(w * scores), np.sum(w) + 1e-9]])
-        step = np.linalg.solve(H, g)
-        a, b = a - step[0], b - step[1]
-        if np.abs(step).max() < 1e-8:
-            break
-    return float(a), float(b)
-
-
 def brier(p, y) -> float:
     p, y = np.asarray(p, float), np.asarray(y, float)
     return float(np.mean((p - y) ** 2))
-
-
-def fit_calibrator(method: str, scores: np.ndarray, labels: np.ndarray):
-    """Fit a score -> probability map. Returns a function of a score array."""
-    if method == "platt":
-        a, b = fit_platt(scores, labels)
-        return lambda s: _sigmoid(a * np.asarray(s, float) + b)
-    raise ValueError(f"unknown calibration method: {method}")
 
 
 @dataclass
@@ -163,9 +140,9 @@ class BacktestReport:
 
 
 class QuantEngine:
-    def __init__(self, ds: Dataset, method: str = "platt"):
+    def __init__(self, ds: Dataset, method: str | None = None):
         self.ds = ds
-        self.method = method
+        self.method = method or C.CALIBRATION_METHOD
         self.oos: dict[pd.Timestamp, pd.Series] = {}
         self.oos_y: dict[pd.Timestamp, np.ndarray] = {}
         self.wf: tuple[np.ndarray, np.ndarray, np.ndarray] | None = None

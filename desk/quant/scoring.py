@@ -85,3 +85,17 @@ def summary(p, y, reference=None) -> dict:
            "forecast_sd": float(p.std())}
     out.update({f"murphy_{k}": v for k, v in murphy(p, y).items()})
     return out
+
+
+def diebold_mariano(loss_a, loss_b, groups) -> dict:
+    """Diebold & Mariano (1995) test of equal predictive accuracy for paired losses.
+
+    Forecasts made on the same date are cross-sectionally correlated, so losses are first
+    averaged within each date (cluster) and the test runs on the per-date differences.
+    Negative t: forecaster A has lower loss. |t| > 2 is roughly 5% significance."""
+    a, b, g = np.asarray(loss_a, float), np.asarray(loss_b, float), np.asarray(groups)
+    diffs = np.array([np.mean(a[g == k] - b[g == k]) for k in np.unique(g)])
+    n = len(diffs)
+    sd = diffs.std(ddof=1) if n > 1 else 0.0
+    t = float(diffs.mean() / (sd / np.sqrt(n))) if sd > 0 else 0.0
+    return {"mean_diff": float(diffs.mean()), "t_stat": t, "clusters": int(n)}
