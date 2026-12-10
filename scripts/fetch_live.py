@@ -275,7 +275,7 @@ def parse_rss(xml_text: str, publisher: str, names: dict[str, str]) -> list[dict
         named = [cid for cid in names if support.mentions_company(text, cid)]
         if not title or not named or len(named) > MAX_COMPANIES_PER_STORY:
             continue
-        key = hashlib.sha1(f"{publisher}|{title}".encode()).hexdigest()[:12]  # noqa: S324 (an id, not security)
+        key = hashlib.sha1(f"{publisher}|{title}".encode(), usedforsecurity=False).hexdigest()[:12]  # an id
         for cid in named:
             docs.append({"doc_id": f"N-{cid}-{key}", "date": day, "kind": "news", "source": publisher,
                          "source_type": "wire", "title": title, "text": text, "company_id": cid, "author": None,
@@ -288,8 +288,8 @@ def fetch_rss(names: dict[str, str], timeout: float = 20.0) -> list[dict]:
     docs: list[dict] = []
     for publisher, url in RSS_FEEDS:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "research-desk/1.0"})  # noqa: S310
-            with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 (fixed https URLs)
+            req = urllib.request.Request(url, headers={"User-Agent": "research-desk/1.0"})  # noqa: S310  # nosec B310
+            with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310  # nosec B310
                 docs += parse_rss(resp.read(2_000_000).decode("utf-8", "replace"), publisher, names)
         except Exception as exc:  # noqa: BLE001  one unreachable feed must not stop the snapshot
             print(f"  rss {url}: {type(exc).__name__}: {str(exc)[:80]}", file=sys.stderr)
