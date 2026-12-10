@@ -29,7 +29,7 @@ slow connection.
 | Docker | `docker compose up` → http://localhost:8501 |
 | Windows without make | `run.ps1` (`.\run.ps1 app`, `.\run.ps1 test`) |
 | Low-spec machine | 3 runtime dependencies, no GPU, full run ≈ 1.3 s and ≈ 10 MB peak memory (`PERFORMANCE.md`); `--light` skips the policy backtest |
-| No browser / scripts and integrations | CLI: `python -m desk card A12 --lang hi --level simple`, `--format json`; `python -m desk shock ...`; all outputs also as CSV, JSON and Markdown in `outputs/` |
+| No browser / scripts and integrations | CLI: `python -m desk card HDFCBANK --lang hi --level simple`, `--format json`; `python -m desk shock ...`; all outputs also as CSV, JSON and Markdown in `outputs/` |
 | Phone | Layout checked at 390 px width: no horizontal scrolling, tabs scroll, tables fit (screenshot in `docs/screenshots/`) |
 
 ## How it was checked

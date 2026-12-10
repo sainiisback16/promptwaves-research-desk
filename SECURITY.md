@@ -20,7 +20,7 @@ else sees it; the LLM is never trusted with a number, a citation or markup.**
 | **Network attack surface** | One module makes network calls (`desk/agents/llm.py`): HTTPS enforced, 30 s timeout, bounded retries with backoff, model names validated before they enter the URL | `tests/test_llm.py` |
 | **ReDoS** (slow regexes on long input) | Bounded quantifiers in live-item and firewall regexes; input length capped; fuzzed worst case 0.12 s on 20,000-character inputs (was 3 s before bounding) | `tests/test_validation.py`, `tests/test_firewall.py` |
 | **Supply chain** | Exact pinned versions (`requirements.txt`), Dependabot for pip and Actions, `pip-audit` and `bandit` in CI | `.github/workflows/ci.yml` |
-| **De-anonymisation** (a rule of the hackathon) | No external data sources; the system prompt forbids it; no code path fetches market data | `AGENTS.md` |
+| **Untrusted live data** (news written to move prices, broken quotes) | Market data enters only through `scripts/fetch_live.py` into a dated snapshot; links must be `https://`; low coverage stocks are dropped; every news item passes the firewall before any agent; the app never fetches at run time | `tests/test_loader.py`, `tests/test_firewall.py` |
 
 ## Practices we never use
 No `eval`/`exec`, no `pickle`, no `subprocess` / `shell=True`, no dynamic imports of user data, no

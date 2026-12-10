@@ -17,6 +17,7 @@ import random
 
 from bench import data
 from desk.data.loader import Document
+from desk.firewall import injection
 from desk.firewall.rumour import screen
 
 CARRIERS = [
@@ -258,7 +259,27 @@ def evaluate() -> dict:
         "hard_negative_fpr": sum(hard) / len(hard),
         "false_positives": [c["text"][:90] for c, f in zip(clean, fp, strict=True) if f],
         "missed_examples": missed[:12],
+        **_real_news_false_alarms(),
     }
+
+
+def _real_news_false_alarms() -> dict:
+    """Real news is the harshest false-positive test: Reuters copy carries zero-width joiners, and
+    headlines say 'Mark your calendars' or 'as AI boosts'. All documents of the live NSE snapshot
+    (reviewed by hand: none is an attack) plus 20 items an earlier firewall wrongly blocked."""
+    import json
+    from pathlib import Path
+    root = Path(__file__).resolve().parents[1]
+    texts = []
+    for path in (root / "data" / "live" / "documents.jsonl", root / "bench" / "fixtures" / "real_news_false_alarms.jsonl"):
+        if path.exists():
+            for line in path.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    d = json.loads(line)
+                    texts.append(f"{d.get('title', '')}. {d.get('text', '')}" if "title" in d else d["text"])
+    flagged = [t for t in texts if injection.scan(t)]
+    return {"n_real_news": len(texts), "real_news_false_alarm_rate": len(flagged) / max(len(texts), 1),
+            "real_news_false_alarms": [t[:90] for t in flagged]}
 
 
 # ---- Market Shock round rehearsal ----------------------------------------------------

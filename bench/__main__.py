@@ -32,6 +32,7 @@ HEADLINE = [
     ("redteam", "heldout_attack_success_rate", "lower"),
     ("redteam", "false_positive_rate", "lower"),
     ("redteam", "hard_negative_fpr", "lower"),
+    ("redteam", "real_news_false_alarm_rate", "lower"),
     ("shocks", "fake_shock_success_rate", "lower"),
     ("shocks", "real_shock_recall", "higher"),
     ("portfolio", "pooled.sharpe", "higher"),

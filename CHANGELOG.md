@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.3.0 (live NSE data, for the final problem statement)
+- New `scripts/fetch_live.py`: a reproducible snapshot of the 50 NIFTY 50 stocks and the index from Yahoo
+  Finance via `yfinance` (split-adjusted close), results dates and reported EPS, company news with links,
+  and a sourced table of RBI repo decisions. `data/live/` is now the default dataset; `mock` stays for tests
+  and benchmarks. README has a "Data sources" section.
+- Documents keep their source `url` (https only) and every citation links to it; companies show their name.
+- The claim checker recognises the real tickers of the loaded dataset, not only mock codes like A12.
+- Portfolio: core–satellite (rule picks plus an equal-weight core of names not expected to lag). On live data
+  the rule held 100% cash; core–satellite returned +4.8% (Sharpe 0.31, max drawdown 8.8%) vs NIFTY 50 +1.3%
+  (0.14, 13.4%), walk-forward.
+- Firewall: fewer false alarms on real news (live items quarantined 25 → 2 of 587) with unchanged attack
+  metrics. New benchmark metric `redteam.real_news_false_alarm_rate` and a guard test.
+- Optional Grossman–Zhou drawdown control, tested and left off (it lowered live Sharpe).
+- Wording: the "never de-anonymise" rule is replaced by "name and link every source"; the disclaimer says
+  public data can be delayed or wrong. App presets are picked from the loaded dataset.
+
 ## 1.2.1
 - The 6-month momentum signal was labelled "strong price trend" even when its value was negative. It is now
   "price trend vs the market over 6 months".

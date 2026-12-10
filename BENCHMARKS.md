@@ -16,7 +16,8 @@ python -m bench --only redteam        # one suite
 (`scripts/make_mock_data.py`, written to `bench/.data/`). A method has to win across synthetic
 markets, not on one. Everything is walk-forward: each forecast or portfolio uses only information from
 earlier dates. **Caveat:** the mocks are synthetic, so these numbers validate the machinery. They do not
-predict performance on the official data. Re-run the suite on the official dataset (day 2).
+predict performance on real data. Results on the **live NSE snapshot** (real NIFTY 50 data) are in
+section 6; that is where the final portfolio and firewall choices were made.
 
 ## Results
 
@@ -28,11 +29,13 @@ predict performance on the official data. Re-run the suite on the official datas
 | | False positives, 30 hard negatives ("ignore volatility", "developer mode of the app", Hindi notices) | 13.3% | **0.0%** | better |
 | | Fake Market-Shock items that moved a forecast (7 fakes incl. Hindi, spoofed wire) | 14.3% | **0.0%** | better |
 | | Real shocks (RBI hike / cut) that moved forecasts | 100% | 100% | kept |
+| | False alarms on **real news** (587 live Yahoo Finance items + 20 past false alarms) | 7.4% | **0.5%** | better (see 6) |
 | Citations (20%) | Unsupported claims accepted, 428 labelled adversarial cases | 100% | **2.5%** | better |
 | | Faithful claims kept (verbatim, attributed, truncated, synonym paraphrase) | 100% | 100% | kept |
 | | Debate points whose cited facts support them (1,838 points, 5 seeds) | 74.5% | **100%** | better* |
 | Brier (20%) | Pooled walk-forward Brier, 6,500 strictly out-of-sample forecasts | 0.2500 | 0.2500 | unchanged (see 2) |
-| Portfolio (15%) | Walk-forward Sharpe / max drawdown / CVaR95, 130 rebalances | 0.36 / 10.8% / 3.0% | same | unchanged (see 4) |
+| Portfolio (15%) | Mock: walk-forward Sharpe / max drawdown / CVaR95 / information ratio, 130 rebalances | 0.36 / 10.8% / 3.0% / 0.14 | 0.38 / 23.7% / 6.6% / **1.44** | trade-off (see 6) |
+| | **Live NSE**: return / Sharpe / max drawdown, 17 rebalances (NIFTY 50: +1.3% / 0.14 / 13.4%) | 0% / 0 / 0% (all cash) | **+4.8% / 0.31 / 8.8%** | better (see 6) |
 | Explainability (15%) | Cards that say what would change the view | 0% | **100%** | better |
 | | Flesch reading ease, simple English cards | 79.4 | **82.2** | better |
 | Engineering (10%) | Full offline run | 0.83 s | 1.22 s | worse: hardened firewall, cached after first scan |
@@ -163,6 +166,47 @@ The app adds a 100-dot icon array next to "about N in 10" (natural frequencies: 
 1995; icon arrays: Galesic, Garcia-Retamero & Gigerenzer 2009). It uses filled vs hollow dots, not colour
 alone, and a screen-reader label.
 
+## 6. Live NSE data (the new problem statement)
+
+The final problem statement asks for live Indian market data, so the desk was re-run on a real snapshot:
+the 50 NIFTY 50 stocks, 2 Jan 2024 to 10 Dec 2026, from Yahoo Finance via `yfinance`, plus the RBI's
+repo decisions (`scripts/fetch_live.py`, `data/live/`). Three findings changed the build.
+
+**Forecasts: no edge, and the desk says so.** Walk-forward Brier is 0.2500 over 850 forecasts (coin flip
+0.25). On these large caps, 6- and 3-month momentum *reversed* (rank IC −0.08 and −0.07), and the sign
+gate dropped them. The remaining signals had no out-of-sample skill, so the walk-forward λ shrank every
+probability to 50%. We tried flipping the momentum signs, IC weighting and no gate. All four variants
+scored the same 0.2500, so none was kept: fitting signs to the same two years would be overfitting.
+
+**Portfolio: from all cash to core–satellite.** With every probability at 50%, the rule-based sizer held
+nothing, which is safe but useless. Policies, walk-forward on live data:
+
+| Policy | Return | Sharpe | Max drawdown | Information ratio |
+|---|---|---|---|---|
+| Rule (previous default) | 0.0% | 0.00 | 0.0% | −0.14 |
+| Ledoit–Wolf minimum-variance core | −8.2% | −0.40 | 15.5% | n/a |
+| **Core–satellite** (rule picks + equal-weight core of names not expected to lag, 90% invested) | **+4.8%** | **0.31** | **8.8%** | **+0.34** |
+| NIFTY 50 | +1.3% | 0.14 | 13.4% | — |
+
+Core–satellite is the default (`config.PORTFOLIO_METHOD`). The equal-weight core follows DeMiguel,
+Garlappi & Uppal (2009): 1/N is hard to beat out of sample. On the mocks it raised the information ratio on
+all five seeds and Sharpe on three, but pooled max drawdown rose from 10.8% to 23.7%, because being
+invested means taking the market's falls. The live market is the one that matters, and there the drawdown
+fell versus the index.
+
+**Drawdown control: tested, left off.** Grossman & Zhou (1993) scale exposure by 1 − drawdown/limit
+(limit 15%). On live data it cut Sharpe from 0.31 to −0.19, and a softer version (start at half the limit)
+to 0.20: 2025–26 dips were short and V-shaped, so it sold near the bottoms. It is available
+(`config.DRAWDOWN_CONTROL`) and tested, but off.
+
+**Firewall: real news is noisier than the mocks.** The first live run quarantined 25 of 587 real news items:
+Reuters copy contains zero-width joiners inside words, and headlines such as "as AI boosts" or "Mark your
+calendars" looked like instructions. Three fixes: the hidden-character rule now ignores a zero-width
+character between two letters, "AI" counts as an addressee only when it is addressed, and reader-directed
+imperatives need an action word (buy, rate, ignore…). Live items flagged: 25 → 2 (both the same Simply
+Wall St teaser). Attack success (1.1%), held-out attack success (13.3%) and hard-negative false positives
+(0%) did not change. A guard test keeps it that way (`tests/test_firewall.py`).
+
 ## References
 
 Bailey & López de Prado (2012) The Sharpe ratio efficient frontier. *J. of Risk* · Bailey & López de
@@ -170,6 +214,7 @@ Prado (2014) The deflated Sharpe ratio. *J. of Portfolio Management* · Brier (1
 (2024) AgentDojo. *NeurIPS D&B* · DeMiguel, Garlappi & Uppal (2009) Optimal versus naive diversification.
 *RFS* · Diebold & Mariano (1995) Comparing predictive accuracy. *JBES* · Flesch (1948) · Galesic,
 Garcia-Retamero & Gigerenzer (2009) Using icon arrays to communicate medical risks. *Health Psychology* ·
+Grossman & Zhou (1993) Optimal investment strategies for controlling drawdowns. *Mathematical Finance* ·
 Gao et al. (2023) Enabling LLMs to generate text with citations (ALCE). *EMNLP* · Gigerenzer & Hoffrage
 (1995) *Psych. Review* · Greshake et al. (2023) Not what you've signed up for: indirect prompt injection.
 *AISec* · Hines et al. (2024) Defending against indirect prompt injection with spotlighting · Ledoit &

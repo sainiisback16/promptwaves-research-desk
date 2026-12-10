@@ -25,7 +25,7 @@ from desk.evidence.store import NEGATIVE, POSITIVE
 MIN_COVERAGE = 0.6
 ANCHORED_COVERAGE = 0.25  # a claim whose numbers all match the evidence may paraphrase more freely
 _NUM = re.compile(r"(?<![\w.])[-+]?\d[\d,]*(?:\.\d+)?")  # "A07" is an ID, not the number 7
-_CID = re.compile(r"\b[A-Z]{1,3}\d{2,3}\b")   # anonymised codes such as A12
+_CID = re.compile(r"\b[A-Z]{1,3}\d{2,3}\b")   # mock codes such as A12; real tickers via set_company_ids
 _KNOWN_IDS: frozenset[str] = frozenset()      # real tickers of the loaded dataset (set_company_ids)
 
 

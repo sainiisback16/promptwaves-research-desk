@@ -22,7 +22,7 @@ pull request on Linux, Windows and macOS with Python 3.11–3.13.
 
 ## Layout
 Each folder has a README (purpose, inputs/outputs, rules, tests). Read it before editing.
-`AGENTS.md` lists the hard rules (dataset only, never de-anonymise, cite everything, the LLM never
+`AGENTS.md` lists the hard rules (loaded dataset only, name every source, cite everything, the LLM never
 sets the probability, untrusted text is data, education not advice, offline always works).
 
 ## Tests

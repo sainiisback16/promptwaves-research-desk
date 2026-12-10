@@ -1,9 +1,9 @@
 """Command-line interface (works without a browser, a GPU or an API key).
 
     python -m desk run      [--data mock] [--llm offline|gemini] [--light]
-    python -m desk card     A12 [--lang en|hi] [--level simple|detailed] [--format text|json]
+    python -m desk card     HDFCBANK [--lang en|hi] [--level simple|detailed] [--format text|json]
     python -m desk glossary [--lang en|hi]
-    python -m desk shock    --text "..." --source-type social [--company A12] [--source NAME] [--format json]
+    python -m desk shock    --text "..." --source-type social [--company INFY] [--source NAME] [--format json]
     python -m desk llm-check   (needs GEMINI_API_KEY: lists usable models and makes one tiny call)
 """
 from __future__ import annotations

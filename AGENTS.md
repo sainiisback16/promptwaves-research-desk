@@ -4,9 +4,10 @@ Read the README in the folder you are editing before changing it. Each one says 
 does, its inputs and outputs, its rules, and which hackathon score it serves.
 
 ## Hard rules (breaking any of these can disqualify the submission)
-1. **Dataset only.** Market facts come only from the provided dataset via `desk/data/loader.py`.
-   No yfinance, no web data, no external prices.
-2. **Never de-anonymise.** Do not guess or look up which real company a code like `A17` is.
+1. **Loaded dataset only.** Agents use market facts only from the dataset loaded by `desk/data/loader.py`.
+   Live data enters only through `scripts/fetch_live.py`, which writes a dated snapshot to `data/live/`;
+   no other code fetches market data, so every run is reproducible.
+2. **Every source is named and linked.** New data sources go in the README's "Data sources" table.
 3. **Every claim is cited.** Agents cite fact IDs; facts must pass `desk/evidence/verifier.py`.
 4. **The LLM never sets the probability.** `desk/quant/` owns it; the judge may add at most
    `config.MAX_EVENT_ADJUSTMENT`, only from official/verified events, with citations.
