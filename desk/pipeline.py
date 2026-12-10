@@ -102,9 +102,13 @@ class Desk:
         for _, row in forecasts[forecasts["company_id"].isin(targets)].iterrows():
             cid = row["company_id"]
             facts = computed_facts(row, self.ds, store) + research_company(cid, self.ds, store, screenings, self.llm)
-            if mfact and "macro" in row["drivers"]:
+            macro_effect = float(row.get("macro_effect", 0.0) or 0.0)
+            if mfact and ("macro" in row["drivers"] or macro_effect):
                 facts.append(mfact)
-            verdicts[cid] = run_debate(row, facts, by_company.get(cid, []), store, self.llm, self.ds.as_of)
+            v = run_debate(row, facts, by_company.get(cid, []), store, self.llm, self.ds.as_of)
+            if mfact and abs(macro_effect) >= 0.005:
+                v.macro_effect, v.macro_facts = macro_effect, [mfact.fact_id]
+            verdicts[cid] = v
         return verdicts
 
     def _portfolio(self, f: pd.DataFrame) -> tuple[pd.DataFrame, dict, list[str]]:

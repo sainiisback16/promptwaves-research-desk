@@ -184,6 +184,16 @@ forecasts are not an artefact of a short sample: these textbook signals do not p
 India's largest stocks, and a calibrated desk should say "no clear edge" instead of inventing one. The only
 forecasts that move are those with recent verified company news (±2 points per day, capped at ±5).
 
+**RBI shocks: an event effect outside the calibration.** With λ = 0, the calibrator also erased the RBI
+signal, so a real "RBI hikes 25 bp" shock in the Market Shock lab changed no forecast on live data. The RBI
+effect is now applied separately: a stock whose 4-week return relative to the index has mean μ (its sector's
+average reaction to earlier RBI surprises, shrunk by n/(n+2)) and standard deviation σ (its past year) has
+P(beat) = Φ(μ/σ), so the shift is Φ(μ/σ) − 0.5, capped at ±5 points and cited to the RBI statement.
+Walk-forward test on the mocks: at each of 39 past RBI surprises (1,950 forecasts), using only earlier
+surprises, Brier 0.2499 vs 0.25 for a coin flip, so it is neutral, not harmful. On live data, all three
+Market Shock cases now behave (`tests/test_shock.py`): the real shock moves 40 forecasts by at most 1 point
+each, and the fake and poisoned items move none.
+
 **Portfolio: from all cash to core–satellite.** With every probability at 50%, the rule-based sizer held
 nothing, which is safe but useless. Policies, walk-forward on live data:
 

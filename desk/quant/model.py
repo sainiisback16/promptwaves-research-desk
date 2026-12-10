@@ -287,9 +287,19 @@ class QuantEngine:
         at = at or self.ds.as_of
         p, score, contrib = self.probabilities(at)
         sig, macro_info = self.signals_at(at)
+        effect = pd.Series(0.0, index=score.index)
+        if macro_info and self.calibration is not None:
+            # A recent RBI surprise moves p by its measured sector effect (features.macro_effect),
+            # on top of the calibrated price/earnings signals; it is not shrunk away with them.
+            no_macro = sig.copy()
+            no_macro["macro"] = np.nan
+            base, _ = combine(no_macro, self.active)
+            effect = F.macro_effect(self.ds, at, sig["macro"]).reindex(base.index).fillna(0.0)
+            p = (self.calibration.apply(base) + effect).clip(C.PROB_FLOOR, C.PROB_CEIL)
         ids = list(score.index)
         out = pd.DataFrame({"company_id": ids, "sector": [self.ds.sector_of(c) for c in ids],
                             "score": score.round(4).values, "p_quant": p.round(4).values})
+        out["macro_effect"] = effect.reindex(ids).fillna(0.0).round(4).values
         out["drivers"] = [contrib.loc[c].dropna().round(4).to_dict() for c in ids]
         out["signals"] = [sig.loc[c].dropna().round(4).to_dict() for c in ids]
         return out.reset_index(drop=True), macro_info

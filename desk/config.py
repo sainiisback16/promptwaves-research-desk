@@ -42,6 +42,7 @@ QUARTER_DAYS = 63
 CALIBRATION_METHOD = "platt"
 PROB_FLOOR, PROB_CEIL = 0.25, 0.75  # hard safety clip; calibration should keep us well inside
 MAX_EVENT_ADJUSTMENT = 0.05         # debate/news may move p by at most +/-0.05, with a citation
+MAX_MACRO_ADJUSTMENT = 0.05         # a recent RBI surprise may move p by at most +/-0.05 (sector event study)
 
 # ---- Portfolio guardrails (paper trading only) -----------------------------
 MIN_PROB_TO_HOLD = 0.53

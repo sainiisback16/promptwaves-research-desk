@@ -31,6 +31,14 @@ STRINGS: dict[str, dict[str, str]] = {
     "col_effect": {"en": "Effect on the estimate", "hi": "अनुमान पर असर"},
     "up": {"en": "pushes up", "hi": "ऊपर ले जाता है"},
     "down": {"en": "pushes down", "hi": "नीचे ले जाता है"},
+    "macro_moved": {
+        "en": "**The RBI's latest rate decision** was a surprise, and it moved our estimate by {adj} percentage "
+              "points: that is how {sector} stocks reacted to earlier RBI surprises in this data. The effect "
+              "fades over the 4 weeks after the decision.",
+        "hi": "**RBI का हालिया दर फ़ैसला** अप्रत्याशित था, और इसने हमारा अनुमान {adj} प्रतिशत अंक बदला: इस "
+              "डेटा में पिछले RBI सरप्राइज़ पर {sector} शेयरों ने ऐसी ही प्रतिक्रिया दी थी। यह असर फ़ैसले के "
+              "बाद के 4 हफ़्तों में घटता जाता है।",
+    },
     "news_moved": {
         "en": "**Recent verified news** moved our estimate by {adj} percentage points (quant model alone: {pq}).",
         "hi": "**हाल की पुष्ट ख़बरों** ने हमारा अनुमान {adj} प्रतिशत अंक बदला (केवल क्वांट मॉडल: {pq})।",
@@ -282,6 +290,8 @@ UI: dict[str, dict[str, str]] = {
     "verdict_title": {"en": "Firewall verdict: {v}", "hi": "फ़ायरवॉल का फ़ैसला: {v}"},
     "no_change": {"en": "No forecast changed: the item was not allowed to influence the desk.",
                   "hi": "कोई अनुमान नहीं बदला: इस आइटम को डेस्क पर असर डालने की अनुमति नहीं मिली।"},
+    "no_change_accepted": {"en": "The item was accepted, but its measured effect is too small to change any forecast.",
+                           "hi": "आइटम स्वीकार किया गया, पर इसका मापा गया असर किसी अनुमान को बदलने के लिए बहुत छोटा है।"},
     "n_changed": {"en": "{n} forecasts changed.", "hi": "{n} अनुमान बदले।"},
     "rbi_why": {"en": "Why: the RBI surprise is mapped to each sector through a study of past RBI surprises in "
                       "this dataset (rate-sensitive sectors such as banking and realty usually lag).",

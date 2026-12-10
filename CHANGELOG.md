@@ -15,6 +15,10 @@
 - Optional Grossman–Zhou drawdown control, tested and left off (it lowered live Sharpe).
 - Interest-rate news tagged to a company ("RBI raised the repo rate") no longer counts as good or bad company
   news: "raised" read as positive and moved HDFC Bank +2 points, double counting the macro signal.
+- RBI surprises now move forecasts through a capped event effect, Φ(μ/σ) − 0.5 (at most ±5 points), outside
+  the calibration. On live data the calibrator had shrunk the RBI signal to zero, so the real-shock case in
+  the Market Shock lab changed nothing. Cards say how much the RBI decision moved the estimate and cite the
+  statement. The lab also no longer says an accepted item "was not allowed to influence the desk".
 - A news item moves a forecast only if the cited sentence names the company (ticker, name, or a distinctive
   short name such as "Tata Motors"). Yahoo tags market wraps ("Asian equities traded in the US decline") to
   individual stocks; they had moved INFY, WIPRO and DRREDDY −2 points. Filings and company releases are exempt.

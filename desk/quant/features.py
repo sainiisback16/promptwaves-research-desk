@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
+from scipy.stats import norm
 
 from desk import config as C
 from desk.data.loader import STATIC, Dataset
@@ -175,6 +176,21 @@ def macro_exposure(ds: Dataset, at: pd.Timestamp) -> tuple[pd.Series, dict | Non
                 surprise_bps=int(last["rate_change_bps"] - last["expected_bps"]),
                 sector_sensitivity=sens.round(4).to_dict())
     return exposure.astype(float), info
+
+
+def macro_effect(ds: Dataset, at: pd.Timestamp, exposure: pd.Series) -> pd.Series:
+    """Probability shift implied by the RBI event study, kept out of the statistical calibration.
+
+    If a stock's 4-week return relative to the index is roughly normal with mean mu (the sector's
+    measured reaction to this surprise, `exposure`) and standard deviation sigma (its own past year),
+    then P(beat) = Phi(mu / sigma). The shift Phi(mu / sigma) - 0.5 is capped at MAX_MACRO_ADJUSTMENT.
+    Why separate: the calibrator is fitted on all dates, and RBI surprises are a handful of them, so it
+    shrinks a real, measured event effect to nothing along with the noisy price signals."""
+    moves = ds.rel_log_price.loc[:at].diff(C.HORIZON_DAYS).tail(252)
+    sigma = moves.std().replace(0, np.nan).reindex(exposure.index)
+    z = (exposure / sigma).replace([np.inf, -np.inf], np.nan).fillna(0.0)
+    cap = C.MAX_MACRO_ADJUSTMENT
+    return pd.Series(np.clip(norm.cdf(z.to_numpy(dtype=float)) - 0.5, -cap, cap), index=exposure.index)
 
 
 def forward_beat(ds: Dataset) -> pd.DataFrame:

@@ -2,9 +2,9 @@
 
 ### ADANIENT · Adani Enterprises (Industrials): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that ADANIENT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that ADANIENT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ADANIENT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ADANIENT के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - ADANIENT, last month's move (big recent jumps often cool off): value -0.0999, pushing the score up (\+0.288). [F0002]
@@ -21,11 +21,12 @@ Our estimate: a **50% chance** (about 5 in 10) that ADANIENT does better than th
 - Counter-point: July 29 (Reuters) - India's Adani Enterprises posted another quarterly loss on Wednesday, due to a one-time charge from a settlement agreement with the U.S. [F0008]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -34,6 +35,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.136) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.120) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Industrials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-ADANIENT-54fd7cc4-b5f` “Adani Plans \$100 Billion AI Data Center Investment by 2035”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -57,13 +60,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0007] "India's Adani Enterprises posts quarterly loss on US settlement charge." (Reuters, `N-ADANIENT-e0b657dc-052`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-adani-enterprises-posts-second-091732477.html)
 - [F0008] "July 29 (Reuters) - India's Adani Enterprises posted another quarterly loss on Wednesday, due to a one-time charge from a settlement agreement with the U.S." (Reuters, `N-ADANIENT-e0b657dc-052`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-adani-enterprises-posts-second-091732477.html)
 - [F0003] "ADANIENT, its sector's recent performance: value -0.0412, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-ADANIENT-sector_mom_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### ADANIPORTS · Adani Ports \& SEZ (Industrials): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that ADANIPORTS does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that ADANIPORTS does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ADANIPORTS के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ADANIPORTS के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - July 29 (Reuters) - Adani Ports and Special Economic Zone reported a more than 9% increase in first-quarter profit on Wednesday as strong cargo volumes and steady domestic demand helped India's [F0014]
@@ -80,11 +84,12 @@ Our estimate: a **50% chance** (about 5 in 10) that ADANIPORTS does better than 
 - Counter-point: ADANIPORTS, the latest earnings surprise (markets under-react to earnings at first): value -0.1895, pushing the score down (-0.081). [F0012]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -93,6 +98,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.136) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.081) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Industrials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-ADANIPORTS-e7e7fc13-083`: blocked (hidden instructions found): prompt injection: written as an instruction to an AI reader (imperative, second\_person)
@@ -111,6 +118,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0010] "ADANIPORTS, its sector's recent performance: value -0.0412, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-ADANIPORTS-sector_mom_1m`, 10 Dec 2026)
 - [F0011] "ADANIPORTS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0182, pushing the score down (-0.195)." (Quant engine, from prices.csv, `CALC-ADANIPORTS-idio_vol`, 10 Dec 2026)
 - [F0012] "ADANIPORTS, the latest earnings surprise (markets under-react to earnings at first): value -0.1895, pushing the score down (-0.081)." (Quant engine, from earnings.csv, `CALC-ADANIPORTS-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### APOLLOHOSP · Apollo Hospitals (Healthcare): no clear edge
@@ -130,10 +138,11 @@ Our estimate: a **50% chance** (about 5 in 10) that APOLLOHOSP does better than 
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0016] [F0015]
-- Counter-point: APOLLOHOSP, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.222). [F0017]
+- Counter-point: APOLLOHOSP, the latest RBI decision and how its sector usually reacts: value -0.0004, pushing the score up (\+0.022). [F0019]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -185,7 +194,8 @@ Our estimate: a **50% chance** (about 5 in 10) that ASIANPAINT does better than 
 - Counter-point: ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.031). [F0024]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -215,9 +225,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### AXISBANK · Axis Bank (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that AXISBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that AXISBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में AXISBANK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में AXISBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - AXISBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0029]
@@ -232,11 +242,12 @@ Our estimate: a **50% chance** (about 5 in 10) that AXISBANK does better than th
 - Counter-point: AXISBANK, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.229). [F0028]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -245,6 +256,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.229) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.129) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-AXISBANK-4a8cf865-385` “India's Kotak Mahindra Bank has 'high ambitions' to deploy capital…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
@@ -266,13 +279,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0030] "AXISBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0128, pushing the score up (\+0.129)." (Quant engine, from prices.csv, `CALC-AXISBANK-idio_vol`, 10 Dec 2026)
 - [F0031] "AXISBANK, the latest earnings surprise (markets under-react to earnings at first): value \+2.1221, pushing the score up (\+0.260)." (Quant engine, from earnings.csv, `CALC-AXISBANK-sue`, 10 Dec 2026)
 - [F0028] "AXISBANK, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.229)." (Quant engine, from prices.csv, `CALC-AXISBANK-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### BAJAJ-AUTO · Bajaj Auto (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that BAJAJ-AUTO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that BAJAJ-AUTO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में BAJAJ-AUTO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में BAJAJ-AUTO के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - BAJAJ-AUTO, last month's move (big recent jumps often cool off): value -0.0913, pushing the score up (\+0.259). [F0036]
@@ -287,11 +301,12 @@ Our estimate: a **50% chance** (about 5 in 10) that BAJAJ-AUTO does better than 
 - Counter-point: BAJAJ-AUTO, its sector's recent performance: value -0.0331, pushing the score down (-0.096). [F0037]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -300,6 +315,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.096) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.046) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-BAJAJ-AUTO-69effb03-636` “Bajaj’s Motorcycle Exports Just Keep Going Up, And Up, And Up.”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -312,13 +329,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0038] "BAJAJ-AUTO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0142, pushing the score up (\+0.046)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-idio_vol`, 10 Dec 2026)
 - [F0039] "BAJAJ-AUTO, the latest earnings surprise (markets under-react to earnings at first): value \+1.6858, pushing the score up (\+0.196)." (Quant engine, from earnings.csv, `CALC-BAJAJ-AUTO-sue`, 10 Dec 2026)
 - [F0037] "BAJAJ-AUTO, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-sector_mom_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### BAJAJFINSV · Bajaj Finserv (Financials): no clear edge
+### BAJAJFINSV · Bajaj Finserv (Financials): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that BAJAJFINSV does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that BAJAJFINSV does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में BAJAJFINSV के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में BAJAJFINSV के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - BAJAJFINSV, last month's move (big recent jumps often cool off): value -0.0255, pushing the score up (\+0.039). [F0042]
@@ -331,14 +349,15 @@ Our estimate: a **50% chance** (about 5 in 10) that BAJAJFINSV does better than 
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0042] [F0043]
-- Counter-point: BAJAJFINSV, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081). [F0046]
+- Counter-point: BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.119). [F0045]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -347,6 +366,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.119) |
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.081) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.039) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-BAJAJFINSV-ae8e8ed6-5b2` “Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -363,13 +384,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0045] "BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.119)." (Quant engine, from earnings.csv, `CALC-BAJAJFINSV-sue`, 10 Dec 2026)
 - [F0043] "BAJAJFINSV, its sector's recent performance: value -0.0411, pushing the score down (-0.135)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-sector_mom_1m`, 10 Dec 2026)
 - [F0046] "BAJAJFINSV, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081)." (Quant engine, from macro\_events.csv, `CALC-BAJAJFINSV-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### BAJFINANCE · Bajaj Finance (Financials): no clear edge
+### BAJFINANCE · Bajaj Finance (Financials): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that BAJFINANCE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that BAJFINANCE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में BAJFINANCE के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में BAJFINANCE के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - India's Bajaj Finance hits record high on strong loan growth, asset quality. [F0057]
@@ -383,14 +405,15 @@ Our estimate: a **50% chance** (about 5 in 10) that BAJFINANCE does better than 
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0047] [F0048]
-- Counter-point: BAJFINANCE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081). [F0051]
+- Counter-point: July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0058]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -399,6 +422,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.081) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.078) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.008) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-BAJFINANCE-c8bf3c00-2ce` “Bajaj Finserv Ltd (BOM:532978) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -416,14 +441,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0049] "BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0162, pushing the score down (-0.078)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-idio_vol`, 10 Dec 2026)
 - [F0050] "BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.119)." (Quant engine, from earnings.csv, `CALC-BAJFINANCE-sue`, 10 Dec 2026)
 - [F0047] "BAJFINANCE, last month's move (big recent jumps often cool off): value -0.0163, pushing the score up (\+0.008)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-rev_1m`, 10 Dec 2026)
-- [F0051] "BAJFINANCE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081)." (Quant engine, from macro\_events.csv, `CALC-BAJFINANCE-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### BEL · Bharat Electronics (Industrials): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that BEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that BEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में BEL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में BEL के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - BEL, the latest RBI decision and how its sector usually reacts: value \+0.0019, pushing the score up (\+0.094). [F0064]
@@ -438,11 +463,12 @@ Our estimate: a **50% chance** (about 5 in 10) that BEL does better than the ove
 - Counter-point: BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.017). [F0063]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -451,6 +477,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.017) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.001) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Industrials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-BEL-870022db-355` “Bharat Electronics Ltd (BOM:500049) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -469,13 +497,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0061] "BEL, its sector's recent performance: value -0.0412, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-BEL-sector_mom_1m`, 10 Dec 2026)
 - [F0062] "BEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.001)." (Quant engine, from prices.csv, `CALC-BEL-idio_vol`, 10 Dec 2026)
 - [F0063] "BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.017)." (Quant engine, from earnings.csv, `CALC-BEL-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### BHARTIARTL · Bharti Airtel (Telecom): no clear edge
+### BHARTIARTL · Bharti Airtel (Telecom): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that BHARTIARTL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that BHARTIARTL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में BHARTIARTL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में BHARTIARTL के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0672, pushing the score up (\+0.179). [F0065]
@@ -487,15 +516,15 @@ Our estimate: a **50% chance** (about 5 in 10) that BHARTIARTL does better than 
 - BHARTIARTL, the latest RBI decision and how its sector usually reacts: value -0.0114, pushing the score down (-0.328). [F0069]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0065] [F0066]
-- Counter-point: BHARTIARTL, the latest RBI decision and how its sector usually reacts: value -0.0114, pushing the score down (-0.328). [F0069]
+- Counter-point: BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.145). [F0067]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -504,6 +533,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.179) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.145) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.082) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Telecom stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-BHARTIARTL-087c2804-644` “We Like Airtel Africa's (LON:AAF) Returns And Here's How They're…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -526,6 +557,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0066] "BHARTIARTL, its sector's recent performance: value -0.0672, pushing the score down (-0.264)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-sector_mom_1m`, 10 Dec 2026)
 - [F0068] "BHARTIARTL, the latest earnings surprise (markets under-react to earnings at first): value -0.1933, pushing the score down (-0.082)." (Quant engine, from earnings.csv, `CALC-BHARTIARTL-sue`, 10 Dec 2026)
 - [F0069] "BHARTIARTL, the latest RBI decision and how its sector usually reacts: value -0.0114, pushing the score down (-0.328)." (Quant engine, from macro\_events.csv, `CALC-BHARTIARTL-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### CIPLA · Cipla (Healthcare): no clear edge
@@ -545,10 +577,11 @@ Our estimate: a **50% chance** (about 5 in 10) that CIPLA does better than the o
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0076] [F0075]
-- Counter-point: CIPLA, the latest earnings surprise (markets under-react to earnings at first): value -0.7234, pushing the score down (-0.160). [F0078]
+- Counter-point: CIPLA, the latest RBI decision and how its sector usually reacts: value -0.0004, pushing the score up (\+0.022). [F0079]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -583,9 +616,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### COALINDIA · Coal India (Energy): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that COALINDIA does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that COALINDIA does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में COALINDIA के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में COALINDIA के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - COALINDIA, last month's move (big recent jumps often cool off): value -0.0661, pushing the score up (\+0.175). [F0081]
@@ -600,11 +633,12 @@ Our estimate: a **50% chance** (about 5 in 10) that COALINDIA does better than t
 - Counter-point: COALINDIA, its sector's recent performance: value -0.0569, pushing the score down (-0.213). [F0082]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -613,6 +647,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.175) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.128) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.028) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Energy stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-COALINDIA-da6a2f2d-1ce` “India's Hindustan Copper plans to sell copper concentrate sourced…”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
@@ -629,6 +665,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0083] "COALINDIA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0145, pushing the score up (\+0.028)." (Quant engine, from prices.csv, `CALC-COALINDIA-idio_vol`, 10 Dec 2026)
 - [F0084] "COALINDIA, the latest earnings surprise (markets under-react to earnings at first): value \+1.9847, pushing the score up (\+0.240)." (Quant engine, from earnings.csv, `CALC-COALINDIA-sue`, 10 Dec 2026)
 - [F0082] "COALINDIA, its sector's recent performance: value -0.0569, pushing the score down (-0.213)." (Quant engine, from prices.csv, `CALC-COALINDIA-sector_mom_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### DRREDDY · Dr. Reddy's Laboratories (Healthcare): no clear edge
@@ -648,10 +685,11 @@ Our estimate: a **50% chance** (about 5 in 10) that DRREDDY does better than the
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0087] [F0086]
-- Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading. [F0093]
+- Counter-point: DRREDDY, the latest RBI decision and how its sector usually reacts: value -0.0004, pushing the score up (\+0.022). [F0090]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -690,9 +728,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### EICHERMOT · Eicher Motors (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that EICHERMOT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that EICHERMOT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में EICHERMOT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में EICHERMOT के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - EICHERMOT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0135, pushing the score up (\+0.090). [F0096]
@@ -708,11 +746,12 @@ Our estimate: a **50% chance** (about 5 in 10) that EICHERMOT does better than t
 - Counter-point: EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.162). [F0097]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -721,6 +760,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.096) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.090) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-EICHERMOT-d662a071-f9a` “Eicher Motors Ltd (BOM:505200) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -736,6 +777,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0094] "EICHERMOT, last month's move (big recent jumps often cool off): value \+0.0521, pushing the score down (-0.220)." (Quant engine, from prices.csv, `CALC-EICHERMOT-rev_1m`, 10 Dec 2026)
 - [F0095] "EICHERMOT, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-EICHERMOT-sector_mom_1m`, 10 Dec 2026)
 - [F0097] "EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.162)." (Quant engine, from earnings.csv, `CALC-EICHERMOT-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### ETERNAL · Eternal (Zomato) (Consumer): no clear edge
@@ -758,7 +800,8 @@ Our estimate: a **50% chance** (about 5 in 10) that ETERNAL does better than the
 - Counter-point: ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.057). [F0101]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -795,11 +838,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0101] "ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-ETERNAL-idio_vol`, 10 Dec 2026)
 
 
-### GRASIM · Grasim Industries (Materials): no clear edge
+### GRASIM · Grasim Industries (Materials): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that GRASIM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that GRASIM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में GRASIM के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में GRASIM के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0118]
@@ -811,15 +854,15 @@ Our estimate: a **50% chance** (about 5 in 10) that GRASIM does better than the 
 - GRASIM, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0117]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0113] [F0114]
-- Counter-point: GRASIM, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0117]
+- Counter-point: Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0118]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -828,6 +871,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.278) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.241) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.043) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Materials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-GRASIM-1230f0b3-406` “Shell agrees \$1.8bn sale of Sprng Energy to Aditya Birla Renewables”: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
@@ -843,13 +888,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0115] "GRASIM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.241)." (Quant engine, from prices.csv, `CALC-GRASIM-idio_vol`, 10 Dec 2026)
 - [F0114] "GRASIM, its sector's recent performance: value -0.0700, pushing the score down (-0.278)." (Quant engine, from prices.csv, `CALC-GRASIM-sector_mom_1m`, 10 Dec 2026)
 - [F0117] "GRASIM, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412)." (Quant engine, from macro\_events.csv, `CALC-GRASIM-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### HCLTECH · HCL Technologies (IT): no clear edge
+### HCLTECH · HCL Technologies (IT): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that HCLTECH does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that HCLTECH does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HCLTECH के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HCLTECH के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - HCLTECH, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0120]
@@ -862,14 +908,15 @@ Our estimate: a **50% chance** (about 5 in 10) that HCLTECH does better than the
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0120] [F0119]
-- Counter-point: Trump administration proposes axing grace period for H-1B visa holders after job loss. [F0130]
+- Counter-point: HCLTECH, the latest earnings surprise (markets under-react to earnings at first): value \+1.9624, pushing the score up (\+0.237). [F0122]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -878,6 +925,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes up (+0.237) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.237) |
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how IT stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HCLTECH-d3e59463-ff5` “Trump administration freezes green cards for Microsoft, IT firms,…”: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
@@ -900,13 +949,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0130] "Trump administration proposes axing grace period for H-1B visa holders after job loss." (Reuters, `N-HCLTECH-605cb1a4-3eb`, 10 Sep 2026) [link](https://finance.yahoo.com/news/trump-administration-proposes-waiving-grace-152322715.html)
 - [F0124] "India's Wipro lags peers after earnings miss, weak forecast" (Reuters, `N-HCLTECH-2834963b-e7f`, 16 Jul 2026) [link](https://finance.yahoo.com/technology/articles/indias-wipro-misses-first-quarter-102301190.html)
 - [F0119] "HCLTECH, last month's move (big recent jumps often cool off): value \+0.0801, pushing the score down (-0.314)." (Quant engine, from prices.csv, `CALC-HCLTECH-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### HDFCBANK · HDFC Bank (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that HDFCBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that HDFCBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HDFCBANK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HDFCBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - HDFCBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0133]
@@ -923,11 +973,12 @@ Our estimate: a **50% chance** (about 5 in 10) that HDFCBANK does better than th
 - Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week. [F0137]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -936,6 +987,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.194) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.161) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HDFCBANK-46df184a-cfc` “Here's Where Investors Turned To As They Fled AI Stocks”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -959,13 +1012,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0137] "Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week." (MT Newswires, `N-HDFCBANK-60268c39-167`, 20 Nov 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154056709.html)
 - [F0132] "HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0442, pushing the score down (-0.194)." (Quant engine, from prices.csv, `CALC-HDFCBANK-rev_1m`, 10 Dec 2026)
 - [F0135] "HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.161)." (Quant engine, from earnings.csv, `CALC-HDFCBANK-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### HDFCLIFE · HDFC Life Insurance (Financials): no clear edge
+### HDFCLIFE · HDFC Life Insurance (Financials): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that HDFCLIFE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that HDFCLIFE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HDFCLIFE के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HDFCLIFE के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.040). [F0143]
@@ -977,14 +1031,15 @@ Our estimate: a **50% chance** (about 5 in 10) that HDFCLIFE does better than th
 
 **Reasons to be careful**
 - Mixed signals: the latest earnings surprise (markets under-react to earnings at first) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0143] [F0140]
-- Counter-point: HDFCLIFE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081). [F0144]
+- Counter-point: HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.040). [F0143]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -993,6 +1048,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.081) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.040) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.039) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HDFCLIFE-34b3515b-2ed` “HDFC Life Insurance Co Ltd (NSE:HDFCLIFE) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1005,14 +1062,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0140] "HDFCLIFE, last month's move (big recent jumps often cool off): value -0.0021, pushing the score down (-0.039)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-rev_1m`, 10 Dec 2026)
 - [F0141] "HDFCLIFE, its sector's recent performance: value -0.0411, pushing the score down (-0.135)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-sector_mom_1m`, 10 Dec 2026)
 - [F0142] "HDFCLIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0165, pushing the score down (-0.094)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-idio_vol`, 10 Dec 2026)
-- [F0144] "HDFCLIFE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081)." (Quant engine, from macro\_events.csv, `CALC-HDFCLIFE-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### HEROMOTOCO · Hero MotoCorp (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that HEROMOTOCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that HEROMOTOCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HEROMOTOCO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HEROMOTOCO के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - Castrol India's quarterly profit jumps on strong retail, industrial demand. [F0150]
@@ -1029,11 +1086,12 @@ Our estimate: a **50% chance** (about 5 in 10) that HEROMOTOCO does better than 
 - Counter-point: HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.195). [F0148]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1042,6 +1100,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.096) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.042) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HEROMOTOCO-86c706f6-821` “Hero MotoCorp Ltd (BOM:500182) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1058,13 +1118,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0146] "HEROMOTOCO, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-sector_mom_1m`, 10 Dec 2026)
 - [F0147] "HEROMOTOCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0169, pushing the score down (-0.116)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-idio_vol`, 10 Dec 2026)
 - [F0148] "HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.195)." (Quant engine, from earnings.csv, `CALC-HEROMOTOCO-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### HINDALCO · Hindalco Industries (Materials): no clear edge
+### HINDALCO · Hindalco Industries (Materials): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that HINDALCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that HINDALCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HINDALCO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HINDALCO के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - HINDALCO, last month's move (big recent jumps often cool off): value -0.0791, pushing the score up (\+0.218). [F0152]
@@ -1076,15 +1137,15 @@ Our estimate: a **50% chance** (about 5 in 10) that HINDALCO does better than th
 - HINDALCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0156]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0152] [F0153]
-- Counter-point: HINDALCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0156]
+- Counter-point: HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.011). [F0155]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1093,6 +1154,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.218) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.103) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.011) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Materials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HINDALCO-da6a2f2d-1ce` “India's Hindustan Copper plans to sell copper concentrate sourced…”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
@@ -1113,13 +1176,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0155] "HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.011)." (Quant engine, from earnings.csv, `CALC-HINDALCO-sue`, 10 Dec 2026)
 - [F0153] "HINDALCO, its sector's recent performance: value -0.0700, pushing the score down (-0.278)." (Quant engine, from prices.csv, `CALC-HINDALCO-sector_mom_1m`, 10 Dec 2026)
 - [F0156] "HINDALCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412)." (Quant engine, from macro\_events.csv, `CALC-HINDALCO-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### HINDUNILVR · Hindustan Unilever (FMCG): no clear edge
+### HINDUNILVR · Hindustan Unilever (FMCG): leans positive
 
-Our estimate: a **50% chance** (about 5 in 10) that HINDUNILVR does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **55% chance** (about 6 in 10) that HINDUNILVR does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans positive**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HINDUNILVR के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HINDUNILVR के पूरे बाज़ार से बेहतर करने की **55% संभावना** (10 में से लगभग 6) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **सकारात्मक झुकाव** है।
 
 **Why it might do better**
 - HINDUNILVR, its sector's recent performance: value \+0.0280, pushing the score up (\+0.207). [F0160]
@@ -1131,15 +1195,15 @@ Our estimate: a **50% chance** (about 5 in 10) that HINDUNILVR does better than 
 - HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.089). [F0162]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0160] [F0159]
 - Counter-point: HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.089). [F0162]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 55%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1148,6 +1212,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes up (+0.207) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.152) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.089) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +5 percentage points: that is how FMCG stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-HINDUNILVR-beb67d73-fbe` “India's Swiggy names Nandita Sinha as CEO of quick commerce arm…”: ignored: material claim (resigned) with no exchange filing or regulator confirmation
@@ -1170,13 +1236,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0163] "HINDUNILVR, the latest RBI decision and how its sector usually reacts: value \+0.0112, pushing the score up (\+0.389)." (Quant engine, from macro\_events.csv, `CALC-HINDUNILVR-macro`, 10 Dec 2026)
 - [F0159] "HINDUNILVR, last month's move (big recent jumps often cool off): value \+0.0780, pushing the score down (-0.307)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-rev_1m`, 10 Dec 2026)
 - [F0162] "HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.089)." (Quant engine, from earnings.csv, `CALC-HINDUNILVR-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### ICICIBANK · ICICI Bank (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that ICICIBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that ICICIBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ICICIBANK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ICICIBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - ICICIBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0165]
@@ -1191,11 +1258,12 @@ Our estimate: a **50% chance** (about 5 in 10) that ICICIBANK does better than t
 - Counter-point: ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0170, pushing the score down (-0.103). [F0164]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1204,6 +1272,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.161) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.103) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-ICICIBANK-46b8135c-b46` “3 Foreign Bank Stocks to Invest in Despite Challenging Industry Trends”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1225,13 +1295,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0166] "ICICIBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0121, pushing the score up (\+0.175)." (Quant engine, from prices.csv, `CALC-ICICIBANK-idio_vol`, 10 Dec 2026)
 - [F0167] "ICICIBANK, the latest earnings surprise (markets under-react to earnings at first): value \+1.4499, pushing the score up (\+0.161)." (Quant engine, from earnings.csv, `CALC-ICICIBANK-sue`, 10 Dec 2026)
 - [F0164] "ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0170, pushing the score down (-0.103)." (Quant engine, from prices.csv, `CALC-ICICIBANK-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### INDUSINDBK · IndusInd Bank (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that INDUSINDBK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that INDUSINDBK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में INDUSINDBK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में INDUSINDBK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - INDUSINDBK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0171]
@@ -1247,11 +1318,12 @@ Our estimate: a **50% chance** (about 5 in 10) that INDUSINDBK does better than 
 - Counter-point: INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.224). [F0172]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1260,6 +1332,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.205) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.115) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-INDUSINDBK-783a2784-cbc` “IndusInd Bank Ltd (BOM:532187) Full Year 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1274,13 +1348,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0174] "INDUSINDBK, the latest RBI decision and how its sector usually reacts: value \+0.0012, pushing the score up (\+0.072)." (Quant engine, from macro\_events.csv, `CALC-INDUSINDBK-macro`, 10 Dec 2026)
 - [F0170] "INDUSINDBK, last month's move (big recent jumps often cool off): value \+0.0476, pushing the score down (-0.205)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-rev_1m`, 10 Dec 2026)
 - [F0172] "INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.224)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### INFY · Infosys (IT): no clear edge
+### INFY · Infosys (IT): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that INFY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that INFY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में INFY के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में INFY के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - INFY, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0177]
@@ -1292,14 +1367,15 @@ Our estimate: a **50% chance** (about 5 in 10) that INFY does better than the ov
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0177] [F0176]
-- Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0181]
+- Counter-point: INFY, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0177]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1308,6 +1384,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.169) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.058) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how IT stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-INFY-22c76b4f-fa3` “Infosys (INFY) Q2 2027 Earnings Call Transcript”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1329,13 +1407,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0181] "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading." (MT Newswires, `N-INFY-8f0012ec-d0d`, 07 Dec 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html)
 - [F0176] "INFY, last month's move (big recent jumps often cool off): value \+0.0368, pushing the score down (-0.169)." (Quant engine, from prices.csv, `CALC-INFY-rev_1m`, 10 Dec 2026)
 - [F0178] "INFY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0204, pushing the score down (-0.328)." (Quant engine, from prices.csv, `CALC-INFY-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### ITC · ITC (FMCG): no clear edge
+### ITC · ITC (FMCG): leans positive
 
-Our estimate: a **50% chance** (about 5 in 10) that ITC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **55% chance** (about 6 in 10) that ITC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans positive**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ITC के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ITC के पूरे बाज़ार से बेहतर करने की **55% संभावना** (10 में से लगभग 6) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **सकारात्मक झुकाव** है।
 
 **Why it might do better**
 - ITC, its sector's recent performance: value \+0.0280, pushing the score up (\+0.207). [F0184]
@@ -1347,15 +1426,15 @@ Our estimate: a **50% chance** (about 5 in 10) that ITC does better than the ove
 - ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.425). [F0186]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0184] [F0183]
 - Counter-point: ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.425). [F0186]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 55%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1365,6 +1444,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes up (+0.207) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.096) |
 
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +5 percentage points: that is how FMCG stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
+
 <!-- sources -->
 **Sources**
 
@@ -1373,13 +1454,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0187] "ITC, the latest RBI decision and how its sector usually reacts: value \+0.0112, pushing the score up (\+0.389)." (Quant engine, from macro\_events.csv, `CALC-ITC-macro`, 10 Dec 2026)
 - [F0183] "ITC, last month's move (big recent jumps often cool off): value \+0.0498, pushing the score down (-0.212)." (Quant engine, from prices.csv, `CALC-ITC-rev_1m`, 10 Dec 2026)
 - [F0186] "ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.425)." (Quant engine, from earnings.csv, `CALC-ITC-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### JIOFIN · Jio Financial Services (Financials): no clear edge
+### JIOFIN · Jio Financial Services (Financials): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that JIOFIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that JIOFIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में JIOFIN के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में JIOFIN के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - JIOFIN, last month's move (big recent jumps often cool off): value -0.1037, pushing the score up (\+0.376). [F0188]
@@ -1391,14 +1473,15 @@ Our estimate: a **50% chance** (about 5 in 10) that JIOFIN does better than the 
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0188] [F0189]
-- Counter-point: JIOFIN, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.101). [F0191]
+- Counter-point: JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.342). [F0190]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1406,6 +1489,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.342) |
 | its sector's recent performance | pushes down (-0.169) |
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.101) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-JIOFIN-f79b9cba-89c` “Allianz Expands India Reinsurance And US Annuities While Balancing…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
@@ -1425,13 +1510,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0190] "JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.342)." (Quant engine, from prices.csv, `CALC-JIOFIN-idio_vol`, 10 Dec 2026)
 - [F0189] "JIOFIN, its sector's recent performance: value -0.0411, pushing the score down (-0.169)." (Quant engine, from prices.csv, `CALC-JIOFIN-sector_mom_1m`, 10 Dec 2026)
 - [F0191] "JIOFIN, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.101)." (Quant engine, from macro\_events.csv, `CALC-JIOFIN-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### JSWSTEEL · JSW Steel (Materials): no clear edge
+### JSWSTEEL · JSW Steel (Materials): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that JSWSTEEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that JSWSTEEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में JSWSTEEL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में JSWSTEEL के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - JSWSTEEL, last month's move (big recent jumps often cool off): value -0.0515, pushing the score up (\+0.126). [F0198]
@@ -1443,15 +1529,15 @@ Our estimate: a **50% chance** (about 5 in 10) that JSWSTEEL does better than th
 - JSWSTEEL, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0202]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0198] [F0199]
-- Counter-point: JSWSTEEL, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0202]
+- Counter-point: JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.330). [F0201]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1460,6 +1546,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.278) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.126) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.022) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Materials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-JSWSTEEL-b268a128-b2f` “What JSW Steel Doubters Got Wrong”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1472,13 +1560,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0199] "JSWSTEEL, its sector's recent performance: value -0.0700, pushing the score down (-0.278)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-sector_mom_1m`, 10 Dec 2026)
 - [F0200] "JSWSTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0153, pushing the score down (-0.022)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-idio_vol`, 10 Dec 2026)
 - [F0202] "JSWSTEEL, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412)." (Quant engine, from macro\_events.csv, `CALC-JSWSTEEL-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### KOTAKBANK · Kotak Mahindra Bank (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that KOTAKBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that KOTAKBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में KOTAKBANK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में KOTAKBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - KOTAKBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0204]
@@ -1494,11 +1583,12 @@ Our estimate: a **50% chance** (about 5 in 10) that KOTAKBANK does better than t
 - Counter-point: KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.189). [F0206]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1507,6 +1597,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.172) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.167) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-KOTAKBANK-b22287f8-83b` “Kotak Mahindra Bank weighs Deutsche Bank retail unit”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
@@ -1529,13 +1621,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0207] "KOTAKBANK, the latest RBI decision and how its sector usually reacts: value \+0.0012, pushing the score up (\+0.072)." (Quant engine, from macro\_events.csv, `CALC-KOTAKBANK-macro`, 10 Dec 2026)
 - [F0203] "KOTAKBANK, last month's move (big recent jumps often cool off): value \+0.0364, pushing the score down (-0.167)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-rev_1m`, 10 Dec 2026)
 - [F0206] "KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.189)." (Quant engine, from earnings.csv, `CALC-KOTAKBANK-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### LT · Larsen \& Toubro (Industrials): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that LT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **52% chance** (about 5 in 10) that LT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में LT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में LT के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion. [F0216]
@@ -1550,11 +1643,12 @@ Our estimate: a **50% chance** (about 5 in 10) that LT does better than the over
 - Counter-point: LT, its sector's recent performance: value -0.0412, pushing the score down (-0.136). [F0210]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 52%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1563,6 +1657,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.136) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.092) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +2 percentage points: that is how Industrials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-LT-e7e7fc13-083`: blocked (hidden instructions found): prompt injection: written as an instruction to an AI reader (imperative, second\_person)
@@ -1585,13 +1681,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0214] "L\&T says unit that houses drones to see threefold revenue growth over five years." (Reuters, `N-LT-3ffd3667-38f`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/l-t-says-unit-houses-111015231.html)
 - [F0210] "LT, its sector's recent performance: value -0.0412, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-LT-sector_mom_1m`, 10 Dec 2026)
 - [F0209] "LT, last month's move (big recent jumps often cool off): value -0.0412, pushing the score up (\+0.092)." (Quant engine, from prices.csv, `CALC-LT-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### M-M · Mahindra \& Mahindra (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that M-M does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that M-M does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में M-M के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में M-M के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - M-M, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0131, pushing the score up (\+0.114). [F0225]
@@ -1607,11 +1704,12 @@ Our estimate: a **50% chance** (about 5 in 10) that M-M does better than the ove
 - Counter-point: M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.057). [F0226]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1620,6 +1718,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.064) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.057) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-M-M-0da63f25-a9d` “How Mars and Mondelēz fared on 2025 packaging targets”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1642,13 +1742,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0223] "M-M, last month's move (big recent jumps often cool off): value \+0.0054, pushing the score down (-0.064)." (Quant engine, from prices.csv, `CALC-M-M-rev_1m`, 10 Dec 2026)
 - [F0224] "M-M, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-M-M-sector_mom_1m`, 10 Dec 2026)
 - [F0226] "M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.057)." (Quant engine, from earnings.csv, `CALC-M-M-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### MARUTI · Maruti Suzuki (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that MARUTI does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that MARUTI does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में MARUTI के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में MARUTI के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - Aug 6 (Reuters) - India's Apollo Tyres reported on Thursday a nearly 9% increase in first-quarter profit before tax and exceptional items, helped by strong demand in Asia-Pacific, the Middle East and [F0238]
@@ -1665,11 +1766,12 @@ Our estimate: a **50% chance** (about 5 in 10) that MARUTI does better than the 
 - Counter-point: MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.579). [F0233]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1678,6 +1780,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.096) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.004) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-MARUTI-52549d93-f43` “Lumax Industries Ltd (BOM:517206) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1702,13 +1806,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0231] "MARUTI, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-MARUTI-sector_mom_1m`, 10 Dec 2026)
 - [F0233] "MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.579)." (Quant engine, from earnings.csv, `CALC-MARUTI-sue`, 10 Dec 2026)
 - [F0232] "MARUTI, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0149, pushing the score up (\+0.004)." (Quant engine, from prices.csv, `CALC-MARUTI-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### NESTLEIND · Nestle India (FMCG): no clear edge
+### NESTLEIND · Nestle India (FMCG): leans positive
 
-Our estimate: a **50% chance** (about 5 in 10) that NESTLEIND does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **55% chance** (about 6 in 10) that NESTLEIND does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans positive**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में NESTLEIND के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में NESTLEIND के पूरे बाज़ार से बेहतर करने की **55% संभावना** (10 में से लगभग 6) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **सकारात्मक झुकाव** है।
 
 **Why it might do better**
 - Nestle India jumps after strong demand lifts first-quarter profit. [F0246]
@@ -1720,15 +1825,15 @@ Our estimate: a **50% chance** (about 5 in 10) that NESTLEIND does better than t
 - NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.169). [F0241]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0239] [F0241]
 - Counter-point: By Surbhi Misra July 22 (Reuters) - Indian consumer goods companies are expected to report pressure on first-quarter profit margins, as the Iran war-fuelled higher raw material costs outweighed [F0245]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 55%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1737,6 +1842,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.169) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.118) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.063) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +5 percentage points: that is how FMCG stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-NESTLEIND-f6879a2a-6d9` “Nestle, Unilever face regulatory action in India over misleading…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1749,14 +1856,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0244] "India's FMCG sector faces margin squeeze as costs spike amid strong demand, price hikes." (Reuters, `N-NESTLEIND-9ee78e11-9b5`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-fmcg-sector-faces-margin-013501329.html)
 - [F0245] "By Surbhi Misra July 22 (Reuters) - Indian consumer goods companies are expected to report pressure on first-quarter profit margins, as the Iran war-fuelled higher raw material costs outweighed" (Reuters, `N-NESTLEIND-9ee78e11-9b5`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-fmcg-sector-faces-margin-013501329.html)
 - [F0241] "NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.169)." (Quant engine, from prices.csv, `CALC-NESTLEIND-idio_vol`, 10 Dec 2026)
-- [F0239] "NESTLEIND, last month's move (big recent jumps often cool off): value -0.0326, pushing the score up (\+0.063)." (Quant engine, from prices.csv, `CALC-NESTLEIND-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### NTPC · NTPC (Energy): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that NTPC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **52% chance** (about 5 in 10) that NTPC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में NTPC के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में NTPC के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - NTPC, last month's move (big recent jumps often cool off): value -0.0718, pushing the score up (\+0.194). [F0249]
@@ -1772,11 +1879,12 @@ Our estimate: a **50% chance** (about 5 in 10) that NTPC does better than the ov
 - Counter-point: NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.013). [F0252]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 52%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1785,6 +1893,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.179) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.128) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.013) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +2 percentage points: that is how Energy stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-NTPC-c6610bb7-789` “NTPC Ltd (BOM:532555) Q4 2026 Earnings Call Highlights: Profit Surge…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1806,13 +1916,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0253] "NTPC, the latest RBI decision and how its sector usually reacts: value \+0.0030, pushing the score up (\+0.128)." (Quant engine, from macro\_events.csv, `CALC-NTPC-macro`, 10 Dec 2026)
 - [F0250] "NTPC, its sector's recent performance: value -0.0569, pushing the score down (-0.213)." (Quant engine, from prices.csv, `CALC-NTPC-sector_mom_1m`, 10 Dec 2026)
 - [F0252] "NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.013)." (Quant engine, from earnings.csv, `CALC-NTPC-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### ONGC · Oil \& Natural Gas Corp (Energy): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that ONGC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that ONGC does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ONGC के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ONGC के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - ONGC, last month's move (big recent jumps often cool off): value -0.0813, pushing the score up (\+0.226). [F0254]
@@ -1828,11 +1939,12 @@ Our estimate: a **50% chance** (about 5 in 10) that ONGC does better than the ov
 - Counter-point: ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.030). [F0256]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1841,6 +1953,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.128) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.122) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.030) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Energy stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-ONGC-58fc397a-4eb` “RIG Stock Edges Higher Overnight: Transocean Announces \$300M…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1863,13 +1977,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0258] "ONGC, the latest RBI decision and how its sector usually reacts: value \+0.0030, pushing the score up (\+0.128)." (Quant engine, from macro\_events.csv, `CALC-ONGC-macro`, 10 Dec 2026)
 - [F0255] "ONGC, its sector's recent performance: value -0.0569, pushing the score down (-0.213)." (Quant engine, from prices.csv, `CALC-ONGC-sector_mom_1m`, 10 Dec 2026)
 - [F0256] "ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.030)." (Quant engine, from prices.csv, `CALC-ONGC-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### POWERGRID · Power Grid Corp (Energy): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that POWERGRID does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **52% chance** (about 5 in 10) that POWERGRID does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में POWERGRID के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में POWERGRID के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - POWERGRID, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0136, pushing the score up (\+0.080). [F0261]
@@ -1885,11 +2000,12 @@ Our estimate: a **50% chance** (about 5 in 10) that POWERGRID does better than t
 - Counter-point: POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.034). [F0262]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 52%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1898,6 +2014,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.080) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.039) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.034) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +2 percentage points: that is how Energy stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-POWERGRID-7e744b22-794` “Powergrid acquires two transmission SPVs in Gujarat and Maharashtra”: ignored: material claim (acquires) with no exchange filing or regulator confirmation
@@ -1916,13 +2034,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0259] "POWERGRID, last month's move (big recent jumps often cool off): value -0.0022, pushing the score down (-0.039)." (Quant engine, from prices.csv, `CALC-POWERGRID-rev_1m`, 10 Dec 2026)
 - [F0260] "POWERGRID, its sector's recent performance: value -0.0569, pushing the score down (-0.213)." (Quant engine, from prices.csv, `CALC-POWERGRID-sector_mom_1m`, 10 Dec 2026)
 - [F0262] "POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.034)." (Quant engine, from earnings.csv, `CALC-POWERGRID-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### RELIANCE · Reliance Industries (Energy): no clear edge
+### RELIANCE · Reliance Industries (Energy): slight positive lean
 
-Our estimate: a **50% chance** (about 5 in 10) that RELIANCE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **53% chance** (about 5 in 10) that RELIANCE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight positive lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में RELIANCE के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में RELIANCE के पूरे बाज़ार से बेहतर करने की **53% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का सकारात्मक झुकाव** है।
 
 **Why it might do better**
 - RELIANCE, last month's move (big recent jumps often cool off): value -0.0631, pushing the score up (\+0.165). [F0264]
@@ -1938,11 +2057,12 @@ Our estimate: a **50% chance** (about 5 in 10) that RELIANCE does better than th
 - Counter-point: RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.208). [F0267]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 53%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -1951,6 +2071,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.165) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.128) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.042) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +3 percentage points: that is how Energy stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-RELIANCE-0940d0b6-25e` “3 Oil Stocks That Could Hold Up As Tanker Rates Reshape Crude Markets”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1973,13 +2095,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0265] "RELIANCE, its sector's recent performance: value -0.0569, pushing the score down (-0.213)." (Quant engine, from prices.csv, `CALC-RELIANCE-sector_mom_1m`, 10 Dec 2026)
 - [F0266] "RELIANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0157, pushing the score down (-0.042)." (Quant engine, from prices.csv, `CALC-RELIANCE-idio_vol`, 10 Dec 2026)
 - [F0267] "RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.208)." (Quant engine, from earnings.csv, `CALC-RELIANCE-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### SBILIFE · SBI Life Insurance (Financials): no clear edge
+### SBILIFE · SBI Life Insurance (Financials): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that SBILIFE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **46% chance** (about 5 in 10) that SBILIFE does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में SBILIFE के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में SBILIFE के पूरे बाज़ार से बेहतर करने की **46% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0275]
@@ -1992,14 +2115,15 @@ Our estimate: a **50% chance** (about 5 in 10) that SBILIFE does better than the
 
 **Reasons to be careful**
 - Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0272] [F0270]
-- Counter-point: SBILIFE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081). [F0274]
+- Counter-point: By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0275]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 46%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2008,6 +2132,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.081) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.062) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.024) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -4 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-SBILIFE-2549a95a-275` “SBI Life Insurance Co Ltd (NSE:SBILIFE) Q1 2027 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2020,14 +2146,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0270] "SBILIFE, last month's move (big recent jumps often cool off): value -0.0065, pushing the score down (-0.024)." (Quant engine, from prices.csv, `CALC-SBILIFE-rev_1m`, 10 Dec 2026)
 - [F0271] "SBILIFE, its sector's recent performance: value -0.0411, pushing the score down (-0.135)." (Quant engine, from prices.csv, `CALC-SBILIFE-sector_mom_1m`, 10 Dec 2026)
 - [F0273] "SBILIFE, the latest earnings surprise (markets under-react to earnings at first): value -0.0586, pushing the score down (-0.062)." (Quant engine, from earnings.csv, `CALC-SBILIFE-sue`, 10 Dec 2026)
-- [F0274] "SBILIFE, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081)." (Quant engine, from macro\_events.csv, `CALC-SBILIFE-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### SBIN · State Bank of India (Banking): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that SBIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that SBIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में SBIN के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में SBIN के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - SBIN, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0277]
@@ -2042,11 +2168,12 @@ Our estimate: a **50% chance** (about 5 in 10) that SBIN does better than the ov
 - Counter-point: SBIN, last month's move (big recent jumps often cool off): value \+0.0543, pushing the score down (-0.227). [F0276]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2055,6 +2182,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.232) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.227) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Banking stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-SBIN-657cabb8-0e0` “Google could take stake in TeraWulf’s \$19B AI project”: ignored: material claim (defaults) with no exchange filing or regulator confirmation
@@ -2076,13 +2205,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0278] "SBIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0112, pushing the score up (\+0.232)." (Quant engine, from prices.csv, `CALC-SBIN-idio_vol`, 10 Dec 2026)
 - [F0279] "SBIN, the latest earnings surprise (markets under-react to earnings at first): value \+3.8148, pushing the score up (\+0.511)." (Quant engine, from earnings.csv, `CALC-SBIN-sue`, 10 Dec 2026)
 - [F0276] "SBIN, last month's move (big recent jumps often cool off): value \+0.0543, pushing the score down (-0.227)." (Quant engine, from prices.csv, `CALC-SBIN-rev_1m`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### SHRIRAMFIN · Shriram Finance (Financials): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that SHRIRAMFIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **48% chance** (about 5 in 10) that SHRIRAMFIN does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में SHRIRAMFIN के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में SHRIRAMFIN के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - SHRIRAMFIN, last month's move (big recent jumps often cool off): value -0.0926, pushing the score up (\+0.264). [F0281]
@@ -2095,14 +2225,15 @@ Our estimate: a **50% chance** (about 5 in 10) that SHRIRAMFIN does better than 
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0281] [F0282]
-- Counter-point: SHRIRAMFIN, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081). [F0285]
+- Counter-point: SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.077). [F0284]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 48%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2111,6 +2242,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.135) |
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.081) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.077) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -2 percentage points: that is how Financials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-SHRIRAMFIN-d1487ad5-3df` “MUFG Bank to acquire 20% stake in India’s Shriram Finance for \$4.3bn”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
@@ -2132,6 +2265,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0282] "SHRIRAMFIN, its sector's recent performance: value -0.0411, pushing the score down (-0.135)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-sector_mom_1m`, 10 Dec 2026)
 - [F0283] "SHRIRAMFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.276)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-idio_vol`, 10 Dec 2026)
 - [F0285] "SHRIRAMFIN, the latest RBI decision and how its sector usually reacts: value -0.0036, pushing the score down (-0.081)." (Quant engine, from macro\_events.csv, `CALC-SHRIRAMFIN-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### SUNPHARMA · Sun Pharmaceutical (Healthcare): no clear edge
@@ -2152,10 +2286,11 @@ Our estimate: a **50% chance** (about 5 in 10) that SUNPHARMA does better than t
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0287] [F0290]
-- Counter-point: Novo's patent on semaglutide — used in ​diabetes drug Ozempic and weight-loss treatment Wegovy — expired this year in South Africa, paving the way for drugmakers to flood the market. [F0296]
+- Counter-point: By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines [F0297]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified good news would also flip it.
 
 **How the number was built**
 
@@ -2193,11 +2328,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0290] "SUNPHARMA, the latest earnings surprise (markets under-react to earnings at first): value -1.7135, pushing the score down (-0.306)." (Quant engine, from earnings.csv, `CALC-SUNPHARMA-sue`, 10 Dec 2026)
 
 
-### TATACONSUM · Tata Consumer Products (FMCG): no clear edge
+### TATACONSUM · Tata Consumer Products (FMCG): leans positive
 
-Our estimate: a **50% chance** (about 5 in 10) that TATACONSUM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **55% chance** (about 6 in 10) that TATACONSUM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans positive**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में TATACONSUM के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में TATACONSUM के पूरे बाज़ार से बेहतर करने की **55% संभावना** (10 में से लगभग 6) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **सकारात्मक झुकाव** है।
 
 **Why it might do better**
 - TATACONSUM, its sector's recent performance: value \+0.0280, pushing the score up (\+0.207). [F0299]
@@ -2209,15 +2344,15 @@ Our estimate: a **50% chance** (about 5 in 10) that TATACONSUM does better than 
 - TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.156). [F0300]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0299] [F0298]
 - Counter-point: TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.156). [F0300]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- News alone cannot flip it: by design, news moves our estimate by at most 5 points.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 55%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2226,6 +2361,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.156) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.102) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.025) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +5 percentage points: that is how FMCG stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-TATACONSUM-3f6e54bf-29b` “Tata Starbucks to add up to 100 stores annually in India – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2243,13 +2380,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0302] "TATACONSUM, the latest RBI decision and how its sector usually reacts: value \+0.0112, pushing the score up (\+0.389)." (Quant engine, from macro\_events.csv, `CALC-TATACONSUM-macro`, 10 Dec 2026)
 - [F0298] "TATACONSUM, last month's move (big recent jumps often cool off): value \+0.0167, pushing the score down (-0.102)." (Quant engine, from prices.csv, `CALC-TATACONSUM-rev_1m`, 10 Dec 2026)
 - [F0300] "TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.156)." (Quant engine, from prices.csv, `CALC-TATACONSUM-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### TATASTEEL · Tata Steel (Materials): no clear edge
+### TATASTEEL · Tata Steel (Materials): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that TATASTEEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that TATASTEEL does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में TATASTEEL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में TATASTEEL के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - TATASTEEL, last month's move (big recent jumps often cool off): value -0.1581, pushing the score up (\+0.482). [F0304]
@@ -2260,15 +2398,15 @@ Our estimate: a **50% chance** (about 5 in 10) that TATASTEEL does better than t
 - TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.212). [F0307]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0304] [F0305]
-- Counter-point: TATASTEEL, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0308]
+- Counter-point: TATASTEEL, last month's move (big recent jumps often cool off): value -0.1581, pushing the score up (\+0.482). [F0304]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2277,6 +2415,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | its sector's recent performance | pushes down (-0.278) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.212) |
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.126) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Materials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-TATASTEEL-d7113ea2-de9` “Indian Metals \& Ferro Alloys Ltd (BOM:533047) Q3 2026 Earnings Call…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
@@ -2297,14 +2437,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0305] "TATASTEEL, its sector's recent performance: value -0.0700, pushing the score down (-0.278)." (Quant engine, from prices.csv, `CALC-TATASTEEL-sector_mom_1m`, 10 Dec 2026)
 - [F0306] "TATASTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0170, pushing the score down (-0.126)." (Quant engine, from prices.csv, `CALC-TATASTEEL-idio_vol`, 10 Dec 2026)
 - [F0307] "TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.212)." (Quant engine, from earnings.csv, `CALC-TATASTEEL-sue`, 10 Dec 2026)
-- [F0308] "TATASTEEL, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412)." (Quant engine, from macro\_events.csv, `CALC-TATASTEEL-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### TCS · Tata Consultancy Services (IT): no clear edge
+### TCS · Tata Consultancy Services (IT): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that TCS does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that TCS does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में TCS के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में TCS के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - TCS, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0312]
@@ -2316,14 +2456,15 @@ Our estimate: a **50% chance** (about 5 in 10) that TCS does better than the ove
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0312] [F0311]
-- Counter-point: Trump administration proposes axing grace period for H-1B visa holders after job loss. [F0318]
+- Counter-point: TCS, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0312]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2332,6 +2473,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.216) |
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.014) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how IT stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-TCS-d3e59463-ff5` “Trump administration freezes green cards for Microsoft, IT firms,…”: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
@@ -2353,13 +2496,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0318] "Trump administration proposes axing grace period for H-1B visa holders after job loss." (Reuters, `N-TCS-605cb1a4-3eb`, 10 Sep 2026) [link](https://finance.yahoo.com/news/trump-administration-proposes-waiving-grace-152322715.html)
 - [F0311] "TCS, last month's move (big recent jumps often cool off): value \+0.0508, pushing the score down (-0.216)." (Quant engine, from prices.csv, `CALC-TCS-rev_1m`, 10 Dec 2026)
 - [F0313] "TCS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0200, pushing the score down (-0.303)." (Quant engine, from prices.csv, `CALC-TCS-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### TECHM · Tech Mahindra (IT): no clear edge
+### TECHM · Tech Mahindra (IT): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that TECHM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that TECHM does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में TECHM के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में TECHM के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - India's Tech Mahindra gains as strong deal wins lift growth outlook. [F0325]
@@ -2373,14 +2517,15 @@ Our estimate: a **50% chance** (about 5 in 10) that TECHM does better than the o
 
 **Reasons to be careful**
 - Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0321] [F0320]
-- Counter-point: TECHM, the latest RBI decision and how its sector usually reacts: value -0.0067, pushing the score down (-0.179). [F0324]
+- Counter-point: Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers. [F0326]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2389,6 +2534,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.139) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.020) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how IT stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-TECHM-de702dd4-787` “Did Cisco's New AI and Quantum-Safe Security Alliances Just Shift…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2412,6 +2559,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0320] "TECHM, last month's move (big recent jumps often cool off): value \+0.0278, pushing the score down (-0.139)." (Quant engine, from prices.csv, `CALC-TECHM-rev_1m`, 10 Dec 2026)
 - [F0322] "TECHM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.277)." (Quant engine, from prices.csv, `CALC-TECHM-idio_vol`, 10 Dec 2026)
 - [F0324] "TECHM, the latest RBI decision and how its sector usually reacts: value -0.0067, pushing the score down (-0.179)." (Quant engine, from macro\_events.csv, `CALC-TECHM-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### TITAN · Titan Company (Consumer): no clear edge
@@ -2433,7 +2581,8 @@ Our estimate: a **50% chance** (about 5 in 10) that TITAN does better than the o
 - Counter-point: TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.006). [F0330]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -2464,9 +2613,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### TMPV · Tata Motors Passenger Vehicles (Auto): no clear edge
 
-Our estimate: a **50% chance** (about 5 in 10) that TMPV does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **51% chance** (about 5 in 10) that TMPV does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में TMPV के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में TMPV के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - TMPV, last month's move (big recent jumps often cool off): value -0.1621, pushing the score up (\+0.495). [F0333]
@@ -2482,11 +2631,12 @@ Our estimate: a **50% chance** (about 5 in 10) that TMPV does better than the ov
 - Counter-point: TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.280). [F0335]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 51%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2495,6 +2645,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.230) |
 | its sector's recent performance | pushes down (-0.096) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by +1 percentage points: that is how Auto stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-TMPV-4c9c6c7e-e2d` “Tata Motors Passenger Vehicles Ltd (BOM:500570) Q3 2026 Earnings…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2516,6 +2668,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0337] "TMPV, the latest RBI decision and how its sector usually reacts: value \+0.0016, pushing the score up (\+0.084)." (Quant engine, from macro\_events.csv, `CALC-TMPV-macro`, 10 Dec 2026)
 - [F0334] "TMPV, its sector's recent performance: value -0.0331, pushing the score down (-0.096)." (Quant engine, from prices.csv, `CALC-TMPV-sector_mom_1m`, 10 Dec 2026)
 - [F0335] "TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.280)." (Quant engine, from prices.csv, `CALC-TMPV-idio_vol`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
 ### TRENT · Trent (Consumer): no clear edge
@@ -2538,7 +2691,8 @@ Our estimate: a **50% chance** (about 5 in 10) that TRENT does better than the o
 - Counter-point: TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.219). [F0342]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- One day of verified bad news would also flip it.
 
 **How the number was built**
 
@@ -2562,11 +2716,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0342] "TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.219)." (Quant engine, from earnings.csv, `CALC-TRENT-sue`, 10 Dec 2026)
 
 
-### ULTRACEMCO · UltraTech Cement (Materials): no clear edge
+### ULTRACEMCO · UltraTech Cement (Materials): leans negative
 
-Our estimate: a **50% chance** (about 5 in 10) that ULTRACEMCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **45% chance** (about 4 in 10) that ULTRACEMCO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **leans negative**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में ULTRACEMCO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में ULTRACEMCO के पूरे बाज़ार से बेहतर करने की **45% संभावना** (10 में से लगभग 4) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - India's Ultratech cement tops cost pressures with strong demand. [F0349]
@@ -2579,15 +2733,15 @@ Our estimate: a **50% chance** (about 5 in 10) that ULTRACEMCO does better than 
 - ULTRACEMCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0348]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0344] [F0345]
-- Counter-point: ULTRACEMCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412). [F0348]
+- Counter-point: By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase [F0350]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 3 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 45%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2596,6 +2750,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.244) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.070) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.044) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -5 percentage points: that is how Materials stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-ULTRACEMCO-03ab1df6-ebc` “UltraTech Cement Ltd (BOM:532538) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2610,13 +2766,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0345] "ULTRACEMCO, its sector's recent performance: value -0.0700, pushing the score down (-0.278)." (Quant engine, from prices.csv, `CALC-ULTRACEMCO-sector_mom_1m`, 10 Dec 2026)
 - [F0347] "ULTRACEMCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.0606, pushing the score down (-0.044)." (Quant engine, from earnings.csv, `CALC-ULTRACEMCO-sue`, 10 Dec 2026)
 - [F0348] "ULTRACEMCO, the latest RBI decision and how its sector usually reacts: value -0.0140, pushing the score down (-0.412)." (Quant engine, from macro\_events.csv, `CALC-ULTRACEMCO-macro`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 
-### WIPRO · Wipro (IT): no clear edge
+### WIPRO · Wipro (IT): slight negative lean
 
-Our estimate: a **50% chance** (about 5 in 10) that WIPRO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **47% chance** (about 5 in 10) that WIPRO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **slight negative lean**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में WIPRO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में WIPRO के पूरे बाज़ार से बेहतर करने की **47% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **हल्का नकारात्मक झुकाव** है।
 
 **Why it might do better**
 - WIPRO, last month's move (big recent jumps often cool off): value -0.0245, pushing the score up (\+0.036). [F0351]
@@ -2629,14 +2786,15 @@ Our estimate: a **50% chance** (about 5 in 10) that WIPRO does better than the o
 
 **Reasons to be careful**
 - Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0351] [F0353]
-- Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0356]
+- Counter-point: WIPRO, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0352]
 
 **What would change this view**
-- This is already a coin flip: any new information could tip it either way.
+- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
+- 2 days of verified good news would also flip it.
 
 **How the number was built**
 
-Each research-backed signal pushes the estimate up or down. Quant model alone: 50%.
+Each research-backed signal pushes the estimate up or down. Quant model alone: 47%.
 
 | Signal | Effect on the estimate |
 |---|---|
@@ -2645,6 +2803,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.166) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.093) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.036) |
+
+**The RBI's latest rate decision** was a surprise, and it moved our estimate by -3 percentage points: that is how IT stocks reacted to earlier RBI surprises in this data. The effect fades over the 4 weeks after the decision. [F0001]
 
 **What we ignored, and why**
 - `N-WIPRO-c894cdde-fd8` “CORPWATCH: India's IT giants turn captive tech centres into…”: ignored: material claim (takeover) with no exchange filing or regulator confirmation
@@ -2666,6 +2826,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 - [F0356] "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading." (MT Newswires, `N-WIPRO-8f0012ec-d0d`, 07 Dec 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html)
 - [F0353] "WIPRO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.166)." (Quant engine, from prices.csv, `CALC-WIPRO-idio_vol`, 10 Dec 2026)
 - [F0354] "WIPRO, the latest earnings surprise (markets under-react to earnings at first): value -0.2677, pushing the score down (-0.093)." (Quant engine, from earnings.csv, `CALC-WIPRO-sue`, 10 Dec 2026)
+- [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352)
 
 ---
 *Educational research only, not investment advice. Probabilities are estimates and can be wrong; past patterns do not guarantee future returns. All trades shown are paper trades (no real money) on market data from public sources, which can be delayed or wrong. Do your own research and consider speaking to a SEBI-registered adviser before investing real money.*

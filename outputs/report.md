@@ -35,76 +35,63 @@ Calibration (forecast bucket vs what actually happened):
 
 | Company | Sector | Quant p | News adj. | Final p | View |
 |---|---|---|---|---|---|
-| ADANIENT | Industrials | 0.500 | +0.00 | 0.500 | no clear edge |
-| ADANIPORTS | Industrials | 0.500 | +0.00 | 0.500 | no clear edge |
-| APOLLOHOSP | Healthcare | 0.500 | +0.00 | 0.500 | no clear edge |
-| ASIANPAINT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
-| AXISBANK | Banking | 0.500 | +0.00 | 0.500 | no clear edge |
-| TITAN | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
-| TMPV | Auto | 0.500 | +0.00 | 0.500 | no clear edge |
-| TRENT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
-| ULTRACEMCO | Materials | 0.500 | +0.00 | 0.500 | no clear edge |
-| WIPRO | IT | 0.500 | +0.00 | 0.500 | no clear edge |
+| ITC | FMCG | 0.550 | +0.00 | 0.550 | leans positive |
+| HINDUNILVR | FMCG | 0.550 | +0.00 | 0.550 | leans positive |
+| TATACONSUM | FMCG | 0.550 | +0.00 | 0.550 | leans positive |
+| NESTLEIND | FMCG | 0.550 | +0.00 | 0.550 | leans positive |
+| RELIANCE | Energy | 0.529 | +0.00 | 0.529 | slight positive lean |
+| BHARTIARTL | Telecom | 0.450 | +0.00 | 0.450 | leans negative |
+| JSWSTEEL | Materials | 0.450 | +0.00 | 0.450 | leans negative |
+| HINDALCO | Materials | 0.450 | +0.00 | 0.450 | leans negative |
+| TATASTEEL | Materials | 0.450 | +0.00 | 0.450 | leans negative |
+| ULTRACEMCO | Materials | 0.450 | +0.00 | 0.450 | leans negative |
 
 Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
-Citation check: 346 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
+Citation check: 336 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
 
 ## 3. Paper portfolio
 
 | Company | Sector | Weight | p |
 |---|---|---|---|
-| ADANIENT | Industrials | 1.8% | 0.500 |
-| ADANIPORTS | Industrials | 1.8% | 0.500 |
-| APOLLOHOSP | Healthcare | 1.8% | 0.500 |
-| ASIANPAINT | Consumer | 1.8% | 0.500 |
-| AXISBANK | Banking | 1.8% | 0.500 |
-| BAJAJ-AUTO | Auto | 1.8% | 0.500 |
-| BAJAJFINSV | Financials | 1.8% | 0.500 |
-| BAJFINANCE | Financials | 1.8% | 0.500 |
-| BEL | Industrials | 1.8% | 0.500 |
-| BHARTIARTL | Telecom | 1.8% | 0.500 |
-| CIPLA | Healthcare | 1.8% | 0.500 |
-| COALINDIA | Energy | 1.8% | 0.500 |
-| DRREDDY | Healthcare | 1.8% | 0.500 |
-| EICHERMOT | Auto | 1.8% | 0.500 |
-| ETERNAL | Consumer | 1.8% | 0.500 |
-| GRASIM | Materials | 1.8% | 0.500 |
-| HCLTECH | IT | 1.8% | 0.500 |
-| HDFCBANK | Banking | 1.8% | 0.500 |
-| HDFCLIFE | Financials | 1.8% | 0.500 |
-| HEROMOTOCO | Auto | 1.8% | 0.500 |
-| HINDALCO | Materials | 1.8% | 0.500 |
-| HINDUNILVR | FMCG | 1.8% | 0.500 |
-| ICICIBANK | Banking | 1.8% | 0.500 |
-| INDUSINDBK | Banking | 1.8% | 0.500 |
-| INFY | IT | 1.8% | 0.500 |
-| ITC | FMCG | 1.8% | 0.500 |
-| JIOFIN | Financials | 1.8% | 0.500 |
-| JSWSTEEL | Materials | 1.8% | 0.500 |
-| KOTAKBANK | Banking | 1.8% | 0.500 |
-| LT | Industrials | 1.8% | 0.500 |
-| M-M | Auto | 1.8% | 0.500 |
-| MARUTI | Auto | 1.8% | 0.500 |
-| NESTLEIND | FMCG | 1.8% | 0.500 |
-| NTPC | Energy | 1.8% | 0.500 |
-| ONGC | Energy | 1.8% | 0.500 |
-| POWERGRID | Energy | 1.8% | 0.500 |
-| RELIANCE | Energy | 1.8% | 0.500 |
-| SBILIFE | Financials | 1.8% | 0.500 |
-| SBIN | Banking | 1.8% | 0.500 |
-| SHRIRAMFIN | Financials | 1.8% | 0.500 |
-| SUNPHARMA | Healthcare | 1.8% | 0.500 |
-| TATACONSUM | FMCG | 1.8% | 0.500 |
-| TATASTEEL | Materials | 1.8% | 0.500 |
-| TCS | IT | 1.8% | 0.500 |
-| TECHM | IT | 1.8% | 0.500 |
-| TITAN | Consumer | 1.8% | 0.500 |
-| TMPV | Auto | 1.8% | 0.500 |
-| TRENT | Consumer | 1.8% | 0.500 |
-| ULTRACEMCO | Materials | 1.8% | 0.500 |
-| WIPRO | IT | 1.8% | 0.500 |
-| Cash | | 10.0% | |
+| ITC | FMCG | 7.5% | 0.550 |
+| NESTLEIND | FMCG | 7.5% | 0.550 |
+| TATACONSUM | FMCG | 7.5% | 0.550 |
+| HINDUNILVR | FMCG | 7.5% | 0.550 |
+| ADANIENT | Industrials | 1.6% | 0.508 |
+| AXISBANK | Banking | 1.6% | 0.510 |
+| ASIANPAINT | Consumer | 1.6% | 0.502 |
+| APOLLOHOSP | Healthcare | 1.6% | 0.497 |
+| ADANIPORTS | Industrials | 1.6% | 0.511 |
+| COALINDIA | Energy | 1.6% | 0.514 |
+| DRREDDY | Healthcare | 1.6% | 0.498 |
+| BAJAJ-AUTO | Auto | 1.6% | 0.509 |
+| BAJFINANCE | Financials | 1.6% | 0.473 |
+| ETERNAL | Consumer | 1.6% | 0.502 |
+| EICHERMOT | Auto | 1.6% | 0.514 |
+| HDFCBANK | Banking | 1.6% | 0.510 |
+| HCLTECH | IT | 1.6% | 0.474 |
+| HEROMOTOCO | Auto | 1.6% | 0.511 |
+| ICICIBANK | Banking | 1.6% | 0.514 |
+| BEL | Industrials | 1.6% | 0.514 |
+| CIPLA | Healthcare | 1.6% | 0.497 |
+| INFY | IT | 1.6% | 0.471 |
+| INDUSINDBK | Banking | 1.6% | 0.508 |
+| M-M | Auto | 1.6% | 0.515 |
+| KOTAKBANK | Banking | 1.6% | 0.511 |
+| MARUTI | Auto | 1.6% | 0.514 |
+| NTPC | Energy | 1.6% | 0.520 |
+| ONGC | Energy | 1.6% | 0.515 |
+| LT | Industrials | 1.6% | 0.515 |
+| POWERGRID | Energy | 1.6% | 0.519 |
+| RELIANCE | Energy | 1.6% | 0.529 |
+| SHRIRAMFIN | Financials | 1.6% | 0.481 |
+| SBIN | Banking | 1.6% | 0.508 |
+| SUNPHARMA | Healthcare | 1.6% | 0.498 |
+| TITAN | Consumer | 1.6% | 0.502 |
+| TMPV | Auto | 1.6% | 0.507 |
+| TRENT | Consumer | 1.6% | 0.501 |
+| Cash | | 16.5% | |
 
 Limits: position <= 10% (ok), sector <= 30% (ok), cash >= 10% (ok).
 
@@ -112,12 +99,12 @@ Limits: position <= 10% (ok), sector <= 30% (ok), cash >= 10% (ok).
 
 | Scenario | Portfolio impact |
 |---|---|
-| RBI surprise hike +25bp | -0.12% |
-| RBI surprise hike +50bp | -0.24% |
-| Market falls 10% | -8.54% |
-| Largest sector (Auto) falls 20% | -2.16% |
+| RBI surprise hike +25bp | +0.46% |
+| RBI surprise hike +50bp | +0.92% |
+| Market falls 10% | -7.23% |
+| Largest sector (FMCG) falls 20% | -6.00% |
 
-Monte Carlo (3000 resampled 4-week paths): VaR95 5.49%, expected shortfall 7.02%, P(drawdown > 10%) 0.4%.
+Monte Carlo (3000 resampled 4-week paths): VaR95 5.51%, expected shortfall 6.95%, P(drawdown > 10%) 0.0%.
 
 ### Policy backtest (17 rebalances; walk-forward: each date uses a calibration fitted on earlier dates only)
 

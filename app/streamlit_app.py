@@ -147,8 +147,11 @@ with tab_over:
 
 with tab_co:
     ids = sorted(res.verdicts)
-    # Open on the most eventful card: news moved it most, then the furthest from a coin flip.
-    first = max(ids, key=lambda c: (abs(res.verdicts[c].adjustment), abs(res.verdicts[c].p_final - 0.5)))
+    # Open on the most eventful card: news moved it most, then furthest from a coin flip, then most evidence.
+    def _eventful(c: str) -> tuple:
+        v = res.verdicts[c]
+        return abs(v.adjustment), abs(v.p_final - 0.5), len(v.bull) + len(v.bear), len(v.ignored)
+    first = max(ids, key=_eventful)
     cid = st.selectbox(ui("pick_company", lang), ids, index=ids.index("A12") if "A12" in ids else ids.index(first))
     show_card(cid, res, ds, lang, level)
 
@@ -259,7 +262,7 @@ with tab_shock:
         for r in out.screening.reasons:
             st.write("•", r)
         if not out.influenced:
-            st.success(ui("no_change", lang))
+            st.success(ui("no_change_accepted" if out.screening.usable else "no_change", lang))
         else:
             st.markdown(ui("n_changed", lang, n=len(out.changes)))
             if out.macro_event is not None:

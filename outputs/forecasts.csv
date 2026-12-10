@@ -1,51 +1,51 @@
 company_id,sector,p_quant,adjustment,p_final,stance,score
-ADANIENT,Industrials,0.5,0,0.5,no clear edge,0.1195
-ADANIPORTS,Industrials,0.5,0,0.5,no clear edge,-0.1745
-APOLLOHOSP,Healthcare,0.5,0,0.5,no clear edge,-0.1671
-ASIANPAINT,Consumer,0.5,0,0.5,no clear edge,0.2713
-AXISBANK,Banking,0.5,0,0.5,no clear edge,0.5101
-BAJAJ-AUTO,Auto,0.5,0,0.5,no clear edge,0.4892
-BAJAJFINSV,Financials,0.5,0,0.5,no clear edge,0.2189
-BAJFINANCE,Financials,0.5,0,0.5,no clear edge,-0.4055
-BEL,Industrials,0.5,0,0.5,no clear edge,-0.2163
-BHARTIARTL,Telecom,0.5,0,0.5,no clear edge,-0.3509
-CIPLA,Healthcare,0.5,0,0.5,no clear edge,0.1205
-COALINDIA,Energy,0.5,0,0.5,no clear edge,0.3572
-DRREDDY,Healthcare,0.5,0,0.5,no clear edge,-0.0657
-EICHERMOT,Auto,0.5,0,0.5,no clear edge,-0.3038
-ETERNAL,Consumer,0.5,0,0.5,no clear edge,-0.1778
-GRASIM,Materials,0.5,0,0.5,no clear edge,-0.081
-HCLTECH,IT,0.5,0,0.5,no clear edge,-0.4196
-HDFCBANK,Banking,0.5,0,0.5,no clear edge,0.2335
-HDFCLIFE,Financials,0.5,0,0.5,no clear edge,-0.3097
-HEROMOTOCO,Auto,0.5,0,0.5,no clear edge,-0.2815
-HINDALCO,Materials,0.5,0,0.5,no clear edge,-0.3585
-HINDUNILVR,FMCG,0.5,0,0.5,no clear edge,0.3513
-ICICIBANK,Banking,0.5,0,0.5,no clear edge,0.5835
-INDUSINDBK,Banking,0.5,0,0.5,no clear edge,0.0365
-INFY,IT,0.5,0,0.5,no clear edge,-0.4968
-ITC,FMCG,0.5,0,0.5,no clear edge,0.0549
-JIOFIN,Financials,0.5,0,0.5,no clear edge,0.4473
-JSWSTEEL,Materials,0.5,0,0.5,no clear edge,-0.2564
-KOTAKBANK,Banking,0.5,0,0.5,no clear edge,0.1647
-LT,Industrials,0.5,0,0.5,no clear edge,0.6643
-M-M,Auto,0.5,0,0.5,no clear edge,-0.0192
-MARUTI,Auto,0.5,0,0.5,no clear edge,-0.7112
-NESTLEIND,FMCG,0.5,0,0.5,no clear edge,0.6077
-NTPC,Energy,0.5,0,0.5,no clear edge,0.2743
-ONGC,Energy,0.5,0,0.5,no clear edge,0.2318
-POWERGRID,Energy,0.5,0,0.5,no clear edge,-0.078
-RELIANCE,Energy,0.5,0,0.5,no clear edge,-0.1711
-SBILIFE,Financials,0.5,0,0.5,no clear edge,-0.1619
-SBIN,Banking,0.5,0,0.5,no clear edge,0.8649
-SHRIRAMFIN,Financials,0.5,0,0.5,no clear edge,-0.151
-SUNPHARMA,Healthcare,0.5,0,0.5,no clear edge,0.1686
-TATACONSUM,FMCG,0.5,0,0.5,no clear edge,0.3627
-TATASTEEL,Materials,0.5,0,0.5,no clear edge,-0.5457
-TCS,IT,0.5,0,0.5,no clear edge,-0.4743
-TECHM,IT,0.5,0,0.5,no clear edge,-0.3375
-TITAN,Consumer,0.5,0,0.5,no clear edge,0.343
-TMPV,Auto,0.5,0,0.5,no clear edge,0.4338
-TRENT,Consumer,0.5,0,0.5,no clear edge,-0.5209
-ULTRACEMCO,Materials,0.5,0,0.5,no clear edge,-0.4197
-WIPRO,IT,0.5,0,0.5,no clear edge,-0.1645
+ITC,FMCG,0.55,0,0.55,leans positive,0.0549
+HINDUNILVR,FMCG,0.55,0,0.55,leans positive,0.3513
+TATACONSUM,FMCG,0.55,0,0.55,leans positive,0.3627
+NESTLEIND,FMCG,0.55,0,0.55,leans positive,0.6077
+RELIANCE,Energy,0.5295,0,0.5295,slight positive lean,-0.1711
+NTPC,Energy,0.5197,0,0.5197,no clear edge,0.2743
+POWERGRID,Energy,0.5194,0,0.5194,no clear edge,-0.078
+LT,Industrials,0.5152,0,0.5152,no clear edge,0.6643
+M-M,Auto,0.5146,0,0.5146,no clear edge,-0.0192
+ONGC,Energy,0.5146,0,0.5146,no clear edge,0.2318
+BEL,Industrials,0.5145,0,0.5145,no clear edge,-0.2163
+EICHERMOT,Auto,0.5144,0,0.5144,no clear edge,-0.3038
+COALINDIA,Energy,0.5142,0,0.5142,no clear edge,0.3572
+ICICIBANK,Banking,0.5142,0,0.5142,no clear edge,0.5835
+MARUTI,Auto,0.5138,0,0.5138,no clear edge,-0.7112
+HEROMOTOCO,Auto,0.5115,0,0.5115,no clear edge,-0.2815
+KOTAKBANK,Banking,0.5111,0,0.5111,no clear edge,0.1647
+ADANIPORTS,Industrials,0.5108,0,0.5108,no clear edge,-0.1745
+HDFCBANK,Banking,0.5102,0,0.5102,no clear edge,0.2335
+AXISBANK,Banking,0.5098,0,0.5098,no clear edge,0.5101
+BAJAJ-AUTO,Auto,0.5095,0,0.5095,no clear edge,0.4892
+INDUSINDBK,Banking,0.5085,0,0.5085,no clear edge,0.0365
+SBIN,Banking,0.5082,0,0.5082,no clear edge,0.8649
+ADANIENT,Industrials,0.5077,0,0.5077,no clear edge,0.1195
+TMPV,Auto,0.5075,0,0.5075,no clear edge,0.4338
+TITAN,Consumer,0.5025,0,0.5025,no clear edge,0.343
+ASIANPAINT,Consumer,0.5023,0,0.5023,no clear edge,0.2713
+ETERNAL,Consumer,0.502,0,0.502,no clear edge,-0.1778
+TRENT,Consumer,0.501,0,0.501,no clear edge,-0.5209
+DRREDDY,Healthcare,0.4978,0,0.4978,no clear edge,-0.0657
+SUNPHARMA,Healthcare,0.4976,0,0.4976,no clear edge,0.1686
+APOLLOHOSP,Healthcare,0.4975,0,0.4975,no clear edge,-0.1671
+CIPLA,Healthcare,0.4973,0,0.4973,no clear edge,0.1205
+SHRIRAMFIN,Financials,0.4808,0,0.4808,no clear edge,-0.151
+HCLTECH,IT,0.4739,0,0.4739,slight negative lean,-0.4196
+BAJFINANCE,Financials,0.4727,0,0.4727,slight negative lean,-0.4055
+INFY,IT,0.4714,0,0.4714,slight negative lean,-0.4968
+TECHM,IT,0.4699,0,0.4699,slight negative lean,-0.3375
+TCS,IT,0.4688,0,0.4688,slight negative lean,-0.4743
+WIPRO,IT,0.4682,0,0.4682,slight negative lean,-0.1645
+BAJAJFINSV,Financials,0.4664,0,0.4664,slight negative lean,0.2189
+HDFCLIFE,Financials,0.4662,0,0.4662,slight negative lean,-0.3097
+JIOFIN,Financials,0.4651,0,0.4651,slight negative lean,0.4473
+SBILIFE,Financials,0.4615,0,0.4615,slight negative lean,-0.1619
+GRASIM,Materials,0.45,0,0.45,leans negative,-0.081
+BHARTIARTL,Telecom,0.45,0,0.45,leans negative,-0.3509
+JSWSTEEL,Materials,0.45,0,0.45,leans negative,-0.2564
+HINDALCO,Materials,0.45,0,0.45,leans negative,-0.3585
+TATASTEEL,Materials,0.45,0,0.45,leans negative,-0.5457
+ULTRACEMCO,Materials,0.45,0,0.45,leans negative,-0.4197

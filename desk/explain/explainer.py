@@ -91,7 +91,8 @@ def _cited_ids(v: Verdict, limit: int | None = None) -> list[str]:
     cited: list[str] = []
     for p in v.bull[:limit] + v.bear[:limit] + v.skeptic[:limit]:
         cited += [i for i in p.fact_ids if i not in cited]
-    return cited + [i for i in v.adjustment_facts if i not in cited]
+    cited += [i for i in v.adjustment_facts if i not in cited]
+    return cited + [i for i in v.macro_facts if i not in cited]
 
 
 def source_line(store: EvidenceStore, fact_id: str) -> str:
@@ -128,6 +129,9 @@ def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en"
     if level == "detailed" and drivers:
         lines += [f"**{t('how_built', lang)}**", "", t("how_built_note", lang, pq=pct(v.p_quant)), "",
                   *_drivers_table(drivers, lang), ""]
+    if v.macro_facts:
+        lines += [t("macro_moved", lang, adj=f"{v.macro_effect * 100:+.0f}", sector=md_escape(sector)) + " "
+                  + " ".join(f"[{i}]" for i in v.macro_facts), ""]
     if v.adjustment:
         lines += [t("news_moved", lang, adj=f"{v.adjustment * 100:+.0f}", pq=pct(v.p_quant)) + " "
                   + " ".join(f"[{i}]" for i in v.adjustment_facts), ""]

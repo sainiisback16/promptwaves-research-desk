@@ -86,7 +86,7 @@ flowchart LR
 | Price / 52-week high | + | George & Hwang 2004 |
 | Idiosyncratic volatility | − | Ang, Hodrick, Xing & Zhang 2006 |
 | Earnings surprise (SUE), full weight 60 days, bumped near the next results | + | Bernard & Thomas 1989 |
-| RBI surprise × sector sensitivity (event study on the dataset's own past RBI moves) | + | Bernanke & Kuttner 2005; RBI WP 03/2024 |
+| RBI surprise × sector sensitivity (event study on the dataset's own past RBI moves), applied as a capped probability shift Φ(μ/σ) − 0.5 outside the calibration, so a real RBI shock always moves forecasts | + | Bernanke & Kuttner 2005; RBI WP 03/2024 |
 
 * **Equal weights**, not fitted ones: combining weak forecasts 1/N beat every single predictor and even
   "smart" weights in Rapach, Strauss & Zhou (2010); with ~50 stocks we cannot afford to learn weights.
@@ -102,6 +102,7 @@ flowchart LR
 | Check | Result |
 |---|---|
 | Walk-forward Brier, 850 forecasts | **0.250** (coin flip 0.25, base rate 0.2514). The past signals had no out-of-sample edge on large caps, so the calibrator shrinks every forecast to 50% instead of pretending (λ = 0) |
+| Today's forecasts (10 Dec 2026) | The RBI's 4 Dec hike (+50 bp, +25 bp expected) is a fresh surprise, so each stock moves by its sector's measured reaction to earlier RBI surprises (capped at ±5 points, cited): 21 of 50 now lean, FMCG up, IT, financials, materials and telecom down |
 | Same test on 10 years (2016–2026, 5,560 forecasts) | Brier 0.2500, λ = 0 again: no 4-week edge in these signals for large caps, so the desk does not invent one |
 | Signal check on real data | 6-month and 3-month momentum *reversed* in 2024–26 (IC −0.08, −0.07); the sign gate dropped them automatically |
 | Policy backtest (17 walk-forward rebalances, Jul 2025 to Nov 2026) | **+4.8%**, Sharpe 0.31, max drawdown 8.8% vs NIFTY 50 +1.3%, Sharpe 0.14, max drawdown 13.4% (information ratio +0.34) |

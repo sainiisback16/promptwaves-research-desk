@@ -56,6 +56,8 @@ class Verdict:
     skeptic: list[Point] = field(default_factory=list)
     ignored: list[dict] = field(default_factory=list)
     unsupported: list[dict] = field(default_factory=list)  # agent claims dropped by the support checker
+    macro_effect: float = 0.0                               # part of p_quant from a recent RBI surprise
+    macro_facts: list[str] = field(default_factory=list)    # the RBI statement it cites
 
 
 def _sheet(facts: list[Fact]) -> str:
