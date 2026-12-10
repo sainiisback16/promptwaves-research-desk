@@ -102,6 +102,7 @@ flowchart LR
 | Check | Result |
 |---|---|
 | Walk-forward Brier, 850 forecasts | **0.250** (coin flip 0.25, base rate 0.2514). The past signals had no out-of-sample edge on large caps, so the calibrator shrinks every forecast to 50% instead of pretending (λ = 0) |
+| Same test on 10 years (2016–2026, 5,560 forecasts) | Brier 0.2500, λ = 0 again: no 4-week edge in these signals for large caps, so the desk does not invent one |
 | Signal check on real data | 6-month and 3-month momentum *reversed* in 2024–26 (IC −0.08, −0.07); the sign gate dropped them automatically |
 | Policy backtest (17 walk-forward rebalances, Jul 2025 to Nov 2026) | **+4.8%**, Sharpe 0.31, max drawdown 8.8% vs NIFTY 50 +1.3%, Sharpe 0.14, max drawdown 13.4% (information ratio +0.34) |
 | Monte Carlo (3,000 resampled 4-week paths) | VaR95 5.5%, expected shortfall 7.0%, P(drawdown > 10%) 0.4% |

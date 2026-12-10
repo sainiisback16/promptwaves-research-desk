@@ -177,6 +177,12 @@ repo decisions (`scripts/fetch_live.py`, `data/live/`). Three findings changed t
 gate dropped them. The remaining signals had no out-of-sample skill, so the walk-forward λ shrank every
 probability to 50%. We tried flipping the momentum signs, IC weighting and no gate. All four variants
 scored the same 0.2500, so none was kept: fitting signs to the same two years would be overfitting.
+*Robustness check:* the same engine on ten years of prices (2016 to 2026, 48 of today's NIFTY 50 stocks that
+traded through the period, 5,560 walk-forward forecasts; `python scripts/fetch_live.py --out data/live10
+--start 2016-01-01`) also gives Brier 0.2500 and λ = 0, with every signal's rank IC within ±0.03. So the 50%
+forecasts are not an artefact of a short sample: these textbook signals do not predict 4-week moves of
+India's largest stocks, and a calibrated desk should say "no clear edge" instead of inventing one. The only
+forecasts that move are those with recent verified company news (±2 points per day, capped at ±5).
 
 **Portfolio: from all cash to core–satellite.** With every probability at 50%, the rule-based sizer held
 nothing, which is safe but useless. Policies, walk-forward on live data:

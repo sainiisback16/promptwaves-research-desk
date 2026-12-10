@@ -633,9 +633,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### DRREDDY · Dr. Reddy's Laboratories (Healthcare): no clear edge
 
-Our estimate: a **48% chance** (about 5 in 10) that DRREDDY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **50% chance** (about 5 in 10) that DRREDDY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में DRREDDY के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में DRREDDY के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - DRREDDY, its sector's recent performance: value \+0.0148, pushing the score up (\+0.141). [F0087]
@@ -651,8 +651,7 @@ Our estimate: a **48% chance** (about 5 in 10) that DRREDDY does better than the
 - Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading. [F0093]
 
 **What would change this view**
-- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
-- One day of verified good news would also flip it.
+- This is already a coin flip: any new information could tip it either way.
 
 **How the number was built**
 
@@ -665,8 +664,6 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.070) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.029) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.022) |
-
-**Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0093]
 
 **What we ignored, and why**
 - `N-DRREDDY-7ec0b905-be4` “Dr. Reddy's Laboratories Q4 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -1281,9 +1278,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### INFY · Infosys (IT): no clear edge
 
-Our estimate: a **48% chance** (about 5 in 10) that INFY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **50% chance** (about 5 in 10) that INFY does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में INFY के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में INFY के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - INFY, its sector's recent performance: value \+0.0342, pushing the score up (\+0.237). [F0177]
@@ -1298,8 +1295,7 @@ Our estimate: a **48% chance** (about 5 in 10) that INFY does better than the ov
 - Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0181]
 
 **What would change this view**
-- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
-- One day of verified good news would also flip it.
+- This is already a coin flip: any new information could tip it either way.
 
 **How the number was built**
 
@@ -1312,8 +1308,6 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
 | last month's move (big recent jumps often cool off) | pushes down (-0.169) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.058) |
-
-**Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0181]
 
 **What we ignored, and why**
 - `N-INFY-22c76b4f-fa3` “Infosys (INFY) Q2 2027 Earnings Call Transcript”: not used (unconfirmed): low-trust source (rss) and no official corroboration
@@ -2620,9 +2614,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### WIPRO · Wipro (IT): no clear edge
 
-Our estimate: a **48% chance** (about 5 in 10) that WIPRO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **50% chance** (about 5 in 10) that WIPRO does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में WIPRO के पूरे बाज़ार से बेहतर करने की **48% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में WIPRO के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
 - WIPRO, last month's move (big recent jumps often cool off): value -0.0245, pushing the score up (\+0.036). [F0351]
@@ -2638,8 +2632,7 @@ Our estimate: a **48% chance** (about 5 in 10) that WIPRO does better than the o
 - Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0356]
 
 **What would change this view**
-- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
-- One day of verified good news would also flip it.
+- This is already a coin flip: any new information could tip it either way.
 
 **How the number was built**
 
@@ -2652,8 +2645,6 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.166) |
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.093) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.036) |
-
-**Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0356]
 
 **What we ignored, and why**
 - `N-WIPRO-c894cdde-fd8` “CORPWATCH: India's IT giants turn captive tech centres into…”: ignored: material claim (takeover) with no exchange filing or regulator confirmation

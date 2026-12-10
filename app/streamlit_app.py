@@ -147,7 +147,9 @@ with tab_over:
 
 with tab_co:
     ids = sorted(res.verdicts)
-    cid = st.selectbox(ui("pick_company", lang), ids, index=ids.index("A12") if "A12" in ids else 0)
+    # Open on the most eventful card: news moved it most, then the furthest from a coin flip.
+    first = max(ids, key=lambda c: (abs(res.verdicts[c].adjustment), abs(res.verdicts[c].p_final - 0.5)))
+    cid = st.selectbox(ui("pick_company", lang), ids, index=ids.index("A12") if "A12" in ids else ids.index(first))
     show_card(cid, res, ds, lang, level)
 
 with tab_port:

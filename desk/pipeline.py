@@ -51,6 +51,7 @@ class Desk:
     def __init__(self, ds: Dataset, llm: LLM | None = None, engine: QuantEngine | None = None):
         self.ds = ds
         support.set_company_ids(ds.company_ids)
+        support.set_company_names({c: ds.name_of(c) for c in ds.company_ids})
         self.llm = llm or LLM()
         self.engine = engine or QuantEngine(ds)
 

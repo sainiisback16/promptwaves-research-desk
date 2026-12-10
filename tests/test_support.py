@@ -41,3 +41,20 @@ def test_real_tickers_are_checked_once_registered():
         assert support.check("EPS rose this quarter.", ["EPS rose this quarter for the bank."]).supported
     finally:
         support.set_company_ids([])
+
+
+def test_news_must_name_the_company_to_move_a_forecast():
+    """A market wrap tagged to a stock by the news feed is not news about that stock."""
+    from desk.evidence import support as S
+    S.set_company_names({"INFY": "Infosys", "ASIANPAINT": "Asian Paints", "TMPV": "Tata Motors Passenger Vehicles",
+                         "TATASTEEL": "Tata Steel", "LT": "Larsen & Toubro"})
+    try:
+        assert S.mentions_company("Infosys wins a $1 billion deal", "INFY")
+        assert not S.mentions_company("Asian equities traded in the US decline", "INFY")
+        assert not S.mentions_company("Asian equities traded in the US decline", "ASIANPAINT")
+        assert S.mentions_company("Tata Motors launches a new EV", "TMPV")
+        assert not S.mentions_company("Tata group stocks fell", "TATASTEEL")
+        assert not S.mentions_company("Ltd firms reported results", "LT")
+        assert S.mentions_company("anything", "UNREGISTERED")       # no names known: never filter
+    finally:
+        S.set_company_names({})

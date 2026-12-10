@@ -35,6 +35,43 @@ def set_company_ids(ids: list[str] | set[str]) -> None:
     _KNOWN_IDS = frozenset(i for i in ids if isinstance(i, str) and len(i) >= 2)
 
 
+_ALIASES: dict[str, re.Pattern] = {}
+# First words that are ordinary English or shared ("Asian equities", "State of the market"): never aliases alone.
+_GENERIC_FIRST = {"axis", "asian", "state", "power", "coal", "oil", "bharat", "hero", "sun", "tech", "eternal",
+                  "dr", "jio", "tata", "hdfc", "sbi", "bajaj", "adani", "kotak", "the"}
+
+
+def _norm(text: str) -> str:
+    return re.sub(r"[.'’]", "", text.lower())
+
+
+def set_company_names(names: dict[str, str | None]) -> None:
+    """Register each company's name so news can be checked for actually naming the company.
+    Aliases: the ticker, the full name, a name in brackets, the first two words of a long name
+    ("Tata Motors"), and a distinctive first word ("Infosys", "Wipro")."""
+    _ALIASES.clear()
+    known = {c: n for c, n in names.items() if isinstance(n, str) and n.strip()}   # mock data has no names
+    firsts = [(_norm(n).split() or [""])[0] for n in known.values()]
+    for cid, name in known.items():
+        base = _norm(re.sub(r"\(.*?\)", "", name)).split()
+        alts = {_norm(name), " ".join(base)} | {_norm(x) for x in re.findall(r"\((.*?)\)", name)}
+        if len(base) >= 3 and base[1].isalpha():
+            alts.add(" ".join(base[:2]))
+        if base and len(base[0]) >= 4 and base[0] not in _GENERIC_FIRST and firsts.count(base[0]) == 1:
+            alts.add(base[0])
+        words = "|".join(re.escape(a) for a in sorted(alts, key=len, reverse=True) if a)
+        ticker = rf"\b{re.escape(cid)}\b"
+        _ALIASES[cid] = re.compile(rf"(?:{ticker})|(?i:\b(?:{words})s?\b)" if words else ticker)
+
+
+def mentions_company(text: str, cid: str | None) -> bool:
+    """True if the text names the company (or no names are registered, as in unit tests)."""
+    if cid is None or cid not in _ALIASES:
+        return True
+    rx = _ALIASES[cid]
+    return bool(rx.search(text) or rx.search(_norm(text)))
+
+
 def company_ids_in(text: str) -> set[str]:
     found = set(_CID.findall(text))
     if _KNOWN_IDS:

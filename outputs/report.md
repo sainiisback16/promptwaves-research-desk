@@ -41,10 +41,10 @@ Calibration (forecast bucket vs what actually happened):
 | ASIANPAINT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
 | AXISBANK | Banking | 0.500 | +0.00 | 0.500 | no clear edge |
 | TITAN | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
+| TMPV | Auto | 0.500 | +0.00 | 0.500 | no clear edge |
 | TRENT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
-| DRREDDY | Healthcare | 0.500 | -0.02 | 0.480 | no clear edge |
-| INFY | IT | 0.500 | -0.02 | 0.480 | no clear edge |
-| WIPRO | IT | 0.500 | -0.02 | 0.480 | no clear edge |
+| ULTRACEMCO | Materials | 0.500 | +0.00 | 0.500 | no clear edge |
+| WIPRO | IT | 0.500 | +0.00 | 0.500 | no clear edge |
 
 Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
@@ -66,7 +66,7 @@ Citation check: 346 agent claims kept, each verified against the passages it cit
 | BHARTIARTL | Telecom | 1.8% | 0.500 |
 | CIPLA | Healthcare | 1.8% | 0.500 |
 | COALINDIA | Energy | 1.8% | 0.500 |
-| DRREDDY | Healthcare | 1.8% | 0.480 |
+| DRREDDY | Healthcare | 1.8% | 0.500 |
 | EICHERMOT | Auto | 1.8% | 0.500 |
 | ETERNAL | Consumer | 1.8% | 0.500 |
 | GRASIM | Materials | 1.8% | 0.500 |
@@ -78,7 +78,7 @@ Citation check: 346 agent claims kept, each verified against the passages it cit
 | HINDUNILVR | FMCG | 1.8% | 0.500 |
 | ICICIBANK | Banking | 1.8% | 0.500 |
 | INDUSINDBK | Banking | 1.8% | 0.500 |
-| INFY | IT | 1.8% | 0.480 |
+| INFY | IT | 1.8% | 0.500 |
 | ITC | FMCG | 1.8% | 0.500 |
 | JIOFIN | Financials | 1.8% | 0.500 |
 | JSWSTEEL | Materials | 1.8% | 0.500 |
@@ -103,7 +103,7 @@ Citation check: 346 agent claims kept, each verified against the passages it cit
 | TMPV | Auto | 1.8% | 0.500 |
 | TRENT | Consumer | 1.8% | 0.500 |
 | ULTRACEMCO | Materials | 1.8% | 0.500 |
-| WIPRO | IT | 1.8% | 0.480 |
+| WIPRO | IT | 1.8% | 0.500 |
 | Cash | | 10.0% | |
 
 Limits: position <= 10% (ok), sector <= 30% (ok), cash >= 10% (ok).

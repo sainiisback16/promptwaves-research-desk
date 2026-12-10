@@ -15,6 +15,9 @@
 - Optional Grossman–Zhou drawdown control, tested and left off (it lowered live Sharpe).
 - Interest-rate news tagged to a company ("RBI raised the repo rate") no longer counts as good or bad company
   news: "raised" read as positive and moved HDFC Bank +2 points, double counting the macro signal.
+- A news item moves a forecast only if the cited sentence names the company (ticker, name, or a distinctive
+  short name such as "Tata Motors"). Yahoo tags market wraps ("Asian equities traded in the US decline") to
+  individual stocks; they had moved INFY, WIPRO and DRREDDY −2 points. Filings and company releases are exempt.
 - "What we ignored" shows the most serious items first, with headlines: 3 in Simple, 10 in Detailed, then a
   count (live cards had up to 25). A blocked document's words are never echoed.
 - Wording: the "never de-anonymise" rule is replaced by "name and link every source"; the disclaimer says

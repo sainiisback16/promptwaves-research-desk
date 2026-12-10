@@ -135,10 +135,16 @@ def _signal_label(f: Fact) -> str:
     return head.split(", ", 1)[1] if ", " in head else head
 
 
+MEDIA_TYPES = ("wire", "rss", "social")
+
+
 def event_adjustment(facts: list[Fact], as_of: pd.Timestamp) -> tuple[float, list[str]]:
+    # Media items move a forecast only if the cited sentence names the company: a market wrap
+    # ("Asian equities decline") tagged to a stock by the feed is not news about that stock.
     recent = [f for f in facts
               if (as_of - pd.Timestamp(f.date).normalize()).days <= EVENT_WINDOW_DAYS
-              and f.stance != 0 and f.kind in EVENT_KINDS]
+              and f.stance != 0 and f.kind in EVENT_KINDS
+              and (f.source_type not in MEDIA_TYPES or support.mentions_company(f.passage, f.company_id))]
     # One event is often reported twice (wire + exchange filing): count each day once.
     by_day: dict[str, int] = {}
     for f in recent:
