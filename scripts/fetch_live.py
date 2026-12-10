@@ -5,7 +5,8 @@
 
 Sources (see README "Data sources"):
   * Prices, volumes, the NIFTY 50 index (^NSEI), reported quarterly EPS and company news:
-    Yahoo Finance via the open-source `yfinance` library (personal / research use, per Yahoo's terms).
+    Yahoo Finance via the open-source `yfinance` library (personal / research use, per Yahoo's terms);
+    news only from TRUSTED_PUBLISHERS, plus The Economic Times and Moneycontrol RSS feeds.
   * RBI policy decisions: RBI Monetary Policy Committee statements; dates, moves and market
     expectations are listed below with the page each one was checked against.
 
@@ -14,12 +15,15 @@ index (^NSEI) is a price index (no dividends), so stocks and index are compared 
 Dividend-adjusted stock prices would "beat the index" by roughly the dividend yield for free.
 
 The snapshot is committed so the app and the judges see exactly what the forecasts were made on.
-Network: query1/query2.finance.yahoo.com, fc.yahoo.com, nexus-finance-prod.media.yahoo.com.
+Network: query1/query2.finance.yahoo.com, fc.yahoo.com, nexus-finance-prod.media.yahoo.com, and for RSS
+economictimes.indiatimes.com and www.moneycontrol.com (skipped with a warning if unreachable).
 """
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
+import re
 import sys
 from datetime import UTC, datetime
 from pathlib import Path
@@ -27,6 +31,8 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:  # run as `python scripts/fetch_live.py`: make `desk` importable
+    sys.path.insert(0, str(ROOT))
 
 # 50 large NSE stocks (the NIFTY 50 constituents as of 2025). id = NSE symbol, made loader-safe.
 # (yahoo symbol, company id, display name, sector)
@@ -89,40 +95,68 @@ MIN_COVERAGE = 0.8   # drop a stock with prices on fewer than 80% of index tradi
 # where a source states one; otherwise it equals the move (no surprise assumed). Meetings we could not
 # confirm (June and August 2026) are left out rather than guessed.
 RBI_POLICY = "https://www.rbi.org.in/Scripts/Annualpolicy.aspx"
+# Every MPC decision from Jan 2024 to the snapshot date. The decision and the repo rate come from the
+# RBI's own Monetary Policy Statement (linked where the exact release was found; otherwise the RBI's
+# policy archive). RBI does not publish market expectations, so `expected` is the consensus of a
+# pre-meeting economists' poll, and the last field says which one. Only two meetings were surprises:
+# June 2025 (50 bp cut, 25 expected) and December 2026 (50 bp hike, 25 expected).
+# date, change_bps, expected_bps, repo after, official release, where the expectation comes from
+BS = "https://www.business-standard.com/"
+PDF = "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/"
 RBI_DECISIONS = [
-    # date, change_bps, expected_bps, repo after, url checked against
-    ("2024-02-08", 0, 0, 6.50, RBI_POLICY),
-    ("2024-04-05", 0, 0, 6.50, "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57735"),
-    ("2024-06-07", 0, 0, 6.50, "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58136"),
-    ("2024-08-08", 0, 0, 6.50, RBI_POLICY),
-    ("2024-10-09", 0, 0, 6.50, RBI_POLICY),
-    ("2024-12-06", 0, 0, 6.50, RBI_POLICY),
-    ("2025-02-07", -25, -25, 6.25,
-     "https://www.business-standard.com/finance/news/rbi-rate-cut-february-2025-sanjay-malhotra-125020700479_1.html"),
-    ("2025-04-09", -25, -25, 6.00,
-     "https://www.business-standard.com/finance/news/rbi-rate-cut-april-2025-governor-sanjay-malhotra-repo-rate-125040900306_1.html"),
-    ("2025-06-06", -50, -25, 5.50, RBI_POLICY),
-    ("2025-08-06", 0, 0, 5.50,
-     "https://www.business-standard.com/finance/news/rbi-mpc-august-2025-monetary-policy-repo-rate-gdp-inflation-stance-125080600237_1.html"),
-    ("2025-10-01", 0, 0, 5.50, RBI_POLICY),
-    ("2025-12-05", -25, -25, 5.25,
-     "https://www.business-standard.com/amp/finance/news/rbi-mpc-december-2025-rate-cut-announcement-sanjay-malhotra-cpi-inflation-125120500161_1.html"),
-    ("2026-02-06", 0, 0, 5.25, RBI_POLICY),
-    ("2026-04-08", 0, 0, 5.25,
-     "https://www.newsonair.gov.in/rbi-to-announce-its-first-bi-monthly-monetary-policy-statement-for-financial-year-2026-27-today"),
-    ("2026-10-07", 25, 25, 5.50,
-     "https://www.outlookmoney.com/banking/rbi-repo-rate-2026-how-many-times-has-the-central-bank-changed-interest-rates"),
-    ("2026-12-04", 50, 25, 6.00,
-     "https://www.forbesindia.com/business/economy/rbi-mpc-live-repo-rate-inflation-gdp-december-2026-governor-sanjay-malhotra-rate-decision-liveblog/3001352"),
+    ("2024-02-08", 0, 0, 6.50, RBI_POLICY, "consensus hold (not linked)"),
+    ("2024-04-05", 0, 0, 6.50, "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=57735",
+     "consensus hold (not linked)"),
+    ("2024-06-07", 0, 0, 6.50, "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58136",
+     "consensus hold (not linked)"),
+    ("2024-08-08", 0, 0, 6.50, RBI_POLICY, "consensus hold (not linked)"),
+    ("2024-10-09", 0, 0, 6.50, RBI_POLICY, "consensus hold (not linked)"),
+    ("2024-12-06", 0, 0, 6.50, PDF + "PR1646070ADDB4ACC74D7C9D2A0AB85963802D.PDF",
+     "consensus hold (not linked)"),
+    ("2025-02-07", -25, -25, 6.25, RBI_POLICY,
+     BS + "finance/news/bs-poll-rbi-expected-to-reduce-policy-repo-rate-by-25-basis-points-125020200562_1.html"),
+    ("2025-04-09", -25, -25, 6.00, RBI_POLICY,
+     BS + "economy/news/rbi-s-monetary-policy-bs-poll-shows-unanimous-view-for-25-bps-rate-cut-125033000440_1.html"),
+    ("2025-06-06", -50, -25, 5.50, RBI_POLICY,
+     BS + "finance/news/rbi-monetary-policy-25-bp-repo-rate-cut-on-the-cards-shows-bs-poll-125060100415_1.html"),
+    ("2025-08-06", 0, 0, 5.50, PDF + "PR84135FBEA1DD00D4D5BA6DA6CB3A94539C6.PDF",
+     BS + "finance/news/rbi-mpc-likely-to-keep-repo-rate-unchanged-business-standard-poll-125080300774_1.html"),
+    ("2025-10-01", 0, 0, 5.50, PDF + "PR1216AA76708ADDD44FCFB57ABA32DC5BBEE0.PDF",
+     BS + "economy/news/rbi-s-mpc-expected-to-keep-repo-rate-unchanged-business-standard-poll-125092800407_1.html"),
+    ("2025-12-05", -25, -25, 5.25, PDF + "PR16331051154700094ACFB40DE08AE141531C.PDF",
+     BS + "finance/news/rbi-expected-to-cut-interest-rate-to-5-25-as-inflation-drops-poll-125112700084_1.html"
+     " (Reuters poll; Business Standard's own poll expected a hold)"),
+    ("2026-02-06", 0, 0, 5.25, PDF + "PR20530D3EAF28B417497981BA800A7B3C0DCC.PDF",
+     BS + "finance/news/rbi-to-keep-interest-rates-steady-at-5-25-through-2026-reuters-poll-126012900085_1.html"),
+    ("2026-04-08", 0, 0, 5.25, PDF + "PR36179ED854C2504530A4E69A95E76CF144.PDF",
+     "same Reuters poll (Jan 2026): hold through 2026"),
+    ("2026-06-05", 0, 0, 5.25, PDF + "PR3855508EB4A59FF46F9B57BBA200AA250B8.PDF",
+     "same Reuters poll (Jan 2026): hold through 2026"),
+    ("2026-08-05", 0, 0, 5.25, PDF + "PR80907599DE5FD164918A49085C9D6270116.PDF",
+     "Reuters poll: 68 of 72 economists expected a hold"),
+    ("2026-10-07", 25, 25, 5.50, RBI_POLICY, "poll: 20 of 21 economists expected a 25 bp hike"),
+    ("2026-12-04", 50, 25, 6.00, RBI_POLICY,
+     "Reuters, 4 Dec 2026 (in this snapshot): 'an unexpectedly large 50 basis points'"),
 ]
 
-# Established news organisations: their stories count as attributed wire copy. Everything else from
-# the Yahoo feed is treated as an ordinary web source (rss) and has to pass the rumour screen.
-WIRE_PUBLISHERS = {
-    "reuters", "bloomberg", "press trust of india", "pti", "mt newswires", "associated press", "dow jones",
-    "the economic times", "economic times", "business standard", "mint", "livemint", "moneycontrol",
-    "the hindu businessline", "financial times", "cnbc", "cnbc-tv18", "ndtv profit", "the hindu",
+# News comes only from established newsrooms. The Yahoo feed also carries US stock-picking and SEO sites
+# (GuruFocus, Simply Wall St, Zacks, MarketBeat...), which add noise, not facts about Indian companies:
+# they are dropped at the door. A smaller attack surface is also a manipulation defence.
+TRUSTED_PUBLISHERS = {
+    "reuters", "press trust of india", "pti", "bloomberg", "mt newswires", "the economic times", "economic times",
+    "moneycontrol", "business standard", "mint", "livemint", "cnbc-tv18", "ndtv profit", "the hindu businessline",
+    "financial express", "the hindu", "the wall street journal", "wsj", "financial times", "barrons.com",
 }
+# Indian business-news RSS feeds (economictimes.indiatimes.com, www.moneycontrol.com must be reachable).
+# Items are matched to companies by name, like the desk does for citations (desk.evidence.support).
+RSS_FEEDS = [
+    ("The Economic Times", "https://economictimes.indiatimes.com/markets/stocks/news/rssfeeds/2146842.cms"),
+    ("The Economic Times", "https://economictimes.indiatimes.com/markets/stocks/earnings/rssfeeds/2143429.cms"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/business.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/results.xml"),
+    ("Moneycontrol", "https://www.moneycontrol.com/rss/buzzingstocks.xml"),
+]
+MAX_COMPANIES_PER_STORY = 2   # a story naming many companies is a market wrap, not company news
 
 
 def _rbi_text(change: int, repo: float) -> str:
@@ -135,7 +169,7 @@ def _rbi_text(change: int, repo: float) -> str:
 
 def rbi_tables() -> tuple[pd.DataFrame, list[dict]]:
     rows, docs = [], []
-    for day, change, expected, repo, url in RBI_DECISIONS:
+    for day, change, expected, repo, url, _expectation in RBI_DECISIONS:
         doc_id = f"RBI-{day}"
         rows.append({"date": day, "event": "rbi_policy", "rate_change_bps": change, "expected_bps": expected,
                      "doc_id": doc_id})
@@ -208,14 +242,63 @@ def fetch_news(yf, kept: set[str], per_company: int = 20) -> list[dict]:
                 continue
             seen.add((nid, cid))
             publisher = _clean((c.get("provider") or {}).get("displayName"), 80) or "Yahoo Finance"
+            if publisher.lower() not in TRUSTED_PUBLISHERS:
+                continue
             url = ((c.get("canonicalUrl") or {}).get("url") or (c.get("clickThroughUrl") or {}).get("url") or "")
             docs.append({"doc_id": f"N-{cid}-{nid}", "date": day.replace("Z", ""), "kind": "news",
                          "source": publisher,
-                         "source_type": "wire" if publisher.lower() in WIRE_PUBLISHERS else "rss",
+                         "source_type": "wire",
                          "title": title, "text": f"{title}. {summary}".strip() if summary else title,
                          "company_id": cid, "author": None,
                          "url": url if url.startswith("https://") and len(url) < 500 else None})
     return docs
+
+
+def parse_rss(xml_text: str, publisher: str, names: dict[str, str]) -> list[dict]:
+    """RSS 2.0 items -> documents for the companies each item names (at most MAX_COMPANIES_PER_STORY)."""
+    from email.utils import parsedate_to_datetime
+
+    from defusedxml import ElementTree
+
+    from desk.evidence import support
+    support.set_company_names(dict(names))
+    docs = []
+    for item in ElementTree.fromstring(xml_text).iter("item"):
+        title = _clean(item.findtext("title"), 300)
+        summary = _clean(re.sub(r"<[^>]{0,500}>", " ", item.findtext("description") or ""), 1200)
+        link = _clean(item.findtext("link"), 500)
+        try:
+            day = parsedate_to_datetime(item.findtext("pubDate") or "").astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%S")
+        except (TypeError, ValueError):
+            continue
+        text = f"{title}. {summary}".strip(". ") if summary else title
+        named = [cid for cid in names if support.mentions_company(text, cid)]
+        if not title or not named or len(named) > MAX_COMPANIES_PER_STORY:
+            continue
+        key = hashlib.sha1(f"{publisher}|{title}".encode()).hexdigest()[:12]  # noqa: S324 (an id, not security)
+        for cid in named:
+            docs.append({"doc_id": f"N-{cid}-{key}", "date": day, "kind": "news", "source": publisher,
+                         "source_type": "wire", "title": title, "text": text, "company_id": cid, "author": None,
+                         "url": link if link.startswith("https://") else None})
+    return docs
+
+
+def fetch_rss(names: dict[str, str], timeout: float = 20.0) -> list[dict]:
+    import urllib.request
+    docs: list[dict] = []
+    for publisher, url in RSS_FEEDS:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "research-desk/1.0"})  # noqa: S310
+            with urllib.request.urlopen(req, timeout=timeout) as resp:  # noqa: S310 (fixed https URLs)
+                docs += parse_rss(resp.read(2_000_000).decode("utf-8", "replace"), publisher, names)
+        except Exception as exc:  # noqa: BLE001  one unreachable feed must not stop the snapshot
+            print(f"  rss {url}: {type(exc).__name__}: {str(exc)[:80]}", file=sys.stderr)
+    seen, out = set(), []
+    for d in docs:
+        if d["doc_id"] not in seen:
+            seen.add(d["doc_id"])
+            out.append(d)
+    return out
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -239,6 +322,9 @@ def main(argv: list[str] | None = None) -> int:
     earnings = fetch_earnings(yf, kept, index["date"].iloc[0])
     print("news...")
     news = fetch_news(yf, kept)
+    print("rss (Economic Times, Moneycontrol)...")
+    rss = fetch_rss({cid: name for _, cid, name, _ in UNIVERSE if cid in kept})
+    news += rss
     macro, rbi_docs = rbi_tables()
     first, last = index["date"].iloc[0], index["date"].iloc[-1]
     macro = macro[(macro["date"] >= first) & (macro["date"] <= last)]
@@ -255,8 +341,11 @@ def main(argv: list[str] | None = None) -> int:
             fh.write(json.dumps(d, ensure_ascii=False) + "\n")
     meta = {"fetched_at_utc": datetime.now(UTC).strftime("%Y-%m-%d %H:%M"), "first_day": first, "last_day": last,
             "companies": len(kept), "dropped": dropped, "trading_days": len(index),
-            "earnings_rows": len(earnings), "news_items": len(news), "rbi_decisions": len(rbi_docs),
-            "sources": {"prices_news_earnings": "Yahoo Finance via yfinance", "rbi": "RBI MPC statements"}}
+            "earnings_rows": len(earnings), "news_items": len(news), "rss_items": len(rss),
+            "rbi_decisions": len(rbi_docs),
+            "sources": {"prices_earnings": "Yahoo Finance via yfinance",
+                        "news": "trusted publishers in the Yahoo feed (TRUSTED_PUBLISHERS) + ET and Moneycontrol RSS",
+                        "rbi": "RBI Monetary Policy Statements; expectations from pre-meeting polls"}}
     (out / "snapshot.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     print(json.dumps(meta, indent=1))
     return 0

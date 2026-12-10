@@ -125,3 +125,11 @@ def test_interest_rate_news_has_no_company_tone():
     assert stance_of("The Indian central bank raised its benchmark repo rate by 50 basis points.") == 0
     assert stance_of("The company raised its guidance after record growth.") == 1
     assert stance_of("Net profit fell on weak demand.") == -1
+
+
+def test_a_banks_own_rate_change_keeps_its_tone():
+    """Only central-bank decisions are neutral; a bank changing its own deposit rates is company news."""
+    from desk.evidence.store import stance_of
+    assert stance_of("HDFC Bank raises interest rates on deposits after strong growth.") == 1
+    assert stance_of("RBI's surprise rate hike leaves the strong rupee steady.") == 0
+    assert stance_of("The MPC kept the policy rate unchanged; growth stays strong.") == 0

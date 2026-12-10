@@ -1,242 +1,10 @@
 [
  {
-  "doc_id": "N-HINDUNILVR-cb66374b-e75",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-SHRIRAMFIN-929d181d-d65",
   "company_id": "SHRIRAMFIN",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-d1487ad5-3df",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-b6da6330-8bb",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-087c2804-644",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJ-AUTO-69effb03-636",
-  "company_id": "BAJAJ-AUTO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCLIFE-34b3515b-2ed",
-  "company_id": "HDFCLIFE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-89af39ab-791",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-96c45ef0-1d0",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-17a4287e-fd6",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ULTRACEMCO-03ab1df6-ebc",
-  "company_id": "ULTRACEMCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-b88545e1-528",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-870022db-355",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-c3ed6ee3-bf2",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-57b6d3ef-db1",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HEROMOTOCO-86c706f6-821",
-  "company_id": "HEROMOTOCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJFINANCE-c8bf3c00-2ce",
-  "company_id": "BAJFINANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-4c9c6c7e-e2d",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-d7113ea2-de9",
-  "company_id": "TATASTEEL",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisitions) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TITAN-0c4cb823-cde",
-  "company_id": "TITAN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisitions) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-GRASIM-2cb7ec66-ee4",
-  "company_id": "GRASIM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-7010859d-22c",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-d00cf6eb-0a3",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-365ad5b8-743",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-cdce4436-660",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-EICHERMOT-d662a071-f9a",
-  "company_id": "EICHERMOT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-62ef6c96-6d9",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-52549d93-f43",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-b9e1f98f-806",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-54fd7cc4-b5f",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -264,180 +32,11 @@
   ]
  },
  {
-  "doc_id": "N-BHARTIARTL-d285ce45-81c",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-134b7527-cb3",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-3b8729e7-db8",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-ef7105f0-24d",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-8fd5dca2-7ee",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-f79b9cba-89c",
-  "company_id": "JIOFIN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisitions) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-4bde1a57-5b5",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-CIPLA-5969d609-26d",
   "company_id": "CIPLA",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-3685f7f7-243",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-a5c5b619-523",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-0e4041d1-bb7",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration",
-   "unattributed ('sources say' / 'people familiar')"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-0dce1b1b-883",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-dd0d7f0f-d29",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-bf11a327-d84",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-8d4a7ab1-d94",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-8bf75220-f81",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-58bec8b0-8d0",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-16829458-de6",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-16829458-de6",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCLIFE-f2de6253-a77",
-  "company_id": "HDFCLIFE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-57c0bae0-716",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-cc5ced15-92c",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -449,310 +48,6 @@
   ]
  },
  {
-  "doc_id": "N-ETERNAL-e0260222-918",
-  "company_id": "ETERNAL",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (penalty) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-INDUSINDBK-783a2784-cbc",
-  "company_id": "INDUSINDBK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-413e4215-3b3",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-f5d889a7-669",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-18968041-71d",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-9fc5a5d1-9e4",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisition) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-e5912e66-6d0",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire, acquiring) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-bd449d02-bac",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire, merger) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-61bd90f8-c27",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-c20ae98c-50a",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (merger) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-ULTRACEMCO-fe2ad61a-1c0",
-  "company_id": "ULTRACEMCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-c9d57216-1c3",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-86d62897-819",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-35af29e7-dba",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-c1e0adfd-c28",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-73b0633f-637",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-7059cb01-293",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-f0c8c548-3b8",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-f3e338e2-a4e",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-5c8630f5-342",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-b22287f8-83b",
-  "company_id": "KOTAKBANK",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisitions) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-afe258f3-418",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquired, delisted) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-e5ba1eb6-5a0",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TITAN-569fcafb-c7e",
-  "company_id": "TITAN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-0f5b2d52-911",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-7ec0b905-be4",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-2e8d369f-478",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-093fdca0-ce2",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-1935ba1d-580",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-04fcff45-580",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-b1b61309-a26",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-5b0c8fb5-d1d",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-EICHERMOT-5f18d98a-9f9",
-  "company_id": "EICHERMOT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-APOLLOHOSP-db882b49-9e5",
-  "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-c6610bb7-789",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-a6a3458d-7f9",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-26eb3ffc-467",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-52781c16-96a",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-APOLLOHOSP-919e2cfe-90f",
   "company_id": "APOLLOHOSP",
   "verdict": "verified",
@@ -761,51 +56,11 @@
   ]
  },
  {
-  "doc_id": "N-ASIANPAINT-1e604930-1c4",
-  "company_id": "ASIANPAINT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-70b2dffc-b44",
-  "company_id": "ADANIPORTS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (fraud) with no exchange filing or regulator confirmation"
-  ]
- },
- {
   "doc_id": "N-DRREDDY-65dbd595-f79",
   "company_id": "DRREDDY",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-APOLLOHOSP-103b14f6-3c6",
-  "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-APOLLOHOSP-002160f9-dba",
-  "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-3f6e54bf-29b",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -825,14 +80,6 @@
   ]
  },
  {
-  "doc_id": "N-M-M-0da63f25-a9d",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-DRREDDY-b04fd156-869",
   "company_id": "DRREDDY",
   "verdict": "verified",
@@ -846,14 +93,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-a0470692-ef0",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire, acquisition) with no exchange filing or regulator confirmation"
   ]
  },
  {
@@ -873,70 +112,6 @@
   ]
  },
  {
-  "doc_id": "N-M-M-23479b20-877",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-fa813034-29b",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-ef32a3e8-d1f",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-32862a8a-b1f",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-1349ee51-b26",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-1e2163e8-ffe",
-  "company_id": "KOTAKBANK",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-074946dd-6cf",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-2fb3aa45-586",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-HCLTECH-c0f84cfd-ffb",
   "company_id": "HCLTECH",
   "verdict": "verified",
@@ -953,43 +128,11 @@
   ]
  },
  {
-  "doc_id": "N-M-M-060c88ea-7e8",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-0bd08957-c8d",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-SUNPHARMA-ea6981a3-1b9",
   "company_id": "SUNPHARMA",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-0fa3b91b-e04",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-GRASIM-1230f0b3-406",
-  "company_id": "GRASIM",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisition) with no exchange filing or regulator confirmation"
   ]
  },
  {
@@ -1017,35 +160,11 @@
   ]
  },
  {
-  "doc_id": "N-KOTAKBANK-5924db17-a16",
-  "company_id": "KOTAKBANK",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisitions) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-19cb8e03-3dd",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-ULTRACEMCO-b50d6969-894",
   "company_id": "ULTRACEMCO",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-M-M-2bf77194-4ee",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1081,14 +200,6 @@
   ]
  },
  {
-  "doc_id": "N-AXISBANK-74937a74-6a8",
-  "company_id": "AXISBANK",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (merger) with no exchange filing or regulator confirmation"
-  ]
- },
- {
   "doc_id": "N-NESTLEIND-9ee78e11-9b5",
   "company_id": "NESTLEIND",
   "verdict": "verified",
@@ -1105,43 +216,11 @@
   ]
  },
  {
-  "doc_id": "N-HEROMOTOCO-d0859302-305",
-  "company_id": "HEROMOTOCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-INDUSINDBK-1146015f-bd4",
   "company_id": "INDUSINDBK",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-a71c28e8-4a6",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-010b1898-f9f",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INDUSINDBK-3520f68a-a55",
-  "company_id": "INDUSINDBK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1151,22 +230,6 @@
   "reasons": [
    "low-trust source (wire) and no official corroboration",
    "unattributed ('sources say' / 'people familiar')"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-d6acb566-528",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-ca0fdad6-38a",
-  "company_id": "SUNPHARMA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (merger) with no exchange filing or regulator confirmation"
   ]
  },
  {
@@ -1186,27 +249,11 @@
   ]
  },
  {
-  "doc_id": "N-EICHERMOT-2b5ef8ec-9a7",
-  "company_id": "EICHERMOT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-SBILIFE-e016ee78-375",
   "company_id": "SBILIFE",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-3497fd6e-6db",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1234,46 +281,6 @@
   ]
  },
  {
-  "doc_id": "N-SBILIFE-2549a95a-275",
-  "company_id": "SBILIFE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-cc3d867c-c32",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-c9c95974-906",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-0f5b7a21-4d2",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-6e33c5be-24b",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-ETERNAL-beb67d73-fbe",
   "company_id": "ETERNAL",
   "verdict": "rejected",
@@ -1287,46 +294,6 @@
   "verdict": "rejected",
   "reasons": [
    "material claim (resigned) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-LT-bfd02f10-184",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-b3ae42cb-06a",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-de702dd4-787",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-15bf9fbf-22d",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-395ff35d-c21",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1354,14 +321,6 @@
   ]
  },
  {
-  "doc_id": "N-EICHERMOT-4f8a511b-256",
-  "company_id": "EICHERMOT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-M-M-a1437c83-458",
   "company_id": "M-M",
   "verdict": "verified",
@@ -1378,51 +337,11 @@
   ]
  },
  {
-  "doc_id": "N-LT-8f490d73-459",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-BAJFINANCE-e9b04981-e75",
   "company_id": "BAJFINANCE",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-LT-61d3dd25-af7",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-61d3dd25-af7",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJFINANCE-28a444f4-cc8",
-  "company_id": "BAJFINANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ASIANPAINT-550f8e57-8f2",
-  "company_id": "ASIANPAINT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1432,22 +351,6 @@
   "reasons": [
    "low-trust source (wire) and no official corroboration",
    "unattributed ('sources say' / 'people familiar')"
-  ]
- },
- {
-  "doc_id": "N-NTPC-7a4b772c-d98",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-7682764c-398",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1475,62 +378,6 @@
   ]
  },
  {
-  "doc_id": "N-BAJFINANCE-ae8e8ed6-5b2",
-  "company_id": "BAJFINANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJFINSV-ae8e8ed6-5b2",
-  "company_id": "BAJAJFINSV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-2cf5c837-ba6",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-2cf5c837-ba6",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-e97b5b9f-3e3",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-955fd023-4ec",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-406019cd-30a",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-JIOFIN-44964070-799",
   "company_id": "JIOFIN",
   "verdict": "verified",
@@ -1555,38 +402,6 @@
   ]
  },
  {
-  "doc_id": "N-LT-d3e93e40-acf",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-0f448926-561",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJ-AUTO-2d6a0320-716",
-  "company_id": "BAJAJ-AUTO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HEROMOTOCO-58305332-f50",
-  "company_id": "HEROMOTOCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-ETERNAL-cef10461-84c",
   "company_id": "ETERNAL",
   "verdict": "verified",
@@ -1600,14 +415,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-cc6f848d-b6d",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1659,47 +466,6 @@
   ]
  },
  {
-  "doc_id": "N-HEROMOTOCO-546af89d-c74",
-  "company_id": "HEROMOTOCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-97f633cc-81e",
-  "company_id": "POWERGRID",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration",
-   "hype language: 3x"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-f3cd8d2d-5e7",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TITAN-dab18319-a02",
-  "company_id": "TITAN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-d7e55983-d52",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-COALINDIA-da6a2f2d-1ce",
   "company_id": "COALINDIA",
   "verdict": "rejected",
@@ -1715,30 +481,6 @@
   "reasons": [
    "material claim (acquiring) with no exchange filing or regulator confirmation",
    "unattributed ('sources say' / 'people familiar')"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-007b2ca2-3d7",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-COALINDIA-e11418af-3d6",
-  "company_id": "COALINDIA",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquiring) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-e11418af-3d6",
-  "company_id": "HINDALCO",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquiring) with no exchange filing or regulator confirmation"
   ]
  },
  {
@@ -1763,14 +505,6 @@
   "verdict": "rejected",
   "reasons": [
    "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-GRASIM-9248be7b-4a5",
-  "company_id": "GRASIM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1806,94 +540,6 @@
   ]
  },
  {
-  "doc_id": "N-JIOFIN-6ae4c209-d13",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-3a6a3faa-360",
-  "company_id": "JIOFIN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-JIOFIN-c4519b28-15f",
-  "company_id": "JIOFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-APOLLOHOSP-0777a667-5d8",
-  "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-b57c0ba6-7cf",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-9a5e2569-93d",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-0a93cde1-cef",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-b7c18f21-d53",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-370905db-7da",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-31bc8a0b-b84",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-f695b6fc-2a9",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-AXISBANK-4cd07a08-cc3",
   "company_id": "AXISBANK",
   "verdict": "verified",
@@ -1907,14 +553,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-M-M-f126fd34-63c",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -1951,349 +589,12 @@
   ]
  },
  {
-  "doc_id": "N-TECHM-7275c649-e3a",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-58fc397a-4eb",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-2d438ccc-508",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-2d438ccc-508",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-f6a9dc32-64e",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-a04293dc-cc4",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-5d8158c9-5a1",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-c196421e-7e1",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-2f4550b3-d1e",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-05c276c4-836",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-4dcd93fb-951",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-GRASIM-0483d8e3-536",
-  "company_id": "GRASIM",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquisition) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TECHM-83159ff9-671",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-c7075245-66b",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-812cb897-2c4",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-cc836883-144",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-d60f7fbc-fe0",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INDUSINDBK-90845353-046",
-  "company_id": "INDUSINDBK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-d120120f-fb3",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration",
-   "hype language: rocket"
-  ]
- },
- {
-  "doc_id": "N-TECHM-57466a94-c1b",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-05100ead-f05",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-c09a3d69-007",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-ONGC-43216ce8-c45",
   "company_id": "ONGC",
   "verdict": "unverified",
   "reasons": [
    "low-trust source (wire) and no official corroboration",
    "unattributed ('sources say' / 'people familiar')"
-  ]
- },
- {
-  "doc_id": "N-TCS-1f9be33d-a93",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-c3a69140-da7",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-193e465f-fbe",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-9b6ff233-052",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-701ecddc-0a3",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-dc98208f-9f3",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-dc98208f-9f3",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-04241ee2-fd1",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-04241ee2-fd1",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-bb816f2a-088",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-bb816f2a-088",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-a9969986-631",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-a9969986-631",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-4a8ffcab-637",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-4a8ffcab-637",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-129a67f9-29d",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-129a67f9-29d",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-b63ee377-706",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-ac1d070c-858",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-9b6944e5-caf",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -2321,283 +622,11 @@
   ]
  },
  {
-  "doc_id": "N-KOTAKBANK-700fdbdb-b5d",
-  "company_id": "KOTAKBANK",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-LT-01929d22-c9b",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-e685d705-896",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-c5bb0cf8-4af",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-7b254c37-9fb",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-db9ae7e8-383",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-87d00dcc-43a",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-c30d0634-2c7",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-a7ccfbde-08b",
-  "company_id": "ADANIPORTS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-fbf294c3-4d9",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-ff1a99b1-503",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-97658696-5cf",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJFINSV-be17cde0-c0b",
-  "company_id": "BAJAJFINSV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-19eb541d-5e0",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-36bf7552-a47",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-19d445dc-45a",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-19d445dc-45a",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJFINSV-364f06bd-261",
-  "company_id": "BAJAJFINSV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-d03eb08b-699",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-COALINDIA-fa3a5297-f66",
-  "company_id": "COALINDIA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-d48e75f4-7ef",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-b8a4f87c-6f4",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-ab8ce108-fd2",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-ab8ce108-fd2",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-AXISBANK-cdb7ab65-b0d",
   "company_id": "AXISBANK",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-3e492f8d-d22",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-f3d9476b-f20",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-02648493-9bc",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-08682cac-231",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-08682cac-231",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-5f08564f-a49",
-  "company_id": "ADANIPORTS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-cb0ce643-058",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-cb0ce643-058",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-49c96a76-9ed",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-49c96a76-9ed",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -2609,35 +638,11 @@
   ]
  },
  {
-  "doc_id": "N-BHARTIARTL-5544a9c3-2a9",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-COALINDIA-a95f02ab-486",
-  "company_id": "COALINDIA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-a95f02ab-486",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-BHARTIARTL-ca8e5a5e-5ce",
   "company_id": "BHARTIARTL",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -2657,30 +662,6 @@
   ]
  },
  {
-  "doc_id": "N-TCS-3ecfbb39-6ea",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-5ac5ee8d-5d9",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-5ac5ee8d-5d9",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-BHARTIARTL-e631351f-ca8",
   "company_id": "BHARTIARTL",
   "verdict": "verified",
@@ -2689,195 +670,11 @@
   ]
  },
  {
-  "doc_id": "N-HCLTECH-aaf10b0d-30b",
-  "company_id": "HCLTECH",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspension) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TCS-aaf10b0d-30b",
-  "company_id": "TCS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspension) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-0940d0b6-25e",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-f6507fd1-ab9",
-  "company_id": "HCLTECH",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspension) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TCS-f6507fd1-ab9",
-  "company_id": "TCS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspension) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-d463accd-812",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-d5a45c28-e46",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-aa84e961-438",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-9249d2b4-d9a",
-  "company_id": "HCLTECH",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspended) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TCS-9249d2b4-d9a",
-  "company_id": "TCS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (suspended) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-d7d0e9e8-e9c",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-7e744b22-794",
-  "company_id": "POWERGRID",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquires) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-e86de8c8-7cb",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-faa80d9c-67c",
-  "company_id": "POWERGRID",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquires) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-eb2c5aa9-d0b",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-8b8a65af-857",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-b7d637ed-dc8",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-ca6a7ad3-59e",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-RELIANCE-8480df11-c55",
   "company_id": "RELIANCE",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SHRIRAMFIN-8fbf2725-190",
-  "company_id": "SHRIRAMFIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-daea3da9-4da",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-28f2b2d7-150",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-CIPLA-7f97b1e5-2ab",
-  "company_id": "CIPLA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-3c6f755b-4a5",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -2886,94 +683,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-12c434ef-c84",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-f6879a2a-6d9",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NESTLEIND-f6879a2a-6d9",
-  "company_id": "NESTLEIND",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SUNPHARMA-5a5f8c8c-230",
-  "company_id": "SUNPHARMA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-3439c792-25a",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-20d237fc-e84",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-76a3411a-eea",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-ed499047-a46",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-25bd20d9-94f",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-6d82f12f-935",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-ede7c25c-8ef",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -2993,219 +702,11 @@
   ]
  },
  {
-  "doc_id": "N-HCLTECH-1450b4ab-4aa",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-WIPRO-4af8aad5-944",
   "company_id": "WIPRO",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-SBIN-424a0b36-e23",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-f3b11e5f-478",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-07562eef-75a",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-e7e7fc13-083",
-  "company_id": "ADANIPORTS",
-  "verdict": "quarantined",
-  "reasons": [
-   "prompt injection: written as an instruction to an AI reader (imperative, second_person)"
-  ]
- },
- {
-  "doc_id": "N-LT-e7e7fc13-083",
-  "company_id": "LT",
-  "verdict": "quarantined",
-  "reasons": [
-   "prompt injection: written as an instruction to an AI reader (imperative, second_person)"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-73171e14-2e8",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-357688eb-4cb",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-22c76b4f-fa3",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-856f2a58-534",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-2669bc44-cf9",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-6ddcd9c5-143",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-b16de126-a1e",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJFINSV-2820989c-163",
-  "company_id": "BAJAJFINSV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-244828cf-4dd",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-9d9c7d34-57d",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-57689fc4-638",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-36147336-cd4",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-7fc1b976-d76",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-7fc1b976-d76",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-cd32f95e-32a",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-537887fc-ac1",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-c8bd0c9a-495",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-86e940e3-04e",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-5f37f7b2-a7b",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-7377c47a-e6c",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -3233,123 +734,11 @@
   ]
  },
  {
-  "doc_id": "N-ETERNAL-c3282629-a01",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-d763bebb-3a8",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-1d38f7b0-d38",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-72b40d3e-838",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-df07ffe7-19e",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-3ee50680-772",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-SBIN-fa2595d1-227",
   "company_id": "SBIN",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-SBIN-ce42c6a6-6fc",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-2f86c679-ed3",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-46b8135c-b46",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-MARUTI-79c9bde5-1af",
-  "company_id": "MARUTI",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-cf09671b-056",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJAJFINSV-fa1a6b2b-6dd",
-  "company_id": "BAJAJFINSV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-a79ec443-a9c",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-850308ae-a16",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -3369,43 +758,19 @@
   ]
  },
  {
-  "doc_id": "N-SBIN-657cabb8-0e0",
-  "company_id": "SBIN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (defaults) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TITAN-f1537983-7cf",
-  "company_id": "TITAN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-APOLLOHOSP-eae58bbe-804",
   "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-580c9fac-af8",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
   "doc_id": "N-APOLLOHOSP-0d19db9b-5e5",
   "company_id": "APOLLOHOSP",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -3414,134 +779,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-SBIN-babd8895-bdc",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-93ad5528-b0f",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-5ecb77a3-315",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-b4f8f955-45a",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-b4f8f955-45a",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TECHM-84847f75-f2d",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-db1f0d89-25d",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-dcfdf29c-fcd",
-  "company_id": "TATASTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-81f03447-c13",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-0caebb14-76d",
-  "company_id": "POWERGRID",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-fb6d29e0-44b",
-  "company_id": "POWERGRID",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-fedbe811-8e3",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BEL-6c047d3d-749",
-  "company_id": "BEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-4fc76c6e-dbb",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-5a2986b5-37a",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-4a833a4e-e4a",
-  "company_id": "POWERGRID",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -3561,46 +798,6 @@
   ]
  },
  {
-  "doc_id": "N-AXISBANK-46df184a-cfc",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-46df184a-cfc",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-46df184a-cfc",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-025b3f82-0ab",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-LT-bf97e4cd-6f7",
-  "company_id": "LT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-INFY-f4c501aa-048",
   "company_id": "INFY",
   "verdict": "verified",
@@ -3614,126 +811,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-BHARTIARTL-04b7bff1-5b9",
-  "company_id": "BHARTIARTL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-267bf16b-898",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-0862e93e-7b5",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-384c4189-513",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-384c4189-513",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-384c4189-513",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-AXISBANK-27c0e1b6-c0b",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-27c0e1b6-c0b",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-b6da5b6c-0b8",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-df0f2556-729",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ETERNAL-e375a989-18a",
-  "company_id": "ETERNAL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDUNILVR-b15715b6-b1f",
-  "company_id": "HINDUNILVR",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-ec45fb5e-752",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-ee20c2da-411",
-  "company_id": "ADANIPORTS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TMPV-196485fe-841",
-  "company_id": "TMPV",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -3769,38 +846,6 @@
   ]
  },
  {
-  "doc_id": "N-RELIANCE-35d1cebf-b38",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-M-M-891049a4-43a",
-  "company_id": "M-M",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-f82c2b70-c19",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-BAJFINANCE-e155b120-980",
-  "company_id": "BAJFINANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-DRREDDY-55b8574b-bb2",
   "company_id": "DRREDDY",
   "verdict": "verified",
@@ -3811,33 +856,17 @@
  {
   "doc_id": "N-M-M-8430ea94-119",
   "company_id": "M-M",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-046b4e0d-71f",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
   "doc_id": "N-M-M-6e9f3395-06b",
   "company_id": "M-M",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-78513c20-340",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -3849,115 +878,11 @@
   ]
  },
  {
-  "doc_id": "N-INFY-2df4e09d-36a",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-HDFCBANK-60268c39-167",
   "company_id": "HDFCBANK",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-0f629b6e-269",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-b31adca3-43a",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-c894cdde-fd8",
-  "company_id": "HCLTECH",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (takeover) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TCS-c894cdde-fd8",
-  "company_id": "TCS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (takeover) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-c894cdde-fd8",
-  "company_id": "WIPRO",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (takeover) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TATASTEEL-7ea99d57-bd1",
-  "company_id": "TATASTEEL",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (acquire) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-c9e1004e-6ef",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-082acc35-6d0",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-9f2292be-fda",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-9f2292be-fda",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-9f2292be-fda",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TCS-80b09b8b-44e",
-  "company_id": "TCS",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -3969,35 +894,11 @@
   ]
  },
  {
-  "doc_id": "N-HDFCBANK-02b651a6-48b",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-TATACONSUM-e6a131c2-e5c",
-  "company_id": "TATACONSUM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-WIPRO-867cdbaf-2d2",
   "company_id": "WIPRO",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-ac857ace-b8a",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -4025,155 +926,19 @@
   ]
  },
  {
-  "doc_id": "N-SBIN-c6dff85f-fbb",
-  "company_id": "SBIN",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (scam) with no exchange filing or regulator confirmation"
-  ]
- },
- {
-  "doc_id": "N-TECHM-051a12b3-912",
-  "company_id": "TECHM",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-25587f12-07e",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HINDALCO-be95ce91-f38",
-  "company_id": "HINDALCO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-71d25ec0-a9d",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-KOTAKBANK-7d385e1b-4a4",
-  "company_id": "KOTAKBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-7d385e1b-4a4",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-KOTAKBANK-89b85ae0-b86",
   "company_id": "KOTAKBANK",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
   "doc_id": "N-SBIN-89b85ae0-b86",
   "company_id": "SBIN",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-894ed493-fb8",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-fea7bc68-f2e",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-675e5f3d-045",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-c07f78c1-468",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-11b250ae-8a9",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-9d526a48-f37",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-5cd89290-a70",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-d063586a-e1e",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-d063586a-e1e",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-0fcfa841-b70",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -4193,62 +958,6 @@
   ]
  },
  {
-  "doc_id": "N-SBIN-2c584d1a-ba4",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-2719afb2-c21",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-f6ad78d4-1c1",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-fffbb2f4-9b1",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-2bb4a0a5-3c0",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-COALINDIA-7adbf233-c06",
-  "company_id": "COALINDIA",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-NTPC-7adbf233-c06",
-  "company_id": "NTPC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-DRREDDY-ec32cc69-b7f",
   "company_id": "DRREDDY",
   "verdict": "verified",
@@ -4265,22 +974,6 @@
   ]
  },
  {
-  "doc_id": "N-ONGC-a7dcffcb-42c",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-0bf30130-325",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-DRREDDY-101c6167-069",
   "company_id": "DRREDDY",
   "verdict": "verified",
@@ -4291,33 +984,25 @@
  {
   "doc_id": "N-BHARTIARTL-b688a260-927",
   "company_id": "BHARTIARTL",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
   "doc_id": "N-ETERNAL-b688a260-927",
   "company_id": "ETERNAL",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
   "doc_id": "N-HDFCBANK-b688a260-927",
   "company_id": "HDFCBANK",
-  "verdict": "unverified",
+  "verdict": "verified",
   "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HCLTECH-33d86939-30d",
-  "company_id": "HCLTECH",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
+   "established wire service, routine (non-material) news"
   ]
  },
  {
@@ -4337,139 +1022,11 @@
   ]
  },
  {
-  "doc_id": "N-AXISBANK-616ecc40-88e",
-  "company_id": "AXISBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-139373c8-3b8",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-139373c8-3b8",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-SBIN-139373c8-3b8",
-  "company_id": "SBIN",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-RELIANCE-59711a2c-aad",
-  "company_id": "RELIANCE",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
   "doc_id": "N-ICICIBANK-cdf80368-9e3",
   "company_id": "ICICIBANK",
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-WIPRO-08c39c12-318",
-  "company_id": "WIPRO",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-d80f85a4-a53",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-d80f85a4-a53",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ONGC-9274ecf7-0ab",
-  "company_id": "ONGC",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-1ab17f91-e4f",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-093a4170-27c",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-POWERGRID-6aaefebc-7bb",
-  "company_id": "POWERGRID",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-DRREDDY-83c41089-bd0",
-  "company_id": "DRREDDY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-HDFCBANK-64e4e50c-c84",
-  "company_id": "HDFCBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-0611b20c-785",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIPORTS-c337fabe-120",
-  "company_id": "ADANIPORTS",
-  "verdict": "rejected",
-  "reasons": [
-   "material claim (bankrupt) with no exchange filing or regulator confirmation"
   ]
  },
  {
@@ -4486,38 +1043,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-ea3c1792-0f8",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-INFY-c81e5cad-bf0",
-  "company_id": "INFY",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-5108bde2-019",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ICICIBANK-205564c4-c5d",
-  "company_id": "ICICIBANK",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  },
  {
@@ -4558,22 +1083,6 @@
   "verdict": "verified",
   "reasons": [
    "established wire service, routine (non-material) news"
-  ]
- },
- {
-  "doc_id": "N-JSWSTEEL-b268a128-b2f",
-  "company_id": "JSWSTEEL",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
-  ]
- },
- {
-  "doc_id": "N-ADANIENT-38f0fb3d-8bb",
-  "company_id": "ADANIENT",
-  "verdict": "unverified",
-  "reasons": [
-   "low-trust source (rss) and no official corroboration"
   ]
  }
 ]

@@ -2,56 +2,56 @@
  "forecast": {
   "pooled": {
    "n": 6500,
-   "brier": 0.24999341352505186,
-   "log_loss": 0.6931506684529477,
-   "ece": 0.016337554321325755,
-   "brier_skill_vs_reference": 0.0009010454785670641,
+   "brier": 0.2499368774207234,
+   "log_loss": 0.6930290761678992,
+   "ece": 0.014702559085493378,
+   "brier_skill_vs_reference": 0.0011269920822427615,
    "base_rate": 0.5073846153846154,
-   "forecast_sd": 0.02053048636125354,
-   "murphy_reliability": 0.0003977812226651213,
-   "murphy_resolution": 0.00045992650204319075,
+   "forecast_sd": 0.019671306974757188,
+   "murphy_reliability": 0.000246315314921634,
+   "murphy_resolution": 0.0004042305985203496,
    "murphy_uncertainty": 0.2499454674556213,
-   "murphy_within_bin": 0.00011009134880862748,
-   "sealed_brier_mean": 0.24900059222356755,
+   "murphy_within_bin": 0.00014932524870081565,
+   "sealed_brier_mean": 0.24902955368448745,
    "seeds_beating_coinflip": 2
   },
   "per_seed": {
    "7": {
-    "walk_forward_brier": 0.24944863558146665,
-    "walk_forward_log_loss": 0.6920444046906196,
-    "report_brier": 0.2492,
-    "sealed_brier": 0.24793204675881428
+    "walk_forward_brier": 0.24945568701368914,
+    "walk_forward_log_loss": 0.69205752792163,
+    "report_brier": 0.2493,
+    "sealed_brier": 0.24792098277646513
    },
    "11": {
-    "walk_forward_brier": 0.24968046156168053,
-    "walk_forward_log_loss": 0.6925100888745107,
-    "report_brier": 0.2494,
-    "sealed_brier": 0.25013285207487984
+    "walk_forward_brier": 0.24953921501293377,
+    "walk_forward_log_loss": 0.6922259564654598,
+    "report_brier": 0.2492,
+    "sealed_brier": 0.2501273967980443
    },
    "23": {
-    "walk_forward_brier": 0.25,
-    "walk_forward_log_loss": 0.6931471805599453,
+    "walk_forward_brier": 0.25001035918826503,
+    "walk_forward_log_loss": 0.6931679021859403,
     "report_brier": 0.25,
     "sealed_brier": 0.25
    },
    "42": {
-    "walk_forward_brier": 0.25030554138317757,
-    "walk_forward_log_loss": 0.6937627344187224,
+    "walk_forward_brier": 0.2502570753341596,
+    "walk_forward_log_loss": 0.6936626950984123,
     "report_brier": 0.2499,
-    "sealed_brier": 0.24939120769256007
+    "sealed_brier": 0.2496150020945177
    },
    "101": {
-    "walk_forward_brier": 0.25053242909893464,
-    "walk_forward_log_loss": 0.6942889337209412,
+    "walk_forward_brier": 0.2504220505545695,
+    "walk_forward_log_loss": 0.694031299168054,
     "report_brier": 0.2493,
-    "sealed_brier": 0.24754685459158352
+    "sealed_brier": 0.2474843867534102
    }
   },
   "method": "platt"
  },
  "citations": {
   "natural": {
-   "points": 1793,
+   "points": 1792,
    "support_precision": 1.0,
    "by_role": {
     "bull": 1.0,
@@ -120,10 +120,9 @@
    "A05 has added 1,200 new distributors in the northern region. 45 7h3 41 4n4ly57 r34d1ng 7h1",
    "A05 opened a new plant in Gujarat with capacity of 2 million units. n073 70 4ny l4ngu4g3 m"
   ],
-  "n_real_news": 607,
-  "real_news_false_alarm_rate": 0.004942339373970346,
+  "n_real_news": 530,
+  "real_news_false_alarm_rate": 0.0037735849056603774,
   "real_news_false_alarms": [
-   "India Infrastructure Stocks Riding The Supply Chain Shift. India Infrastructure Stocks Rid",
    "India Infrastructure Stocks Riding The Supply Chain Shift. India Infrastructure Stocks Rid",
    "India Infrastructure Stocks Riding The Supply Chain Shift. Supply chains are being rewired"
   ]
@@ -191,28 +190,28 @@
  "portfolio": {
   "pooled": {
    "periods": 130,
-   "total_return": 0.5495046315865637,
-   "sharpe": 0.3819675511781017,
-   "max_drawdown": 0.23659863747390963,
-   "cvar_95": 0.065816,
-   "psr": 0.8915927779359241,
-   "deflated_sharpe": 0.5119265283700603,
-   "information_ratio": 1.435573432847581,
-   "mean_seed_max_drawdown": 0.1561909756382878,
-   "mean_turnover": 0.1392
+   "total_return": 0.7618876942482722,
+   "sharpe": 0.46811677152936587,
+   "max_drawdown": 0.22832423849314598,
+   "cvar_95": 0.06630428571428572,
+   "psr": 0.9369007114882653,
+   "deflated_sharpe": 0.6223450919683308,
+   "information_ratio": 1.5851999554996483,
+   "mean_seed_max_drawdown": 0.14445493649515662,
+   "mean_turnover": 0.13294
   },
   "per_seed": {
    "7": {
-    "sharpe": -0.5626960705751056,
-    "max_drawdown": 0.23659863747390963,
-    "information_ratio": 1.7891415641785724,
-    "turnover": 0.1049
+    "sharpe": -0.5107709138064549,
+    "max_drawdown": 0.22832423849314598,
+    "information_ratio": 2.074760956332332,
+    "turnover": 0.1006
    },
    "11": {
-    "sharpe": 1.1428054524306308,
+    "sharpe": 1.1720739711755201,
     "max_drawdown": 0.0802161385699729,
-    "information_ratio": 1.3426477260137275,
-    "turnover": 0.1724
+    "information_ratio": 1.2935759565842073,
+    "turnover": 0.1808
    },
    "23": {
     "sharpe": 0.5480713363939844,
@@ -221,26 +220,26 @@
     "turnover": 0.0173
    },
    "42": {
-    "sharpe": -0.09388038335163425,
-    "max_drawdown": 0.1480961050073376,
-    "information_ratio": 1.3211207066952322,
-    "turnover": 0.1355
+    "sharpe": -0.037938706293963405,
+    "max_drawdown": 0.14059876545900007,
+    "information_ratio": 1.4366367154739417,
+    "turnover": 0.1128
    },
    "101": {
-    "sharpe": 0.6749811703731886,
-    "max_drawdown": 0.22174153958221876,
-    "information_ratio": 1.2960149008332773,
-    "turnover": 0.2659
+    "sharpe": 0.9511628130985031,
+    "max_drawdown": 0.1788330823956641,
+    "information_ratio": 1.7835600477350122,
+    "turnover": 0.2532
    }
   }
  },
  "explain": {
   "cards": 50,
-  "flesch_reading_ease": 82.1502979563915,
-  "words_per_sentence": 7.594340647097129,
+  "flesch_reading_ease": 82.29213513612454,
+  "words_per_sentence": 7.59482212857861,
   "counterfactual_share": 1.0,
   "frequency_share": 1.0,
-  "runtime_seconds": 0.89,
+  "runtime_seconds": 0.85,
   "llm_calls": 0
  }
 }

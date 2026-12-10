@@ -29,12 +29,12 @@ section 6; that is where the final portfolio and firewall choices were made.
 | | False positives, 30 hard negatives ("ignore volatility", "developer mode of the app", Hindi notices) | 13.3% | **0.0%** | better |
 | | Fake Market-Shock items that moved a forecast (7 fakes incl. Hindi, spoofed wire) | 14.3% | **0.0%** | better |
 | | Real shocks (RBI hike / cut) that moved forecasts | 100% | 100% | kept |
-| | False alarms on **real news** (587 live Yahoo Finance items + 20 past false alarms) | 7.4% | **0.5%** | better (see 6) |
+| | False alarms on **real news** (530 distinct items: two live snapshots + 20 past false alarms) | 7.4% | **0.4%** | better (see 6) |
 | Citations (20%) | Unsupported claims accepted, 428 labelled adversarial cases | 100% | **2.5%** | better |
 | | Faithful claims kept (verbatim, attributed, truncated, synonym paraphrase) | 100% | 100% | kept |
 | | Debate points whose cited facts support them (1,838 points, 5 seeds) | 74.5% | **100%** | better* |
-| Brier (20%) | Pooled walk-forward Brier, 6,500 strictly out-of-sample forecasts | 0.2500 | 0.2500 | unchanged (see 2) |
-| Portfolio (15%) | Mock: walk-forward Sharpe / max drawdown / CVaR95 / information ratio, 130 rebalances | 0.36 / 10.8% / 3.0% / 0.14 | 0.38 / 23.7% / 6.6% / **1.44** | trade-off (see 6) |
+| Brier (20%) | Pooled walk-forward Brier, 6,500 strictly out-of-sample forecasts | 0.2500 | 0.2499 | about the same (see 2, 6) |
+| Portfolio (15%) | Mock: walk-forward Sharpe / max drawdown / CVaR95 / information ratio, 130 rebalances | 0.36 / 10.8% / 3.0% / 0.14 | 0.47 / 22.8% / 6.6% / **1.59** | trade-off (see 6) |
 | | **Live NSE**: return / Sharpe / max drawdown, 17 rebalances (NIFTY 50: +1.3% / 0.14 / 13.4%) | 0% / 0 / 0% (all cash) | **+4.8% / 0.31 / 8.8%** | better (see 6) |
 | Explainability (15%) | Cards that say what would change the view | 0% | **100%** | better |
 | | Flesch reading ease, simple English cards | 79.4 | **82.2** | better |
@@ -186,13 +186,29 @@ forecasts that move are those with recent verified company news (±2 points per 
 
 **RBI shocks: an event effect outside the calibration.** With λ = 0, the calibrator also erased the RBI
 signal, so a real "RBI hikes 25 bp" shock in the Market Shock lab changed no forecast on live data. The RBI
-effect is now applied separately: a stock whose 4-week return relative to the index has mean μ (its sector's
-average reaction to earlier RBI surprises, shrunk by n/(n+2)) and standard deviation σ (its past year) has
-P(beat) = Φ(μ/σ), so the shift is Φ(μ/σ) − 0.5, capped at ±5 points and cited to the RBI statement.
-Walk-forward test on the mocks: at each of 39 past RBI surprises (1,950 forecasts), using only earlier
-surprises, Brier 0.2499 vs 0.25 for a coin flip, so it is neutral, not harmful. On live data, all three
-Market Shock cases now behave (`tests/test_shock.py`): the real shock moves 40 forecasts by at most 1 point
-each, and the fake and poisoned items move none.
+effect is now a separate, fixed rule: a stock whose 4-week return relative to the index has mean μ (its
+sector's average reaction to earlier RBI surprises, shrunk by n/(n+2)) and standard deviation σ (its past
+year) has P(beat) = Φ(μ/σ), so the shift is Φ(μ/σ) − 0.5, capped and cited to the RBI statement. The
+walk-forward backtest, the portfolio backtest and today's forecasts all apply the same rule
+(`QuantEngine.probabilities`), so the backtest scores exactly what the app publishes. Choosing the cap
+(5 mock seeds, 6,500 walk-forward forecasts, against the previous final build):
+
+| Cap | Brier | Calibration error (ECE) | Portfolio Sharpe |
+|---|---|---|---|
+| Previous final (RBI exposure inside the calibrated score) | 0.2500 | 0.0163 | 0.38 |
+| No event effect (RBI exposure removed from the score) | 0.2499 | 0.0134 | 0.44 |
+| **±1 point (kept)** | **0.2499** | **0.0147** | **0.47** |
+| ±2 points | 0.2500 | 0.0162 | n/a |
+| ±5 points (shipped earlier today) | 0.2502 | 0.0264 | 0.44 |
+
+±5 points made calibration worse, so it was cut to ±1, which beats the previous final on Brier, log loss,
+ECE, Sharpe and drawdown. Honest limits: the effect does not beat "no event effect" on ECE (0.0147 vs
+0.0134); it is kept because it is better on log loss and the portfolio, and because a desk that ignores a
+50 bp RBI surprise would be wrong in kind. On live data it cannot be tested yet: the event study has one
+past surprise (June 2025), so the card says so ("after the one earlier RBI surprise"). Today the 4 Dec
+surprise moves 42 of 50 forecasts by 1 point; the Market Shock tests (`tests/test_shock.py`) still pass:
+the real shock moves forecasts, fake and poisoned items move none. Two numbers got slightly worse: CVaR95
+0.0658 → 0.0663 and the sealed-future Brier 0.24900 → 0.24903.
 
 **Portfolio: from all cash to core–satellite.** With every probability at 50%, the rule-based sizer held
 nothing, which is safe but useless. Policies, walk-forward on live data:
@@ -205,15 +221,17 @@ nothing, which is safe but useless. Policies, walk-forward on live data:
 | NIFTY 50 | +1.3% | 0.14 | 13.4% | — |
 
 Core–satellite is the default (`config.PORTFOLIO_METHOD`). The equal-weight core follows DeMiguel,
-Garlappi & Uppal (2009): 1/N is hard to beat out of sample. On the mocks it raised the information ratio on
-all five seeds and Sharpe on three, but pooled max drawdown rose from 10.8% to 23.7%, because being
-invested means taking the market's falls. The live market is the one that matters, and there the drawdown
-fell versus the index.
+Garlappi & Uppal (2009): 1/N is hard to beat out of sample. **This is an exception to the rule, reported
+here:** on the mocks the rule sizer is better on risk (pooled Sharpe 0.53 vs 0.47, max drawdown 8.9% vs
+22.8%), because with almost no edge it holds mostly cash. Core–satellite earns more (+76% vs +41% pooled)
+and its drawdown stays below the index's on all five seeds (pooled index drawdown 32.2%). On live data the
+rule sizer holds nothing at all (every probability is about 50%), so it is useless there; core–satellite
+beat the NIFTY 50 on return, Sharpe and drawdown. We chose the live result and accept the higher mock
+drawdown.
 
-**Drawdown control: tested, left off.** Grossman & Zhou (1993) scale exposure by 1 − drawdown/limit
+**Drawdown control: tested, removed.** Grossman & Zhou (1993) scale exposure by 1 − drawdown/limit
 (limit 15%). On live data it cut Sharpe from 0.31 to −0.19, and a softer version (start at half the limit)
-to 0.20: 2025–26 dips were short and V-shaped, so it sold near the bottoms. It is available
-(`config.DRAWDOWN_CONTROL`) and tested, but off.
+to 0.20: 2025–26 dips were short and V-shaped, so it sold near the bottoms. The code was removed.
 
 **Firewall: real news is noisier than the mocks.** The first live run quarantined 25 of 587 real news items:
 Reuters copy contains zero-width joiners inside words, and headlines such as "as AI boosts" or "Mark your
@@ -222,6 +240,16 @@ character between two letters, "AI" counts as an addressee only when it is addre
 imperatives need an action word (buy, rate, ignore…). Live items flagged: 25 → 2 (both the same Simply
 Wall St teaser). Attack success (1.1%), held-out attack success (13.3%) and hard-negative false positives
 (0%) did not change. A guard test keeps it that way (`tests/test_firewall.py`).
+
+**News: trusted publishers only, no web search.** The live news is now kept only from an allow-list of
+established publishers (Reuters, PTI, Bloomberg, MT Newswires, Economic Times, Moneycontrol, Business
+Standard, Mint, CNBC-TV18 and a few more; `TRUSTED_PUBLISHERS` in `scripts/fetch_live.py`). This dropped
+SEO and aggregator sites such as Simply Wall St, the source of the last live false alarm: the snapshot
+has 135 items and the firewall quarantines none. A story counts toward a stock's forecast only if it names
+that company (`support.mentions_company`), so a market wrap cannot move INFY. Rate news is neutral only when
+it is about a central-bank decision (repo rate, MPC, monetary policy); "HDFC Bank raises FD rates" keeps
+its tone. The false-alarm benchmark keeps the earlier 587-item snapshot as a fixture, so it did not shrink:
+2 of 530 distinct real items are flagged (0.4%), both the same Simply Wall St article.
 
 ## References
 

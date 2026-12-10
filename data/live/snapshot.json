@@ -1,15 +1,17 @@
 {
- "fetched_at_utc": "2026-12-10 10:10",
+ "fetched_at_utc": "2026-12-10 10:52",
  "first_day": "2024-01-01",
  "last_day": "2026-12-10",
  "companies": 50,
  "dropped": [],
  "trading_days": 726,
- "earnings_rows": 587,
- "news_items": 571,
- "rbi_decisions": 16,
+ "earnings_rows": 586,
+ "news_items": 135,
+ "rss_items": 0,
+ "rbi_decisions": 18,
  "sources": {
-  "prices_news_earnings": "Yahoo Finance via yfinance",
-  "rbi": "RBI MPC statements"
+  "prices_earnings": "Yahoo Finance via yfinance",
+  "news": "trusted publishers in the Yahoo feed (TRUSTED_PUBLISHERS) + ET and Moneycontrol RSS",
+  "rbi": "RBI Monetary Policy Statements; expectations from pre-meeting polls"
  }
 }

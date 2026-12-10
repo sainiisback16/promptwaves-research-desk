@@ -16,7 +16,7 @@ from desk.agents.debate import Point, Verdict
 from desk.evidence.store import EvidenceStore
 from desk.explain.counterfactual import Flip
 from desk.explain.guardrails import sanitize
-from desk.explain.i18n import fmt_date, in_ten, pct, signal_name, stance_text, t
+from desk.explain.i18n import fmt_date, in_ten, pct, points, signal_name, stance_text, t
 from desk.explain.safe_text import md_code, md_escape
 from desk.validation import LANGS, LEVELS, validate_choice
 
@@ -130,10 +130,13 @@ def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en"
         lines += [f"**{t('how_built', lang)}**", "", t("how_built_note", lang, pq=pct(v.p_quant)), "",
                   *_drivers_table(drivers, lang), ""]
     if v.macro_facts:
-        lines += [t("macro_moved", lang, adj=f"{v.macro_effect * 100:+.0f}", sector=md_escape(sector)) + " "
+        basis = (t("macro_basis_one", lang) if v.macro_basis == 1
+                 else t("macro_basis_many", lang, n=v.macro_basis))
+        lines += [t("macro_moved", lang, adj=points(v.macro_effect, lang), sector=md_escape(sector),
+                    basis=basis) + " "
                   + " ".join(f"[{i}]" for i in v.macro_facts), ""]
     if v.adjustment:
-        lines += [t("news_moved", lang, adj=f"{v.adjustment * 100:+.0f}", pq=pct(v.p_quant)) + " "
+        lines += [t("news_moved", lang, adj=points(v.adjustment, lang), pq=pct(v.p_quant)) + " "
                   + " ".join(f"[{i}]" for i in v.adjustment_facts), ""]
     if v.ignored:
         lines.append(f"**{t('ignored', lang)}**")

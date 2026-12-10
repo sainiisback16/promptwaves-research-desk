@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0 (official RBI data, trusted news, one rule for backtest and app)
+- RBI table: all 18 MPC decisions from Feb 2024 to Dec 2026 (Jun and Aug 2026 added), each linked to the
+  RBI's own press-release PDF or policy archive, with the source of the expected move named per row.
+- News: only an allow-list of established publishers (`TRUSTED_PUBLISHERS`); no open web search. An
+  Economic Times and Moneycontrol RSS reader (`defusedxml`) is included and used when those sites are
+  reachable. Snapshot: 135 news items, none quarantined.
+- The RBI event effect is now one rule used by the walk-forward backtest, the portfolio backtest and today's
+  forecasts. Its cap fell from ±5 to ±1 point because ±5 made calibration worse (BENCHMARKS section 6).
+  Cards say how many past RBI surprises the effect rests on, and "1 percentage point" is singular.
+- Ledger `resolves_on` skips NSE holidays (`config.MARKET_HOLIDAYS`): 2027-01-08.
+- Rate news is neutral only for central-bank decisions; a bank's own FD rate change keeps its tone.
+- Removed the drawdown control (it lowered live Sharpe from 0.31 to −0.19).
+- The real-news false-alarm benchmark keeps the earlier 587-item snapshot as a fixture: 2 of 530 flagged.
+
 ## 1.3.0 (live NSE data, for the final problem statement)
 - New `scripts/fetch_live.py`: a reproducible snapshot of the 50 NIFTY 50 stocks and the index from Yahoo
   Finance via `yfinance` (split-adjusted close), results dates and reported EPS, company news with links,

@@ -181,10 +181,11 @@ class QuantEngine:
         fwd_ret = F.forward_relative_return(self.ds)
         zs, labels = [], []
         self._ids = []
+        self._macro_eff: list[np.ndarray] = []
         ics: dict[str, list[float]] = {k: [] for k in F.SIGNS}
         cols: list[str] = []
         for d in dates:
-            sig, _ = self.signals_at(d)
+            sig, info = self.signals_at(d)
             y = self.labels.loc[d]
             ok = y.notna()
             z = signed_z(sig[ok])
@@ -192,6 +193,7 @@ class QuantEngine:
             zs.append(z.to_numpy())
             labels.append(y[ok].to_numpy())
             self._ids.append(list(z.index))
+            self._macro_eff.append(self._macro_effect_at(d, sig, info).reindex(z.index).to_numpy())
             fwd_rank = fwd_ret.loc[d].rank()
             for name, sign in F.SIGNS.items():
                 good = name in sig and sig[name].notna().sum() > 5 and sig[name].std() > 0
@@ -204,7 +206,7 @@ class QuantEngine:
         Returns per-date lists (raw calibrated p, labels, base-rate p), dates MIN_FIT_DATES onward."""
         wf_p, wf_y, base_p = [], [], []
         for k in range(MIN_FIT_DATES, len(zs)):
-            active = gate_signals({n: v[:k] for n, v in ics.items()})
+            active = gate_signals({n: v[:k] for n, v in ics.items()}) - {"macro"}
             past = np.concatenate([_fast_scores(zs[i], cols, active) for i in range(k)])
             past_y = np.concatenate(labels[:k])
             cal = fit_calibrator(self.method, past, past_y)
@@ -244,18 +246,23 @@ class QuantEngine:
         wf_list, wf_y_list, base_list = self._walk_forward(zs, labels, ics, cols)
         wf_p, wf_y, base_p = np.concatenate(wf_list), np.concatenate(wf_y_list), np.concatenate(base_list)
 
+        # The RBI event effect is a fixed rule (features.macro_effect), added after the shrinkage so
+        # the backtest scores exactly what forecast() publishes.
+        eff_list = self._macro_eff[MIN_FIT_DATES:]
+        eff = np.concatenate(eff_list)
         lam = min(LAMBDA_GRID, key=lambda l: brier(0.5 + l * (wf_p - 0.5), wf_y))
-        final_p = np.clip(0.5 + lam * (wf_p - 0.5), C.PROB_FLOOR, C.PROB_CEIL)
+        final_p = np.clip(0.5 + lam * (wf_p - 0.5) + eff, C.PROB_FLOOR, C.PROB_CEIL)
         # Strictly out-of-sample version (shrinkage also chosen from the past only): used by the
         # benchmark and the walk-forward portfolio backtest, so neither sees the future.
         lams = self._rolling_lambda(wf_list, wf_y_list)
         oos_dates = dates[MIN_FIT_DATES:]
         self.oos = {
-            d: pd.Series(np.clip(0.5 + lk * (pk - 0.5), C.PROB_FLOOR, C.PROB_CEIL), index=ids)
-            for d, lk, pk, ids in zip(oos_dates, lams, wf_list, self._ids[MIN_FIT_DATES:], strict=True)}
+            d: pd.Series(np.clip(0.5 + lk * (pk - 0.5) + ek, C.PROB_FLOOR, C.PROB_CEIL), index=ids)
+            for d, lk, pk, ek, ids in zip(oos_dates, lams, wf_list, eff_list, self._ids[MIN_FIT_DATES:],
+                                          strict=True)}
         self.oos_y = dict(zip(oos_dates, wf_y_list, strict=True))
         self.wf = (final_p, wf_y, base_p)
-        self.active = gate_signals(ics)
+        self.active = gate_signals(ics) - {"macro"}
         all_scores = np.concatenate([_fast_scores(z, cols, self.active) for z in zs])
         self.calibration = Calibration.fitted(self.method, all_scores, np.concatenate(labels), float(lam))
         self.report = BacktestReport(
@@ -279,23 +286,24 @@ class QuantEngine:
         calibration = self.calibration
         if calibration is None:  # pragma: no cover  fit() always sets it
             raise RuntimeError("calibration failed")
-        sig, _ = self.signals_at(at)
+        sig, info = self.signals_at(at)
         score, contrib = combine(sig, self.active)
-        return calibration.apply(score), score, contrib
+        effect = self._macro_effect_at(at, sig, info).reindex(score.index).fillna(0.0)
+        p = (calibration.apply(score) + effect).clip(C.PROB_FLOOR, C.PROB_CEIL)
+        return p, score, contrib
+
+    def _macro_effect_at(self, at: pd.Timestamp, sig: pd.DataFrame, info: dict | None) -> pd.Series:
+        """Probability shift from a recent RBI surprise (zero when there is none). A fixed rule from
+        the sector event study, kept outside the calibrated score: see features.macro_effect."""
+        if not info:
+            return pd.Series(0.0, index=sig.index)
+        return F.macro_effect(self.ds, at, sig["macro"]).reindex(sig.index).fillna(0.0)
 
     def forecast(self, at: pd.Timestamp | None = None) -> tuple[pd.DataFrame, dict | None]:
         at = at or self.ds.as_of
         p, score, contrib = self.probabilities(at)
         sig, macro_info = self.signals_at(at)
-        effect = pd.Series(0.0, index=score.index)
-        if macro_info and self.calibration is not None:
-            # A recent RBI surprise moves p by its measured sector effect (features.macro_effect),
-            # on top of the calibrated price/earnings signals; it is not shrunk away with them.
-            no_macro = sig.copy()
-            no_macro["macro"] = np.nan
-            base, _ = combine(no_macro, self.active)
-            effect = F.macro_effect(self.ds, at, sig["macro"]).reindex(base.index).fillna(0.0)
-            p = (self.calibration.apply(base) + effect).clip(C.PROB_FLOOR, C.PROB_CEIL)
+        effect = self._macro_effect_at(at, sig, macro_info)
         ids = list(score.index)
         out = pd.DataFrame({"company_id": ids, "sector": [self.ds.sector_of(c) for c in ids],
                             "score": score.round(4).values, "p_quant": p.round(4).values})

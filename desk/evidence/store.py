@@ -40,8 +40,9 @@ class Fact:
 # Interest-rate news ("RBI raised the repo rate") is not company news: word tone says nothing about the
 # company, and the quant engine already prices it through each sector's measured RBI sensitivity.
 # Counting it again would double count it, and "raised" would read as good news.
-_RATE_NEWS = re.compile(r"\b(repo rate|policy rates?|benchmark (?:repo |interest |lending )?rates?|interest rates?|"
-                        r"monetary policy|central bank|federal reserve|rate (?:cut|hike)s?)\b", re.IGNORECASE)
+# Only central-bank decisions: "HDFC Bank raises FD interest rates" is company news and keeps its tone.
+_RATE_NEWS = re.compile(r"\b(repo rate|policy rates?|monetary policy|MPC|central bank|federal reserve|"
+                        r"(?:RBI|Fed)(?:'s)? (?:\w+ ){0,2}rates? (?:cut|hike|decision)s?)\b", re.IGNORECASE)
 
 
 def stance_of(text: str) -> int:

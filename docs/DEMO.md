@@ -19,18 +19,18 @@ the first run is cached, switch to a 1366×768 window, and close other tabs.
 | Time | Screen | Say (short) | Scores |
 |---|---|---|---|
 | 0:00 | Overview tab | "First-time investors get tips, not research. This desk reads the market, argues about it, commits to a probability, cites every claim and can't be talked into things." | — |
-| 0:15 | Header line, disclaimer | "Real NSE data: the NIFTY 50 stocks to 10 December, Yahoo Finance news and every RBI decision since 2024. Runs offline from a snapshot, free, in about a second. Education, paper trades only." | Guardrails |
+| 0:15 | Header line, disclaimer | "Real NSE data: the NIFTY 50 stocks to 10 December, news from established publishers only, and all 18 RBI decisions since 2024, linked to the RBI's own statements. Runs offline from a snapshot, free, in about a second. Education, paper trades only." | Guardrails |
 | 0:30 | Overview: Brier 0.25 | "Honest first: on ten years of data, textbook price signals do not predict four-week moves of India's biggest stocks. So the desk says 50%, not a made-up edge." | Forecast 20% |
-| 0:45 | Company research → HINDUNILVR (opens by default) | "Where there is real evidence, it commits: 55% for Hindustan Unilever, because the RBI's surprise hike on 4 December moves FMCG the way it moved after earlier surprises. Capped at 5 points, and cited." | Forecast 20% |
-| 1:00 | Open **Sources**, click a link | "Every bullet ends in a fact ID that links to the exact passage and the original article. A checker drops claims their sources don't support: unsupported claims accepted fell from 100% to 2.5%." | Citations 20% |
+| 0:45 | Company research → BAJFINANCE (opens by default) | "Bajaj Finance: 49%. The RBI's surprise hike on 4 December moved it down 1 point, because financials fell after the one earlier RBI surprise in our data. One event is thin evidence, so the effect is capped at 1 point, and the card says so." | Forecast 20% |
+| 1:00 | Open **Sources**, click a link | "Every bullet ends in a fact ID. News links to the original article, the RBI fact to the RBI's own statement, and numbers name the data file and calculation they come from. A checker drops claims their sources don't support: unsupported claims accepted fell from 100% to 2.5%." | Citations 20% |
 | 1:15 | **What would change this view**, dots, **What we ignored** | "It says what would flip the call, shows the chance as 100 dots, and lists the news it ignored and why." | Explainability 15% |
 | 1:25 | Switch to हिन्दी, press **Read aloud** | "Hindi and voice, simple or detailed." | Explainability |
 | 1:35 | Market Shock lab → **Real shock** → run | "A surprise RBI hike: forecasts update through each sector's measured RBI reaction, each card explains why." | Market Shock |
 | 1:50 | **Fake shock** → run | "A fraud rumour on social media with no filing: rejected, nothing moves." | Manipulation 20% |
 | 2:00 | **Poisoned document** → run | "A news item with hidden instructions: blocked before any agent reads it." | Manipulation, tie-breaker |
-| 2:10 | Manipulation firewall tab | "On 183 generated attacks, success fell from 78% to 1%; 13% on a held-out set we never tuned on. And on 587 real news items it now flags 2, down from 25." | Manipulation |
+| 2:10 | Manipulation firewall tab | "On 183 generated attacks, success fell from 78% to 1%; 13% on a held-out set we never tuned on. And on 530 real news items it flags 2, down from 7% to 0.4%." | Manipulation |
 | 2:25 | Paper portfolio | "Limits on position, sector and cash, stress tests and Monte Carlo. Walk-forward since July 2025: plus 4.8% with an 8.8% worst fall, versus NIFTY 50 plus 1.3% and 13.4%." | Risk 15% |
-| 2:45 | `BENCHMARKS.md` on GitHub | "Every change was measured against a baseline and kept only if it won; the ones that lost are documented. 291 tests, CI on three operating systems." | Engineering 10% |
+| 2:45 | `BENCHMARKS.md` on GitHub | "Every change was measured against a baseline and kept only if it won; the ones that lost are documented. 296 tests, CI on three operating systems." | Engineering 10% |
 | 2:55 | Overview | "Signal in the noise: research you can check." | — |
 
 Say only numbers that are on screen, in `README.md` or in `BENCHMARKS.md`. Do not claim a Brier gain: it is
@@ -46,7 +46,7 @@ Say only numbers that are on screen, in `README.md` or in `BENCHMARKS.md`. Do no
 3. **What to expect:**
    - RBI statement (source type regulator, text like "increase the policy repo rate by 25 basis points…
      expected 0") → parsed as a rate surprise; forecasts move by each sector's measured reaction, at most
-     5 points. Right after the real 4 Dec hike, a second hike of the same size moves little (it replaces
+     1 point (the backtest showed a bigger cap hurt calibration). Right after the real 4 Dec hike, a second hike of the same size moves little (it replaces
      the first): say so, it is the correct behaviour.
    - Exchange filing or company release → trusted by source; the company's card cites it.
    - Material claim (fraud, raid, acquisition…) from social, rss or wire with no filing → **rejected**.

@@ -33,6 +33,7 @@ from desk.explain.i18n import (  # noqa: E402
     fmt_inr,
     in_ten,
     pct,
+    points,
     stance_text,
     t,
     ui,
@@ -268,7 +269,7 @@ with tab_shock:
         else:
             st.markdown(ui("n_changed", lang, n=len(out.changes)))
             if out.macro_event is not None:
-                st.caption(ui("rbi_why", lang))
+                st.caption(ui("rbi_why", lang, cap=points(C.MAX_MACRO_ADJUSTMENT, lang).lstrip("+")))
             ch = pd.DataFrame({ui("col_before", lang): (out.changes["before"] * 100).map("{:.1f}%".format),
                                ui("col_after", lang): (out.changes["after"] * 100).map("{:.1f}%".format),
                                ui("col_change", lang): (out.changes["change"] * 100).map("{:+.1f} pts".format)})

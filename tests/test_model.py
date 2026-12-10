@@ -100,3 +100,22 @@ def test_mock_backtest_beats_coin_flip(result):
     p = result.forecasts["p_final"]
     assert p.between(C.PROB_FLOOR, C.PROB_CEIL).all()
     assert (p.sub(result.forecasts["p_quant"]).abs() <= C.MAX_EVENT_ADJUSTMENT + 1e-9).all()
+
+
+def test_rbi_effect_is_one_rule_for_backtest_and_forecast(tiny):
+    """The RBI event effect is never part of the calibrated score, and forecast() publishes exactly the
+    probability the backtest path (probabilities) produces, effect included."""
+    eng = QuantEngine(tiny)
+    eng.fit()
+    assert "macro" not in (eng.active or set())
+    at = tiny.as_of
+    out, _ = eng.forecast(at)
+    p, _, _ = eng.probabilities(at)
+    assert np.allclose(out.set_index("company_id")["p_quant"], p.round(4).reindex(out["company_id"]))
+    assert (out["macro_effect"].abs() <= C.MAX_MACRO_ADJUSTMENT + 1e-9).all()
+
+
+def test_points_is_singular_for_one():
+    from desk.explain.i18n import points
+    assert points(0.01) == "+1 percentage point" and points(-0.01) == "-1 percentage point"
+    assert points(0.03) == "+3 percentage points"

@@ -99,21 +99,7 @@ def check_limits(port: pd.DataFrame) -> dict:
     }
 
 
-def drawdown_multiplier(equity: list[float], limit: float = C.MAX_DRAWDOWN_LIMIT,
-                        lookback: int = C.DRAWDOWN_LOOKBACK_PERIODS) -> float:
-    """Exposure scale under a drawdown limit (Grossman & Zhou 1993): invest in proportion to the
-    distance from the floor, 1 - drawdown/limit, so the portfolio de-risks as it approaches the
-    limit. The peak is the trailing one-year high, so exposure can rebuild after a recovery."""
-    if not equity:
-        return 1.0
-    window = equity[-lookback:] + ([1.0] if len(equity) <= lookback else [])
-    peak = max(window)
-    dd = 1 - equity[-1] / peak
-    return float(np.clip(1 - dd / limit, 0.0, 1.0))
-
-
-def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False,
-                    drawdown_control: bool | None = None) -> dict:
+def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False) -> dict:
     """Walk the rebalance dates, hold each portfolio for HORIZON days, compare with the index.
 
     Default: strictly walk-forward. At each date the probabilities come from a calibration
@@ -125,9 +111,7 @@ def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False,
     if engine.calibration is None:
         engine.fit()
     dates = engine.backtest_dates() if in_sample else sorted(engine.oos)
-    control = C.DRAWDOWN_CONTROL if drawdown_control is None else drawdown_control
-    port_ret, idx_ret, dates_used, turnover, scale = [], [], [], [], []
-    equity: list[float] = []
+    port_ret, idx_ret, dates_used, turnover = [], [], [], []
     prev = pd.Series(dtype=float)
     for d in dates:
         p = engine.probabilities(d)[0] if in_sample else engine.oos[d]
@@ -135,9 +119,6 @@ def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False,
                           "sector": [ds.sector_of(c) for c in p.index]})
         port = builder(f, ds, at=d)
         w = port.set_index("company_id")["weight"] if len(port) else pd.Series(dtype=float)
-        k = drawdown_multiplier(equity) if control else 1.0   # uses returns up to d only
-        w = w * k
-        scale.append(round(k, 3))
         i = ds.close.index.get_loc(d)
         end = ds.close.index[i + C.HORIZON_DAYS]
         stock_ret = ds.close.loc[end] / ds.close.loc[d] - 1
@@ -145,7 +126,6 @@ def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False,
         idx_ret.append(float(ds.index_close.loc[end] / ds.index_close.loc[d] - 1))
         turnover.append(float(w.sub(prev, fill_value=0.0).abs().sum() / 2))
         prev = w
-        equity.append((equity[-1] if equity else 1.0) * (1 + port_ret[-1]))
         dates_used.append(str(d.date()))
     r, m = np.array(port_ret), np.array(idx_ret)
     periods = 252 / C.HORIZON_DAYS
@@ -159,6 +139,5 @@ def backtest_policy(engine: QuantEngine, builder=None, in_sample: bool = False,
     return {"periods": len(r), "walk_forward": not in_sample, "portfolio": stats(r), "index": stats(m),
             "information_ratio": round(M.sharpe(active, periods), 2),
             "avg_turnover": round(float(np.mean(turnover)) if turnover else 0.0, 4),
-            "drawdown_control": control, "exposure_scale": scale,
             "returns": [round(float(x), 6) for x in r], "index_returns": [round(float(x), 6) for x in m],
             "dates": dates_used}

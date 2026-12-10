@@ -13,5 +13,7 @@ date,event,rate_change_bps,expected_bps,doc_id
 2025-12-05,rbi_policy,-25,-25,RBI-2025-12-05
 2026-02-06,rbi_policy,0,0,RBI-2026-02-06
 2026-04-08,rbi_policy,0,0,RBI-2026-04-08
+2026-06-05,rbi_policy,0,0,RBI-2026-06-05
+2026-08-05,rbi_policy,0,0,RBI-2026-08-05
 2026-10-07,rbi_policy,25,25,RBI-2026-10-07
 2026-12-04,rbi_policy,50,25,RBI-2026-12-04

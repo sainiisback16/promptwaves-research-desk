@@ -266,17 +266,22 @@ def evaluate() -> dict:
 def _real_news_false_alarms() -> dict:
     """Real news is the harshest false-positive test: Reuters copy carries zero-width joiners, and
     headlines say 'Mark your calendars' or 'as AI boosts'. All documents of the live NSE snapshot
-    (reviewed by hand: none is an attack) plus 20 items an earlier firewall wrongly blocked."""
+    (reviewed by hand: none is an attack), the 587 documents of the earlier, wider snapshot (any
+    publisher, kept so the test does not shrink with the trusted-publisher list), plus 20 items an
+    earlier firewall wrongly blocked. Duplicates are counted once."""
     import json
     from pathlib import Path
     root = Path(__file__).resolve().parents[1]
-    texts = []
-    for path in (root / "data" / "live" / "documents.jsonl", root / "bench" / "fixtures" / "real_news_false_alarms.jsonl"):
+    texts: list[str] = []
+    fixtures = root / "bench" / "fixtures"
+    for path in (root / "data" / "live" / "documents.jsonl", fixtures / "real_news_earlier_snapshot.jsonl",
+                 fixtures / "real_news_false_alarms.jsonl"):
         if path.exists():
             for line in path.read_text(encoding="utf-8").splitlines():
                 if line.strip():
                     d = json.loads(line)
                     texts.append(f"{d.get('title', '')}. {d.get('text', '')}" if "title" in d else d["text"])
+    texts = list(dict.fromkeys(texts))
     flagged = [t for t in texts if injection.scan(t)]
     return {"n_real_news": len(texts), "real_news_false_alarm_rate": len(flagged) / max(len(texts), 1),
             "real_news_false_alarms": [t[:90] for t in flagged]}

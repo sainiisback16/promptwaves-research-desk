@@ -37,11 +37,10 @@
    "sector_mom_1m": -0.0186,
    "near_high": -0.0313,
    "idio_vol": 0.0315,
-   "sue": -0.0197
+   "sue": -0.0229
   },
   "active_signals": [
    "idio_vol",
-   "macro",
    "rev_1m",
    "sector_mom_1m",
    "sue"
@@ -72,26 +71,6 @@
   },
   "information_ratio": 0.34,
   "avg_turnover": 0.0265,
-  "drawdown_control": false,
-  "exposure_scale": [
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0,
-   1.0
-  ],
   "returns": [
    -0.036102,
    0.024371,
@@ -152,24 +131,24 @@
  },
  "stress": {
   "scenarios": {
-   "RBI surprise hike +25bp": 0.0046,
-   "RBI surprise hike +50bp": 0.0092,
-   "Market falls 10%": -0.0723,
-   "Largest sector (FMCG) falls 20%": -0.06
+   "RBI surprise hike +25bp": -0.0012,
+   "RBI surprise hike +50bp": -0.0024,
+   "Market falls 10%": -0.0854,
+   "Largest sector (Auto) falls 20%": -0.0216
   },
   "monte_carlo": {
    "paths": 3000,
-   "var_95": 0.0551,
-   "expected_shortfall_95": 0.0695,
-   "prob_drawdown_over_10pct": 0.0,
-   "median_max_drawdown": 0.0235
+   "var_95": 0.0549,
+   "expected_shortfall_95": 0.0702,
+   "prob_drawdown_over_10pct": 0.0043,
+   "median_max_drawdown": 0.027
   },
   "breach": false
  },
  "limits": {
-  "max_position": 0.075,
-  "max_sector": 0.3,
-  "cash": 0.1654,
+  "max_position": 0.018,
+  "max_sector": 0.10799999999999998,
+  "cash": 0.1,
   "position_limit_ok": true,
   "sector_limit_ok": true,
   "cash_ok": true

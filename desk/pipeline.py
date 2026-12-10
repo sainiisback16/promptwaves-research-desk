@@ -108,6 +108,7 @@ class Desk:
             v = run_debate(row, facts, by_company.get(cid, []), store, self.llm, self.ds.as_of)
             if mfact and abs(macro_effect) >= 0.005:
                 v.macro_effect, v.macro_facts = macro_effect, [mfact.fact_id]
+                v.macro_basis = int((macro_info or {}).get("n_past_surprises", 0))
             verdicts[cid] = v
         return verdicts
 
@@ -177,9 +178,10 @@ def write_outputs(res: DeskResult, ds: Dataset, out: Path = C.OUTPUT_DIR) -> Non
     ledger = res.forecasts.reindex(columns=cols).fillna({"macro_effect": 0.0})
     # A dated ledger, so anyone can score these forecasts later: p_final is P(the stock's return beats
     # the index's from the as_of close to the close HORIZON_DAYS trading days later). resolves_on counts
-    # weekdays; an exchange holiday moves it a day later.
+    # weekdays minus the NSE holidays in config.MARKET_HOLIDAYS.
     ledger.insert(0, "as_of", str(ds.as_of.date()))
-    resolves = pd.bdate_range(ds.as_of + pd.Timedelta(days=1), periods=C.HORIZON_DAYS)[-1]
+    resolves = pd.bdate_range(ds.as_of + pd.Timedelta(days=1), periods=C.HORIZON_DAYS, freq="C",
+                              holidays=list(C.MARKET_HOLIDAYS))[-1]
     ledger.insert(1, "resolves_on", str(resolves.date()))
     ledger.sort_values("p_final", ascending=False).to_csv(out / "forecasts.csv", index=False)
     res.portfolio.to_csv(out / "portfolio.csv", index=False)

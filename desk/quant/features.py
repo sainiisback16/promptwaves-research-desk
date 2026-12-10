@@ -138,6 +138,11 @@ def rbi_event_moves(ds: Dataset) -> list[tuple[pd.Timestamp, pd.Series]]:
     return ds.memo("rbi_event_moves", compute)
 
 
+def past_rbi_surprises(ds: Dataset, before: pd.Timestamp) -> int:
+    """How many past RBI surprises the event study can use at `before` (windows already closed)."""
+    return sum(1 for window_end, _ in rbi_event_moves(ds) if window_end < before)
+
+
 def sector_rbi_sensitivity(ds: Dataset, before: pd.Timestamp) -> pd.Series:
     """Event study: average market-adjusted sector return over the HORIZON after past
     RBI surprises, per +25bp of surprise. Uses only events whose window closed before `before`.
@@ -174,6 +179,7 @@ def macro_exposure(ds: Dataset, at: pd.Timestamp) -> tuple[pd.Series, dict | Non
     exposure = sectors.map(sens).fillna(0.0) * surprise * remaining
     info = dict(doc_id=last["doc_id"], date=str(pd.Timestamp(last["date"]).date()),
                 surprise_bps=int(last["rate_change_bps"] - last["expected_bps"]),
+                n_past_surprises=past_rbi_surprises(ds, last["date"]),
                 sector_sensitivity=sens.round(4).to_dict())
     return exposure.astype(float), info
 

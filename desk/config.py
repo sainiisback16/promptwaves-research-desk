@@ -42,7 +42,11 @@ QUARTER_DAYS = 63
 CALIBRATION_METHOD = "platt"
 PROB_FLOOR, PROB_CEIL = 0.25, 0.75  # hard safety clip; calibration should keep us well inside
 MAX_EVENT_ADJUSTMENT = 0.05         # debate/news may move p by at most +/-0.05, with a citation
-MAX_MACRO_ADJUSTMENT = 0.05         # a recent RBI surprise may move p by at most +/-0.05 (sector event study)
+MAX_MACRO_ADJUSTMENT = 0.01         # a recent RBI surprise may move p by at most +/-0.01 (BENCHMARKS.md section 6)
+# NSE trading holidays that fall inside a forecast window, for the ledger's resolves_on date. Christmas
+# 2026 is on NSE's 2026 holiday list; the 2027 list was not yet published (10 Dec 2026), so only the
+# fixed Republic Day is listed for 2027. Add dates here when NSE publishes them.
+MARKET_HOLIDAYS = ("2026-12-25", "2027-01-26")
 
 # ---- Portfolio guardrails (paper trading only) -----------------------------
 MIN_PROB_TO_HOLD = 0.53
@@ -50,11 +54,8 @@ MAX_POSITION = 0.10
 MAX_SECTOR = 0.30
 MIN_CASH = 0.10
 MAX_DRAWDOWN_LIMIT = 0.15
-# Grossman & Zhou (1993) drawdown control: scale exposure by 1 - drawdown/limit. Tested and left OFF:
-# on live NSE 2024-26 it cut walk-forward Sharpe 0.31 -> -0.19 (it de-risked at the bottom of
-# quick V-shaped dips); on mock it lowered max drawdown but also Sharpe on 4 of 5 seeds.
-DRAWDOWN_CONTROL = False
-DRAWDOWN_LOOKBACK_PERIODS = 13   # trailing one-year peak, in 4-week periods
+# A Grossman & Zhou (1993) drawdown control (exposure x 1 - drawdown/limit) was tested and removed: on
+# live NSE 2024-26 it cut walk-forward Sharpe 0.31 -> -0.19 (BENCHMARKS.md section 6).
 # Sizing: "rule" (edge / vol, then caps) | "min_var_lw" | "min_cvar" (desk/risk/optimize.py).
 # Walk-forward on five mock seeds the Ledoit-Wolf minimum-variance version had a slightly higher
 # Sharpe (0.40 vs 0.36) but the gain was not significant (paired t = 0.5) and CVaR-optimised was
