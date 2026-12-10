@@ -173,8 +173,15 @@ def make_live_item(ds: Dataset, text: str, company_id: str | None, source: str, 
 # ---- writing outputs --------------------------------------------------------------
 def write_outputs(res: DeskResult, ds: Dataset, out: Path = C.OUTPUT_DIR) -> None:
     out.mkdir(parents=True, exist_ok=True)
-    cols = ["company_id", "sector", "p_quant", "adjustment", "p_final", "stance", "score"]
-    res.forecasts[cols].sort_values("p_final", ascending=False).to_csv(out / "forecasts.csv", index=False)
+    cols = ["company_id", "sector", "p_quant", "macro_effect", "adjustment", "p_final", "stance", "score"]
+    ledger = res.forecasts.reindex(columns=cols).fillna({"macro_effect": 0.0})
+    # A dated ledger, so anyone can score these forecasts later: p_final is P(the stock's return beats
+    # the index's from the as_of close to the close HORIZON_DAYS trading days later). resolves_on counts
+    # weekdays; an exchange holiday moves it a day later.
+    ledger.insert(0, "as_of", str(ds.as_of.date()))
+    resolves = pd.bdate_range(ds.as_of + pd.Timedelta(days=1), periods=C.HORIZON_DAYS)[-1]
+    ledger.insert(1, "resolves_on", str(resolves.date()))
+    ledger.sort_values("p_final", ascending=False).to_csv(out / "forecasts.csv", index=False)
     res.portfolio.to_csv(out / "portfolio.csv", index=False)
     (out / "evidence.json").write_text(json.dumps([f.to_dict() for f in res.store.facts.values()], indent=1),
                                        encoding="utf-8")
