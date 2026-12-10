@@ -37,6 +37,16 @@ def set_company_ids(ids: list[str] | set[str]) -> None:
 
 _ALIASES: dict[str, re.Pattern] = {}
 # First words that are ordinary English or shared ("Asian equities", "State of the market"): never aliases alone.
+# Short names the press uses (Reuters, ET, Moneycontrol), by NSE ticker. Only live tickers ever match.
+COMMON_NAMES = {
+    "HCLTECH": ("HCLTech", "HCL Tech"), "BHARTIARTL": ("Airtel",), "ETERNAL": ("Zomato",),
+    "LT": ("L&T", "Larsen"), "M-M": ("M&M",), "SBIN": ("SBI", "State Bank"), "RELIANCE": ("Reliance", "RIL"),
+    "HINDUNILVR": ("HUL",), "MARUTI": ("Maruti",), "SUNPHARMA": ("Sun Pharma",), "POWERGRID": ("Power Grid",),
+    "TMPV": ("Tata Motors",), "ULTRACEMCO": ("UltraTech",), "ADANIPORTS": ("Adani Ports",),
+    "KOTAKBANK": ("Kotak Bank", "Kotak Mahindra"), "JIOFIN": ("Jio Financial",), "HDFCLIFE": ("HDFC Life",),
+    "SBILIFE": ("SBI Life",), "TATACONSUM": ("Tata Consumer",), "EICHERMOT": ("Eicher", "Royal Enfield"),
+    "NESTLEIND": ("Nestle India",), "DRREDDY": ("Dr Reddy",),
+}
 _GENERIC_FIRST = {"axis", "asian", "state", "power", "coal", "oil", "bharat", "hero", "sun", "tech", "eternal",
                   "dr", "jio", "tata", "hdfc", "sbi", "bajaj", "adani", "kotak", "the"}
 
@@ -55,6 +65,7 @@ def set_company_names(names: dict[str, str | None]) -> None:
     for cid, name in known.items():
         base = _norm(re.sub(r"\(.*?\)", "", name)).split()
         alts = {_norm(name), " ".join(base)} | {_norm(x) for x in re.findall(r"\((.*?)\)", name)}
+        alts |= {_norm(a) for a in COMMON_NAMES.get(cid, ())}
         if len(base) >= 3 and base[1].isalpha():
             alts.add(" ".join(base[:2]))
         if base and len(base[0]) >= 4 and base[0] not in _GENERIC_FIRST and firsts.count(base[0]) == 1:

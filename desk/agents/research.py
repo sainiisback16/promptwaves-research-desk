@@ -13,6 +13,7 @@ import pandas as pd
 
 from desk.agents.llm import LLM, SYSTEM_RULES
 from desk.data.loader import Dataset, Document
+from desk.evidence import support
 from desk.evidence.store import EvidenceStore, Fact, sentences, stance_of
 from desk.firewall.injection import wrap_as_data
 from desk.firewall.rumour import Screening
@@ -20,6 +21,7 @@ from desk.quant.features import PLAIN_NAMES
 
 BOILERPLATE = re.compile(r"^(good (morning|evening)|welcome|thank you)", re.I)
 MAX_DOCS_PER_COMPANY = 6
+MEDIA = ("wire", "rss", "social")   # news outlets; filings and company releases are about their company by source
 MAX_FACTS_PER_DOC = 3
 MAX_QUOTE_CHARS = 600
 
@@ -68,11 +70,19 @@ def _valid_items(raw: object, docs: list[Document]) -> list[tuple[Document, str,
     return out
 
 
+def _about(doc: Document, cid: str) -> bool:
+    """A news story is evidence about a company only if it names it. Yahoo tags one story to several
+    tickers (an Airtel story to Jio Financial, a US-listed ADR round-up to HDFC Bank), and a story that
+    does not name the company should not appear on its card as a reason."""
+    return doc.source_type not in MEDIA or support.mentions_company(doc.text, cid)
+
+
 def research_company(cid: str, ds: Dataset, store: EvidenceStore, screenings: dict[str, Screening],
                      llm: LLM) -> list[Fact]:
     """One LLM call per company (all usable documents together) to save API quota.
     Every quote is then verified word-for-word by code; anything else is dropped."""
-    usable = [d for d in ds.docs_for(cid) if screenings.get(d.doc_id) and screenings[d.doc_id].usable]
+    usable = [d for d in ds.docs_for(cid) if screenings.get(d.doc_id) and screenings[d.doc_id].usable
+              and _about(d, cid)]
     usable = sorted(usable, key=lambda d: d.date)[-MAX_DOCS_PER_COMPANY:]
     if not usable:
         return []

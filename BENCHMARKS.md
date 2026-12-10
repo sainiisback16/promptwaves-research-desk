@@ -246,7 +246,11 @@ established publishers (Reuters, PTI, Bloomberg, MT Newswires, Economic Times, M
 Standard, Mint, CNBC-TV18 and a few more; `TRUSTED_PUBLISHERS` in `scripts/fetch_live.py`). This dropped
 SEO and aggregator sites such as Simply Wall St, the source of the last live false alarm: the snapshot
 has 135 items and the firewall quarantines none. A story counts toward a stock's forecast only if it names
-that company (`support.mentions_company`), so a market wrap cannot move INFY. Rate news is neutral only when
+that company (`support.mentions_company`, with the short names the press uses, such as HCLTech, Airtel and
+L&T), so a market wrap cannot move INFY. The same rule now decides which stories appear on a card at all:
+Yahoo tags one story to several tickers (an Airtel story to Jio Financial, a US-listed ADR round-up to HDFC
+Bank), and 93 of the 135 do not name the company they are tagged to. Mock benchmark: unchanged (mock news
+has no company names, so the rule is off there). Rate news is neutral only when
 it is about a central-bank decision (repo rate, MPC, monetary policy); "HDFC Bank raises FD rates" keeps
 its tone. The false-alarm benchmark keeps the earlier 587-item snapshot as a fixture, so it did not shrink:
 2 of 530 distinct real items are flagged (0.4%), both the same Simply Wall St article.

@@ -133,3 +133,23 @@ def test_a_banks_own_rate_change_keeps_its_tone():
     assert stance_of("HDFC Bank raises interest rates on deposits after strong growth.") == 1
     assert stance_of("RBI's surprise rate hike leaves the strong rupee steady.") == 0
     assert stance_of("The MPC kept the policy rate unchanged; growth stays strong.") == 0
+
+
+def test_a_story_appears_on_a_card_only_if_it_names_the_company():
+    """Yahoo tags one story to several tickers; an Airtel story must not become Jio Financial's evidence."""
+    from desk.agents.research import _about
+    from desk.data.loader import Document
+    from desk.evidence import support
+    support.set_company_names({"JIOFIN": "Jio Financial Services", "BHARTIARTL": "Bharti Airtel",
+                               "HCLTECH": "HCL Technologies"})
+    try:
+        story = Document(doc_id="N-1", date="2026-12-01", kind="news", source="Reuters", source_type="wire",
+                         title="", text="Airtel to invest $2.2 billion in its digital lending arm.")
+        assert _about(story, "BHARTIARTL") and not _about(story, "JIOFIN")
+        assert _about(Document(doc_id="N-2", date="2026-12-01", kind="news", source="Reuters", source_type="wire",
+                               title="", text="India's HCLTech wins $1.14 billion deal."), "HCLTECH")
+        filing = Document(doc_id="F-1", date="2026-12-01", kind="filing", source="NSE",
+                          source_type="exchange_filing", title="", text="Board meeting outcome.")
+        assert _about(filing, "JIOFIN")          # a filing is about its company by source
+    finally:
+        support.set_company_names({})

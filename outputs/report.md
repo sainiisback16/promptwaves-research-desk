@@ -48,7 +48,7 @@ Calibration (forecast bucket vs what actually happened):
 
 Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
-Citation check: 316 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
+Citation check: 306 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
 
 ## 3. Paper portfolio
 

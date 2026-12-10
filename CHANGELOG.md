@@ -12,6 +12,8 @@
 - Ledger `resolves_on` skips NSE holidays (`config.MARKET_HOLIDAYS`): 2027-01-08.
 - Rate news is neutral only for central-bank decisions; a bank's own FD rate change keeps its tone.
 - Removed the drawdown control (it lowered live Sharpe from 0.31 to −0.19).
+- A news story appears on a company's card only if it names that company (press short names such as
+  HCLTech, Airtel, L&T included); 93 of 135 Yahoo-tagged stories did not.
 - The real-news false-alarm benchmark keeps the earlier 587-item snapshot as a fixture: 2 of 530 flagged.
 
 ## 1.3.0 (live NSE data, for the final problem statement)

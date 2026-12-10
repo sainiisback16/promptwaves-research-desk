@@ -147,17 +147,17 @@ Our estimate: a **50% chance** (about 5 in 10) that ASIANPAINT does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में ASIANPAINT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- India's Asian Paints maintains FY27 growth target, sees no immediate price hikes. [F0024]
-- By Urvi Dugar BENGALURU, July 29 (Reuters) - India's Asian Paints on Wednesday maintained its fiscal 2027 volume growth guidance of 8% to 10% and ruled out any immediate price hikes despite volatile [F0025]
-- ASIANPAINT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0021]
+- India's Asian Paints maintains FY27 growth target, sees no immediate price hikes. [F0021]
+- By Urvi Dugar BENGALURU, July 29 (Reuters) - India's Asian Paints on Wednesday maintained its fiscal 2027 volume growth guidance of 8% to 10% and ruled out any immediate price hikes despite volatile [F0022]
+- ASIANPAINT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0018]
 
 **Why it might do worse**
-- ASIANPAINT, last month's move (big recent jumps often cool off): value -0.0016, pushing the score down (-0.050). [F0020]
-- ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047). [F0023]
+- ASIANPAINT, last month's move (big recent jumps often cool off): value -0.0016, pushing the score down (-0.050). [F0017]
+- ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047). [F0020]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0021] [F0020]
-- Counter-point: ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047). [F0023]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0018] [F0017]
+- Counter-point: ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047). [F0020]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -177,11 +177,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0024] "India's Asian Paints maintains FY27 growth target, sees no immediate price hikes." (Reuters, `N-ASIANPAINT-ae7485b0-d5c`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-asian-paints-beats-first-083759772.html)
-- [F0025] "By Urvi Dugar BENGALURU, July 29 (Reuters) - India's Asian Paints on Wednesday maintained its fiscal 2027 volume growth guidance of 8% to 10% and ruled out any immediate price hikes despite volatile" (Reuters, `N-ASIANPAINT-ae7485b0-d5c`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-asian-paints-beats-first-083759772.html)
-- [F0021] "ASIANPAINT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-ASIANPAINT-sector_mom_1m`, 10 Dec 2026)
-- [F0020] "ASIANPAINT, last month's move (big recent jumps often cool off): value -0.0016, pushing the score down (-0.050)." (Quant engine, from prices.csv, `CALC-ASIANPAINT-rev_1m`, 10 Dec 2026)
-- [F0023] "ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047)." (Quant engine, from earnings.csv, `CALC-ASIANPAINT-sue`, 10 Dec 2026)
+- [F0021] "India's Asian Paints maintains FY27 growth target, sees no immediate price hikes." (Reuters, `N-ASIANPAINT-ae7485b0-d5c`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-asian-paints-beats-first-083759772.html)
+- [F0022] "By Urvi Dugar BENGALURU, July 29 (Reuters) - India's Asian Paints on Wednesday maintained its fiscal 2027 volume growth guidance of 8% to 10% and ruled out any immediate price hikes despite volatile" (Reuters, `N-ASIANPAINT-ae7485b0-d5c`, 29 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-asian-paints-beats-first-083759772.html)
+- [F0018] "ASIANPAINT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-ASIANPAINT-sector_mom_1m`, 10 Dec 2026)
+- [F0017] "ASIANPAINT, last month's move (big recent jumps often cool off): value -0.0016, pushing the score down (-0.050)." (Quant engine, from prices.csv, `CALC-ASIANPAINT-rev_1m`, 10 Dec 2026)
+- [F0020] "ASIANPAINT, the latest earnings surprise (markets under-react to earnings at first): value \+0.1491, pushing the score down (-0.047)." (Quant engine, from earnings.csv, `CALC-ASIANPAINT-sue`, 10 Dec 2026)
 
 
 ### AXISBANK · Axis Bank (Banking): no clear edge
@@ -191,16 +191,16 @@ Our estimate: a **51% chance** (about 5 in 10) that AXISBANK does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में AXISBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- AXISBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0027]
-- AXISBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0129, pushing the score up (\+0.160). [F0028]
-- AXISBANK, the latest earnings surprise (markets under-react to earnings at first): value \+2.1221, pushing the score up (\+0.293). [F0029]
+- AXISBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0024]
+- AXISBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0129, pushing the score up (\+0.160). [F0025]
+- AXISBANK, the latest earnings surprise (markets under-react to earnings at first): value \+2.1221, pushing the score up (\+0.293). [F0026]
 
 **Why it might do worse**
-- AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290). [F0026]
+- AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290). [F0023]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0027] [F0026]
-- Counter-point: AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290). [F0026]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0024] [F0023]
+- Counter-point: AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290). [F0023]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -225,10 +225,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0027] "AXISBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-AXISBANK-sector_mom_1m`, 10 Dec 2026)
-- [F0028] "AXISBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0129, pushing the score up (\+0.160)." (Quant engine, from prices.csv, `CALC-AXISBANK-idio_vol`, 10 Dec 2026)
-- [F0029] "AXISBANK, the latest earnings surprise (markets under-react to earnings at first): value \+2.1221, pushing the score up (\+0.293)." (Quant engine, from earnings.csv, `CALC-AXISBANK-sue`, 10 Dec 2026)
-- [F0026] "AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290)." (Quant engine, from prices.csv, `CALC-AXISBANK-rev_1m`, 10 Dec 2026)
+- [F0024] "AXISBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-AXISBANK-sector_mom_1m`, 10 Dec 2026)
+- [F0025] "AXISBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0129, pushing the score up (\+0.160)." (Quant engine, from prices.csv, `CALC-AXISBANK-idio_vol`, 10 Dec 2026)
+- [F0026] "AXISBANK, the latest earnings surprise (markets under-react to earnings at first): value \+2.1221, pushing the score up (\+0.293)." (Quant engine, from earnings.csv, `CALC-AXISBANK-sue`, 10 Dec 2026)
+- [F0023] "AXISBANK, last month's move (big recent jumps often cool off): value \+0.0563, pushing the score down (-0.290)." (Quant engine, from prices.csv, `CALC-AXISBANK-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -239,16 +239,16 @@ Our estimate: a **51% chance** (about 5 in 10) that BAJAJ-AUTO does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BAJAJ-AUTO के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- BAJAJ-AUTO, last month's move (big recent jumps often cool off): value -0.0977, pushing the score up (\+0.349). [F0033]
-- BAJAJ-AUTO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0141, pushing the score up (\+0.062). [F0035]
-- BAJAJ-AUTO, the latest earnings surprise (markets under-react to earnings at first): value \+1.6858, pushing the score up (\+0.218). [F0036]
+- BAJAJ-AUTO, last month's move (big recent jumps often cool off): value -0.0977, pushing the score up (\+0.349). [F0029]
+- BAJAJ-AUTO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0141, pushing the score up (\+0.062). [F0031]
+- BAJAJ-AUTO, the latest earnings surprise (markets under-react to earnings at first): value \+1.6858, pushing the score up (\+0.218). [F0032]
 
 **Why it might do worse**
-- BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0034]
+- BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0030]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0033] [F0034]
-- Counter-point: BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0034]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0029] [F0030]
+- Counter-point: BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0030]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -270,10 +270,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0033] "BAJAJ-AUTO, last month's move (big recent jumps often cool off): value -0.0977, pushing the score up (\+0.349)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-rev_1m`, 10 Dec 2026)
-- [F0035] "BAJAJ-AUTO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0141, pushing the score up (\+0.062)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-idio_vol`, 10 Dec 2026)
-- [F0036] "BAJAJ-AUTO, the latest earnings surprise (markets under-react to earnings at first): value \+1.6858, pushing the score up (\+0.218)." (Quant engine, from earnings.csv, `CALC-BAJAJ-AUTO-sue`, 10 Dec 2026)
-- [F0034] "BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-sector_mom_1m`, 10 Dec 2026)
+- [F0029] "BAJAJ-AUTO, last month's move (big recent jumps often cool off): value -0.0977, pushing the score up (\+0.349)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-rev_1m`, 10 Dec 2026)
+- [F0031] "BAJAJ-AUTO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0141, pushing the score up (\+0.062)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-idio_vol`, 10 Dec 2026)
+- [F0032] "BAJAJ-AUTO, the latest earnings surprise (markets under-react to earnings at first): value \+1.6858, pushing the score up (\+0.218)." (Quant engine, from earnings.csv, `CALC-BAJAJ-AUTO-sue`, 10 Dec 2026)
+- [F0030] "BAJAJ-AUTO, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-BAJAJ-AUTO-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -284,16 +284,16 @@ Our estimate: a **49% chance** (about 5 in 10) that BAJAJFINSV does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BAJAJFINSV के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- BAJAJFINSV, last month's move (big recent jumps often cool off): value -0.0273, pushing the score up (\+0.057). [F0038]
-- BAJAJFINSV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0104, pushing the score up (\+0.349). [F0040]
-- BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128). [F0041]
+- BAJAJFINSV, last month's move (big recent jumps often cool off): value -0.0273, pushing the score up (\+0.057). [F0034]
+- BAJAJFINSV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0104, pushing the score up (\+0.349). [F0036]
+- BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128). [F0037]
 
 **Why it might do worse**
-- BAJAJFINSV, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0039]
+- BAJAJFINSV, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0035]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0038] [F0039]
-- Counter-point: BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128). [F0041]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0034] [F0035]
+- Counter-point: BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128). [F0037]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -315,10 +315,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0038] "BAJAJFINSV, last month's move (big recent jumps often cool off): value -0.0273, pushing the score up (\+0.057)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-rev_1m`, 10 Dec 2026)
-- [F0040] "BAJAJFINSV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0104, pushing the score up (\+0.349)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-idio_vol`, 10 Dec 2026)
-- [F0041] "BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128)." (Quant engine, from earnings.csv, `CALC-BAJAJFINSV-sue`, 10 Dec 2026)
-- [F0039] "BAJAJFINSV, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-sector_mom_1m`, 10 Dec 2026)
+- [F0034] "BAJAJFINSV, last month's move (big recent jumps often cool off): value -0.0273, pushing the score up (\+0.057)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-rev_1m`, 10 Dec 2026)
+- [F0036] "BAJAJFINSV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0104, pushing the score up (\+0.349)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-idio_vol`, 10 Dec 2026)
+- [F0037] "BAJAJFINSV, the latest earnings surprise (markets under-react to earnings at first): value \+1.1673, pushing the score up (\+0.128)." (Quant engine, from earnings.csv, `CALC-BAJAJFINSV-sue`, 10 Dec 2026)
+- [F0035] "BAJAJFINSV, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-BAJAJFINSV-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -329,18 +329,18 @@ Our estimate: a **49% chance** (about 5 in 10) that BAJFINANCE does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BAJFINANCE के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- India's Bajaj Finance hits record high on strong loan growth, asset quality. [F0051]
-- July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0052]
-- India's Bajaj Finance beats profit view on higher loan growth, asset quality boost. [F0049]
+- India's Bajaj Finance hits record high on strong loan growth, asset quality. [F0044]
+- July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0045]
+- India's Bajaj Finance beats profit view on higher loan growth, asset quality boost. [F0042]
 
 **Why it might do worse**
-- BAJFINANCE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0043]
-- BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0163, pushing the score down (-0.098). [F0044]
-- BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.150). [F0045]
+- BAJFINANCE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0039]
+- BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0163, pushing the score down (-0.098). [F0040]
+- BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.150). [F0041]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0042] [F0043]
-- Counter-point: July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0052]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0038] [F0039]
+- Counter-point: July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0045]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -362,13 +362,13 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0051] "India's Bajaj Finance hits record high on strong loan growth, asset quality." (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
-- [F0052] "July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality" (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
-- [F0049] "India's Bajaj Finance beats profit view on higher loan growth, asset quality boost." (Reuters, `N-BAJFINANCE-e9b04981-e75`, 30 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-posts-higher-095501327.html)
-- [F0043] "BAJFINANCE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-sector_mom_1m`, 10 Dec 2026)
-- [F0044] "BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0163, pushing the score down (-0.098)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-idio_vol`, 10 Dec 2026)
-- [F0045] "BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.150)." (Quant engine, from earnings.csv, `CALC-BAJFINANCE-sue`, 10 Dec 2026)
-- [F0042] "BAJFINANCE, last month's move (big recent jumps often cool off): value -0.0186, pushing the score up (\+0.021)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-rev_1m`, 10 Dec 2026)
+- [F0044] "India's Bajaj Finance hits record high on strong loan growth, asset quality." (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
+- [F0045] "July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality" (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
+- [F0042] "India's Bajaj Finance beats profit view on higher loan growth, asset quality boost." (Reuters, `N-BAJFINANCE-e9b04981-e75`, 30 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-posts-higher-095501327.html)
+- [F0039] "BAJFINANCE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-sector_mom_1m`, 10 Dec 2026)
+- [F0040] "BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0163, pushing the score down (-0.098)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-idio_vol`, 10 Dec 2026)
+- [F0041] "BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.150)." (Quant engine, from earnings.csv, `CALC-BAJFINANCE-sue`, 10 Dec 2026)
+- [F0038] "BAJFINANCE, last month's move (big recent jumps often cool off): value -0.0186, pushing the score up (\+0.021)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -382,12 +382,12 @@ Our estimate: a **51% chance** (about 5 in 10) that BEL does better than the ove
 - Nothing strong on this side.
 
 **Why it might do worse**
-- BEL, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199). [F0054]
-- BEL, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0055]
-- BEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.004). [F0056]
+- BEL, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199). [F0046]
+- BEL, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0047]
+- BEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.004). [F0048]
 
 **Reasons to be careful**
-- Counter-point: BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.030). [F0057]
+- Counter-point: BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.030). [F0049]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -409,10 +409,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0054] "BEL, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199)." (Quant engine, from prices.csv, `CALC-BEL-rev_1m`, 10 Dec 2026)
-- [F0055] "BEL, its sector's recent performance: value -0.0421, pushing the score down (-0.177)." (Quant engine, from prices.csv, `CALC-BEL-sector_mom_1m`, 10 Dec 2026)
-- [F0056] "BEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.004)." (Quant engine, from prices.csv, `CALC-BEL-idio_vol`, 10 Dec 2026)
-- [F0057] "BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.030)." (Quant engine, from earnings.csv, `CALC-BEL-sue`, 10 Dec 2026)
+- [F0046] "BEL, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199)." (Quant engine, from prices.csv, `CALC-BEL-rev_1m`, 10 Dec 2026)
+- [F0047] "BEL, its sector's recent performance: value -0.0421, pushing the score down (-0.177)." (Quant engine, from prices.csv, `CALC-BEL-sector_mom_1m`, 10 Dec 2026)
+- [F0048] "BEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.004)." (Quant engine, from prices.csv, `CALC-BEL-idio_vol`, 10 Dec 2026)
+- [F0049] "BEL, the latest earnings surprise (markets under-react to earnings at first): value \+0.2451, pushing the score down (-0.030)." (Quant engine, from earnings.csv, `CALC-BEL-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -423,16 +423,16 @@ Our estimate: a **49% chance** (about 5 in 10) that BHARTIARTL does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BHARTIARTL के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0620, pushing the score up (\+0.201). [F0058]
-- BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186). [F0060]
+- BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0620, pushing the score up (\+0.201). [F0050]
+- BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186). [F0052]
 
 **Why it might do worse**
-- BHARTIARTL, its sector's recent performance: value -0.0620, pushing the score down (-0.300). [F0059]
-- BHARTIARTL, the latest earnings surprise (markets under-react to earnings at first): value -0.1933, pushing the score down (-0.106). [F0061]
+- BHARTIARTL, its sector's recent performance: value -0.0620, pushing the score down (-0.300). [F0051]
+- BHARTIARTL, the latest earnings surprise (markets under-react to earnings at first): value -0.1933, pushing the score down (-0.106). [F0053]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0058] [F0059]
-- Counter-point: BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186). [F0060]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0050] [F0051]
+- Counter-point: BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186). [F0052]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -454,10 +454,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0058] "BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0620, pushing the score up (\+0.201)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-rev_1m`, 10 Dec 2026)
-- [F0060] "BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-idio_vol`, 10 Dec 2026)
-- [F0059] "BHARTIARTL, its sector's recent performance: value -0.0620, pushing the score down (-0.300)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-sector_mom_1m`, 10 Dec 2026)
-- [F0061] "BHARTIARTL, the latest earnings surprise (markets under-react to earnings at first): value -0.1933, pushing the score down (-0.106)." (Quant engine, from earnings.csv, `CALC-BHARTIARTL-sue`, 10 Dec 2026)
+- [F0050] "BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0620, pushing the score up (\+0.201)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-rev_1m`, 10 Dec 2026)
+- [F0052] "BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.186)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-idio_vol`, 10 Dec 2026)
+- [F0051] "BHARTIARTL, its sector's recent performance: value -0.0620, pushing the score down (-0.300)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-sector_mom_1m`, 10 Dec 2026)
+- [F0053] "BHARTIARTL, the latest earnings surprise (markets under-react to earnings at first): value -0.1933, pushing the score down (-0.106)." (Quant engine, from earnings.csv, `CALC-BHARTIARTL-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -468,16 +468,16 @@ Our estimate: a **50% chance** (about 5 in 10) that CIPLA does better than the o
 > हमारा अनुमान: अगले 4 हफ़्तों में CIPLA के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- CIPLA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0068]
-- CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322). [F0069]
+- CIPLA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0058]
+- CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322). [F0059]
 
 **Why it might do worse**
-- CIPLA, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199). [F0067]
-- CIPLA, the latest earnings surprise (markets under-react to earnings at first): value -0.7234, pushing the score down (-0.197). [F0070]
+- CIPLA, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199). [F0057]
+- CIPLA, the latest earnings surprise (markets under-react to earnings at first): value -0.7234, pushing the score down (-0.197). [F0060]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0068] [F0067]
-- Counter-point: CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322). [F0069]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0058] [F0057]
+- Counter-point: CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322). [F0059]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -497,10 +497,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0068] "CIPLA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-CIPLA-sector_mom_1m`, 10 Dec 2026)
-- [F0069] "CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322)." (Quant engine, from prices.csv, `CALC-CIPLA-idio_vol`, 10 Dec 2026)
-- [F0067] "CIPLA, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199)." (Quant engine, from prices.csv, `CALC-CIPLA-rev_1m`, 10 Dec 2026)
-- [F0070] "CIPLA, the latest earnings surprise (markets under-react to earnings at first): value -0.7234, pushing the score down (-0.197)." (Quant engine, from earnings.csv, `CALC-CIPLA-sue`, 10 Dec 2026)
+- [F0058] "CIPLA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-CIPLA-sector_mom_1m`, 10 Dec 2026)
+- [F0059] "CIPLA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0107, pushing the score up (\+0.322)." (Quant engine, from prices.csv, `CALC-CIPLA-idio_vol`, 10 Dec 2026)
+- [F0057] "CIPLA, last month's move (big recent jumps often cool off): value \+0.0343, pushing the score down (-0.199)." (Quant engine, from prices.csv, `CALC-CIPLA-rev_1m`, 10 Dec 2026)
+- [F0060] "CIPLA, the latest earnings surprise (markets under-react to earnings at first): value -0.7234, pushing the score down (-0.197)." (Quant engine, from earnings.csv, `CALC-CIPLA-sue`, 10 Dec 2026)
 
 
 ### COALINDIA · Coal India (Energy): no clear edge
@@ -510,16 +510,16 @@ Our estimate: a **51% chance** (about 5 in 10) that COALINDIA does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में COALINDIA के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- COALINDIA, last month's move (big recent jumps often cool off): value -0.0662, pushing the score up (\+0.218). [F0072]
-- COALINDIA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0145, pushing the score up (\+0.035). [F0074]
-- COALINDIA, the latest earnings surprise (markets under-react to earnings at first): value \+1.9847, pushing the score up (\+0.269). [F0075]
+- COALINDIA, last month's move (big recent jumps often cool off): value -0.0662, pushing the score up (\+0.218). [F0061]
+- COALINDIA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0145, pushing the score up (\+0.035). [F0063]
+- COALINDIA, the latest earnings surprise (markets under-react to earnings at first): value \+1.9847, pushing the score up (\+0.269). [F0064]
 
 **Why it might do worse**
-- COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0073]
+- COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0062]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0072] [F0073]
-- Counter-point: COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0073]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0061] [F0062]
+- Counter-point: COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0062]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -545,10 +545,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0072] "COALINDIA, last month's move (big recent jumps often cool off): value -0.0662, pushing the score up (\+0.218)." (Quant engine, from prices.csv, `CALC-COALINDIA-rev_1m`, 10 Dec 2026)
-- [F0074] "COALINDIA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0145, pushing the score up (\+0.035)." (Quant engine, from prices.csv, `CALC-COALINDIA-idio_vol`, 10 Dec 2026)
-- [F0075] "COALINDIA, the latest earnings surprise (markets under-react to earnings at first): value \+1.9847, pushing the score up (\+0.269)." (Quant engine, from earnings.csv, `CALC-COALINDIA-sue`, 10 Dec 2026)
-- [F0073] "COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-COALINDIA-sector_mom_1m`, 10 Dec 2026)
+- [F0061] "COALINDIA, last month's move (big recent jumps often cool off): value -0.0662, pushing the score up (\+0.218)." (Quant engine, from prices.csv, `CALC-COALINDIA-rev_1m`, 10 Dec 2026)
+- [F0063] "COALINDIA, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0145, pushing the score up (\+0.035)." (Quant engine, from prices.csv, `CALC-COALINDIA-idio_vol`, 10 Dec 2026)
+- [F0064] "COALINDIA, the latest earnings surprise (markets under-react to earnings at first): value \+1.9847, pushing the score up (\+0.269)." (Quant engine, from earnings.csv, `CALC-COALINDIA-sue`, 10 Dec 2026)
+- [F0062] "COALINDIA, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-COALINDIA-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -559,16 +559,16 @@ Our estimate: a **50% chance** (about 5 in 10) that DRREDDY does better than the
 > हमारा अनुमान: अगले 4 हफ़्तों में DRREDDY के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0077]
+- DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0066]
 
 **Why it might do worse**
-- Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading. [F0082]
-- Asian Equities Traded in the US as American Depositary Receipts Decline in Wednesday Trading. [F0081]
-- DRREDDY, last month's move (big recent jumps often cool off): value -0.0037, pushing the score down (-0.041). [F0076]
+- DRREDDY, last month's move (big recent jumps often cool off): value -0.0037, pushing the score down (-0.041). [F0065]
+- DRREDDY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0161, pushing the score down (-0.086). [F0067]
+- DRREDDY, the latest earnings surprise (markets under-react to earnings at first): value -0.5176, pushing the score down (-0.162). [F0068]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0077] [F0076]
-- Counter-point: DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0077]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0066] [F0065]
+- Counter-point: DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0066]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -588,10 +588,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0077] "DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-DRREDDY-sector_mom_1m`, 10 Dec 2026)
-- [F0082] "Asian Equities Traded in the US as American Depositary Receipts Decline in Thursday Trading." (MT Newswires, `N-DRREDDY-101c6167-069`, 03 Dec 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-155121695.html)
-- [F0081] "Asian Equities Traded in the US as American Depositary Receipts Decline in Wednesday Trading." (MT Newswires, `N-DRREDDY-55b8574b-bb2`, 18 Nov 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-153806622.html)
-- [F0076] "DRREDDY, last month's move (big recent jumps often cool off): value -0.0037, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-DRREDDY-rev_1m`, 10 Dec 2026)
+- [F0066] "DRREDDY, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-DRREDDY-sector_mom_1m`, 10 Dec 2026)
+- [F0065] "DRREDDY, last month's move (big recent jumps often cool off): value -0.0037, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-DRREDDY-rev_1m`, 10 Dec 2026)
+- [F0067] "DRREDDY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0161, pushing the score down (-0.086)." (Quant engine, from prices.csv, `CALC-DRREDDY-idio_vol`, 10 Dec 2026)
+- [F0068] "DRREDDY, the latest earnings surprise (markets under-react to earnings at first): value -0.5176, pushing the score down (-0.162)." (Quant engine, from earnings.csv, `CALC-DRREDDY-sue`, 10 Dec 2026)
 
 
 ### EICHERMOT · Eicher Motors (Auto): no clear edge
@@ -601,16 +601,16 @@ Our estimate: a **51% chance** (about 5 in 10) that EICHERMOT does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में EICHERMOT के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- EICHERMOT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0135, pushing the score up (\+0.113). [F0085]
+- EICHERMOT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0135, pushing the score up (\+0.113). [F0071]
 
 **Why it might do worse**
-- EICHERMOT, last month's move (big recent jumps often cool off): value \+0.0519, pushing the score down (-0.272). [F0083]
-- EICHERMOT, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0084]
-- EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200). [F0086]
+- EICHERMOT, last month's move (big recent jumps often cool off): value \+0.0519, pushing the score down (-0.272). [F0069]
+- EICHERMOT, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0070]
+- EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200). [F0072]
 
 **Reasons to be careful**
-- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0085] [F0083]
-- Counter-point: EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200). [F0086]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0071] [F0069]
+- Counter-point: EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200). [F0072]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -632,10 +632,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0085] "EICHERMOT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0135, pushing the score up (\+0.113)." (Quant engine, from prices.csv, `CALC-EICHERMOT-idio_vol`, 10 Dec 2026)
-- [F0083] "EICHERMOT, last month's move (big recent jumps often cool off): value \+0.0519, pushing the score down (-0.272)." (Quant engine, from prices.csv, `CALC-EICHERMOT-rev_1m`, 10 Dec 2026)
-- [F0084] "EICHERMOT, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-EICHERMOT-sector_mom_1m`, 10 Dec 2026)
-- [F0086] "EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200)." (Quant engine, from earnings.csv, `CALC-EICHERMOT-sue`, 10 Dec 2026)
+- [F0071] "EICHERMOT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0135, pushing the score up (\+0.113)." (Quant engine, from prices.csv, `CALC-EICHERMOT-idio_vol`, 10 Dec 2026)
+- [F0069] "EICHERMOT, last month's move (big recent jumps often cool off): value \+0.0519, pushing the score down (-0.272)." (Quant engine, from prices.csv, `CALC-EICHERMOT-rev_1m`, 10 Dec 2026)
+- [F0070] "EICHERMOT, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-EICHERMOT-sector_mom_1m`, 10 Dec 2026)
+- [F0072] "EICHERMOT, the latest earnings surprise (markets under-react to earnings at first): value -0.7380, pushing the score down (-0.200)." (Quant engine, from earnings.csv, `CALC-EICHERMOT-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -646,17 +646,16 @@ Our estimate: a **50% chance** (about 5 in 10) that ETERNAL does better than the
 > हमारा अनुमान: अगले 4 हफ़्तों में ETERNAL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Aug 6 (Reuters) - India's Swiggy on Thursday said it is targeting core earnings of 100 billion rupees (\$1.05 billion) by fiscal year 2031, driven by growth in its food delivery business and quick- [F0094]
-- ETERNAL, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0088]
-- ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062). [F0090]
+- ETERNAL, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0074]
+- ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062). [F0076]
 
 **Why it might do worse**
-- ETERNAL, last month's move (big recent jumps often cool off): value \+0.0857, pushing the score down (-0.412). [F0087]
-- ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072). [F0089]
+- ETERNAL, last month's move (big recent jumps often cool off): value \+0.0857, pushing the score down (-0.412). [F0073]
+- ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072). [F0075]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0088] [F0087]
-- Counter-point: ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072). [F0089]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0074] [F0073]
+- Counter-point: ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072). [F0075]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -679,11 +678,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0094] "Aug 6 (Reuters) - India's Swiggy on Thursday said it is targeting core earnings of 100 billion rupees (\$1.05 billion) by fiscal year 2031, driven by growth in its food delivery business and quick-" (Reuters, `N-ETERNAL-cef10461-84c`, 06 Aug 2026) [link](https://sg.finance.yahoo.com/news/indias-swiggy-targets-1-05-045649741.html)
-- [F0088] "ETERNAL, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-ETERNAL-sector_mom_1m`, 10 Dec 2026)
-- [F0090] "ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062)." (Quant engine, from earnings.csv, `CALC-ETERNAL-sue`, 10 Dec 2026)
-- [F0087] "ETERNAL, last month's move (big recent jumps often cool off): value \+0.0857, pushing the score down (-0.412)." (Quant engine, from prices.csv, `CALC-ETERNAL-rev_1m`, 10 Dec 2026)
-- [F0089] "ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-ETERNAL-idio_vol`, 10 Dec 2026)
+- [F0074] "ETERNAL, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-ETERNAL-sector_mom_1m`, 10 Dec 2026)
+- [F0076] "ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062)." (Quant engine, from earnings.csv, `CALC-ETERNAL-sue`, 10 Dec 2026)
+- [F0073] "ETERNAL, last month's move (big recent jumps often cool off): value \+0.0857, pushing the score down (-0.412)." (Quant engine, from prices.csv, `CALC-ETERNAL-rev_1m`, 10 Dec 2026)
+- [F0075] "ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.072)." (Quant engine, from prices.csv, `CALC-ETERNAL-idio_vol`, 10 Dec 2026)
 
 
 ### GRASIM · Grasim Industries (Materials): no clear edge
@@ -693,16 +691,16 @@ Our estimate: a **49% chance** (about 5 in 10) that GRASIM does better than the 
 > हमारा अनुमान: अगले 4 हफ़्तों में GRASIM के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0104]
-- GRASIM, last month's move (big recent jumps often cool off): value -0.0261, pushing the score up (\+0.052). [F0100]
-- GRASIM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.300). [F0102]
+- Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0085]
+- GRASIM, last month's move (big recent jumps often cool off): value -0.0261, pushing the score up (\+0.052). [F0081]
+- GRASIM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.300). [F0083]
 
 **Why it might do worse**
-- GRASIM, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0101]
+- GRASIM, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0082]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0100] [F0101]
-- Counter-point: Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0104]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0081] [F0082]
+- Counter-point: Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles [F0085]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -724,10 +722,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0104] "Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles" (Reuters, `N-GRASIM-faae3b36-17b`, 12 Aug 2026) [link](https://sg.finance.yahoo.com/news/indias-grasim-industries-swings-first-090930569.html)
-- [F0100] "GRASIM, last month's move (big recent jumps often cool off): value -0.0261, pushing the score up (\+0.052)." (Quant engine, from prices.csv, `CALC-GRASIM-rev_1m`, 10 Dec 2026)
-- [F0102] "GRASIM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.300)." (Quant engine, from prices.csv, `CALC-GRASIM-idio_vol`, 10 Dec 2026)
-- [F0101] "GRASIM, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-GRASIM-sector_mom_1m`, 10 Dec 2026)
+- [F0085] "Aug 12 (Reuters) - India's Grasim Industries swung to a standalone profit in the first quarter on Wednesday, helped by strong earnings in its fibre business, which supplies materials used in textiles" (Reuters, `N-GRASIM-faae3b36-17b`, 12 Aug 2026) [link](https://sg.finance.yahoo.com/news/indias-grasim-industries-swings-first-090930569.html)
+- [F0081] "GRASIM, last month's move (big recent jumps often cool off): value -0.0261, pushing the score up (\+0.052)." (Quant engine, from prices.csv, `CALC-GRASIM-rev_1m`, 10 Dec 2026)
+- [F0083] "GRASIM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.300)." (Quant engine, from prices.csv, `CALC-GRASIM-idio_vol`, 10 Dec 2026)
+- [F0082] "GRASIM, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-GRASIM-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -738,17 +736,18 @@ Our estimate: a **49% chance** (about 5 in 10) that HCLTECH does better than the
 > हमारा अनुमान: अगले 4 हफ़्तों में HCLTECH के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- HCLTECH, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0106]
-- HCLTECH, the latest earnings surprise (markets under-react to earnings at first): value \+1.9624, pushing the score up (\+0.265). [F0108]
+- The April-to-June quarter is usually ‌a strong one for India's \$315 billion IT sector, helped by higher billing days and new project starts, but analysts expect a ​slow start to the fiscal year that would push back hopes of a recovery. [F0095]
+- India's HCLTech has won a \$1.14 billion deal with a ‌major European firm, the software services ‌exporter said on Friday. [F0091]
+- HCLTECH, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0087]
 
 **Why it might do worse**
-- Trump administration proposes axing grace period for H-1B visa holders after job loss. [F0115]
-- India's Wipro lags peers after earnings miss, weak forecast [F0109]
-- HCLTECH, last month's move (big recent jumps often cool off): value \+0.0744, pushing the score down (-0.365). [F0105]
+- Indian IT firms face muted Q1 as AI shift, weak demand weigh. [F0093]
+- India's top information technology companies are expected to report another subdued quarter, as AI-driven pricing pressure, weak client spending, and ‌global geopolitical turmoil continue to weigh on growth, nine brokerages said. [F0094]
+- HCLTECH, last month's move (big recent jumps often cool off): value \+0.0744, pushing the score down (-0.365). [F0086]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0106] [F0105]
-- Counter-point: HCLTECH, the latest earnings surprise (markets under-react to earnings at first): value \+1.9624, pushing the score up (\+0.265). [F0108]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0087] [F0086]
+- Counter-point: The April-to-June quarter is usually ‌a strong one for India's \$315 billion IT sector, helped by higher billing days and new project starts, but analysts expect a ​slow start to the fiscal year that would push back hopes of a recovery. [F0095]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -773,11 +772,12 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0106] "HCLTECH, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-HCLTECH-sector_mom_1m`, 10 Dec 2026)
-- [F0108] "HCLTECH, the latest earnings surprise (markets under-react to earnings at first): value \+1.9624, pushing the score up (\+0.265)." (Quant engine, from earnings.csv, `CALC-HCLTECH-sue`, 10 Dec 2026)
-- [F0115] "Trump administration proposes axing grace period for H-1B visa holders after job loss." (Reuters, `N-HCLTECH-605cb1a4-3eb`, 10 Sep 2026) [link](https://finance.yahoo.com/news/trump-administration-proposes-waiving-grace-152322715.html)
-- [F0109] "India's Wipro lags peers after earnings miss, weak forecast" (Reuters, `N-HCLTECH-2834963b-e7f`, 16 Jul 2026) [link](https://finance.yahoo.com/technology/articles/indias-wipro-misses-first-quarter-102301190.html)
-- [F0105] "HCLTECH, last month's move (big recent jumps often cool off): value \+0.0744, pushing the score down (-0.365)." (Quant engine, from prices.csv, `CALC-HCLTECH-rev_1m`, 10 Dec 2026)
+- [F0095] "The April-to-June quarter is usually ‌a strong one for India's \$315 billion IT sector, helped by higher billing days and new project starts, but analysts expect a ​slow start to the fiscal year that would push back hopes of a recovery." (Reuters, `N-HCLTECH-39fb2833-936`, 06 Jul 2026) [link](https://finance.yahoo.com/technology/articles/indian-firms-face-muted-q1-094537453.html)
+- [F0091] "India's HCLTech has won a \$1.14 billion deal with a ‌major European firm, the software services ‌exporter said on Friday." (Reuters, `N-HCLTECH-c0f84cfd-ffb`, 03 Jul 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-hcltech-wins-1-14-041320243.html)
+- [F0087] "HCLTECH, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-HCLTECH-sector_mom_1m`, 10 Dec 2026)
+- [F0093] "Indian IT firms face muted Q1 as AI shift, weak demand weigh." (Reuters, `N-HCLTECH-39fb2833-936`, 06 Jul 2026) [link](https://finance.yahoo.com/technology/articles/indian-firms-face-muted-q1-094537453.html)
+- [F0094] "India's top information technology companies are expected to report another subdued quarter, as AI-driven pricing pressure, weak client spending, and ‌global geopolitical turmoil continue to weigh on growth, nine brokerages said." (Reuters, `N-HCLTECH-39fb2833-936`, 06 Jul 2026) [link](https://finance.yahoo.com/technology/articles/indian-firms-face-muted-q1-094537453.html)
+- [F0086] "HCLTECH, last month's move (big recent jumps often cool off): value \+0.0744, pushing the score down (-0.365)." (Quant engine, from prices.csv, `CALC-HCLTECH-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -788,17 +788,16 @@ Our estimate: a **51% chance** (about 5 in 10) that HDFCBANK does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में HDFCBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- HDFCBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0118]
-- HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0111, pushing the score up (\+0.297). [F0119]
+- HDFCBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0099]
+- HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0111, pushing the score up (\+0.297). [F0100]
 
 **Why it might do worse**
-- Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week. [F0121]
-- HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0410, pushing the score down (-0.227). [F0117]
-- HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.199). [F0120]
+- HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0410, pushing the score down (-0.227). [F0098]
+- HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.199). [F0101]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0118] [F0117]
-- Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week. [F0121]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0099] [F0098]
+- Counter-point: HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.199). [F0101]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -820,11 +819,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0118] "HDFCBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-HDFCBANK-sector_mom_1m`, 10 Dec 2026)
-- [F0119] "HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0111, pushing the score up (\+0.297)." (Quant engine, from prices.csv, `CALC-HDFCBANK-idio_vol`, 10 Dec 2026)
-- [F0121] "Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week." (MT Newswires, `N-HDFCBANK-60268c39-167`, 20 Nov 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154056709.html)
-- [F0117] "HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0410, pushing the score down (-0.227)." (Quant engine, from prices.csv, `CALC-HDFCBANK-rev_1m`, 10 Dec 2026)
-- [F0120] "HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.199)." (Quant engine, from earnings.csv, `CALC-HDFCBANK-sue`, 10 Dec 2026)
+- [F0099] "HDFCBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-HDFCBANK-sector_mom_1m`, 10 Dec 2026)
+- [F0100] "HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0111, pushing the score up (\+0.297)." (Quant engine, from prices.csv, `CALC-HDFCBANK-idio_vol`, 10 Dec 2026)
+- [F0098] "HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0410, pushing the score down (-0.227)." (Quant engine, from prices.csv, `CALC-HDFCBANK-rev_1m`, 10 Dec 2026)
+- [F0101] "HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.199)." (Quant engine, from earnings.csv, `CALC-HDFCBANK-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -835,16 +833,16 @@ Our estimate: a **49% chance** (about 5 in 10) that HDFCLIFE does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में HDFCLIFE के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036). [F0127]
+- HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036). [F0105]
 
 **Why it might do worse**
-- HDFCLIFE, last month's move (big recent jumps often cool off): value \+0.0002, pushing the score down (-0.057). [F0124]
-- HDFCLIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0125]
-- HDFCLIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0165, pushing the score down (-0.120). [F0126]
+- HDFCLIFE, last month's move (big recent jumps often cool off): value \+0.0002, pushing the score down (-0.057). [F0102]
+- HDFCLIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0103]
+- HDFCLIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0165, pushing the score down (-0.120). [F0104]
 
 **Reasons to be careful**
-- Mixed signals: the latest earnings surprise (markets under-react to earnings at first) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0127] [F0124]
-- Counter-point: HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036). [F0127]
+- Mixed signals: the latest earnings surprise (markets under-react to earnings at first) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0105] [F0102]
+- Counter-point: HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036). [F0105]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -866,10 +864,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0127] "HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036)." (Quant engine, from earnings.csv, `CALC-HDFCLIFE-sue`, 10 Dec 2026)
-- [F0124] "HDFCLIFE, last month's move (big recent jumps often cool off): value \+0.0002, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-rev_1m`, 10 Dec 2026)
-- [F0125] "HDFCLIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-sector_mom_1m`, 10 Dec 2026)
-- [F0126] "HDFCLIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0165, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-idio_vol`, 10 Dec 2026)
+- [F0105] "HDFCLIFE, the latest earnings surprise (markets under-react to earnings at first): value \+0.6314, pushing the score up (\+0.036)." (Quant engine, from earnings.csv, `CALC-HDFCLIFE-sue`, 10 Dec 2026)
+- [F0102] "HDFCLIFE, last month's move (big recent jumps often cool off): value \+0.0002, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-rev_1m`, 10 Dec 2026)
+- [F0103] "HDFCLIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-sector_mom_1m`, 10 Dec 2026)
+- [F0104] "HDFCLIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0165, pushing the score down (-0.120)." (Quant engine, from prices.csv, `CALC-HDFCLIFE-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -880,18 +878,16 @@ Our estimate: a **51% chance** (about 5 in 10) that HEROMOTOCO does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में HEROMOTOCO के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Castrol India's quarterly profit jumps on strong retail, industrial demand. [F0132]
-- Aug 4 (Reuters) - Engine oil maker Castrol India posted a 42.6% rise in its quarterly profit on Tuesday, helped by strong volume growth across its consumer, industrial and institutional businesses. [F0133]
-- HEROMOTOCO, last month's move (big recent jumps often cool off): value -0.0269, pushing the score up (\+0.055). [F0128]
+- HEROMOTOCO, last month's move (big recent jumps often cool off): value -0.0269, pushing the score up (\+0.055). [F0106]
 
 **Why it might do worse**
-- HEROMOTOCO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0129]
-- HEROMOTOCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0169, pushing the score down (-0.145). [F0130]
-- HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238). [F0131]
+- HEROMOTOCO, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0107]
+- HEROMOTOCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0169, pushing the score down (-0.145). [F0108]
+- HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238). [F0109]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0128] [F0129]
-- Counter-point: HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238). [F0131]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0106] [F0107]
+- Counter-point: HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238). [F0109]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -913,12 +909,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0132] "Castrol India's quarterly profit jumps on strong retail, industrial demand." (Reuters, `N-HEROMOTOCO-da36a90a-b63`, 04 Aug 2026) [link](https://sg.finance.yahoo.com/news/castrol-indias-quarterly-profit-jumps-105949110.html)
-- [F0133] "Aug 4 (Reuters) - Engine oil maker Castrol India posted a 42.6% rise in its quarterly profit on Tuesday, helped by strong volume growth across its consumer, industrial and institutional businesses." (Reuters, `N-HEROMOTOCO-da36a90a-b63`, 04 Aug 2026) [link](https://sg.finance.yahoo.com/news/castrol-indias-quarterly-profit-jumps-105949110.html)
-- [F0128] "HEROMOTOCO, last month's move (big recent jumps often cool off): value -0.0269, pushing the score up (\+0.055)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-rev_1m`, 10 Dec 2026)
-- [F0129] "HEROMOTOCO, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-sector_mom_1m`, 10 Dec 2026)
-- [F0130] "HEROMOTOCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0169, pushing the score down (-0.145)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-idio_vol`, 10 Dec 2026)
-- [F0131] "HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238)." (Quant engine, from earnings.csv, `CALC-HEROMOTOCO-sue`, 10 Dec 2026)
+- [F0106] "HEROMOTOCO, last month's move (big recent jumps often cool off): value -0.0269, pushing the score up (\+0.055)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-rev_1m`, 10 Dec 2026)
+- [F0107] "HEROMOTOCO, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-sector_mom_1m`, 10 Dec 2026)
+- [F0108] "HEROMOTOCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0169, pushing the score down (-0.145)." (Quant engine, from prices.csv, `CALC-HEROMOTOCO-idio_vol`, 10 Dec 2026)
+- [F0109] "HEROMOTOCO, the latest earnings surprise (markets under-react to earnings at first): value -0.9602, pushing the score down (-0.238)." (Quant engine, from earnings.csv, `CALC-HEROMOTOCO-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -929,16 +923,16 @@ Our estimate: a **49% chance** (about 5 in 10) that HINDALCO does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में HINDALCO के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- HINDALCO, last month's move (big recent jumps often cool off): value -0.0796, pushing the score up (\+0.274). [F0134]
-- HINDALCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0133, pushing the score up (\+0.129). [F0136]
-- HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002). [F0137]
+- HINDALCO, last month's move (big recent jumps often cool off): value -0.0796, pushing the score up (\+0.274). [F0110]
+- HINDALCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0133, pushing the score up (\+0.129). [F0112]
+- HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002). [F0113]
 
 **Why it might do worse**
-- HINDALCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0135]
+- HINDALCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0111]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0134] [F0135]
-- Counter-point: HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002). [F0137]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0110] [F0111]
+- Counter-point: HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002). [F0113]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -963,10 +957,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0134] "HINDALCO, last month's move (big recent jumps often cool off): value -0.0796, pushing the score up (\+0.274)." (Quant engine, from prices.csv, `CALC-HINDALCO-rev_1m`, 10 Dec 2026)
-- [F0136] "HINDALCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0133, pushing the score up (\+0.129)." (Quant engine, from prices.csv, `CALC-HINDALCO-idio_vol`, 10 Dec 2026)
-- [F0137] "HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002)." (Quant engine, from earnings.csv, `CALC-HINDALCO-sue`, 10 Dec 2026)
-- [F0135] "HINDALCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-HINDALCO-sector_mom_1m`, 10 Dec 2026)
+- [F0110] "HINDALCO, last month's move (big recent jumps often cool off): value -0.0796, pushing the score up (\+0.274)." (Quant engine, from prices.csv, `CALC-HINDALCO-rev_1m`, 10 Dec 2026)
+- [F0112] "HINDALCO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0133, pushing the score up (\+0.129)." (Quant engine, from prices.csv, `CALC-HINDALCO-idio_vol`, 10 Dec 2026)
+- [F0113] "HINDALCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.4321, pushing the score up (\+0.002)." (Quant engine, from earnings.csv, `CALC-HINDALCO-sue`, 10 Dec 2026)
+- [F0111] "HINDALCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-HINDALCO-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -977,16 +971,16 @@ Our estimate: a **51% chance** (about 5 in 10) that HINDUNILVR does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में HINDUNILVR के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- HINDUNILVR, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0141]
-- HINDUNILVR, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.190). [F0142]
+- HINDUNILVR, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0117]
+- HINDUNILVR, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.190). [F0118]
 
 **Why it might do worse**
-- HINDUNILVR, last month's move (big recent jumps often cool off): value \+0.0826, pushing the score down (-0.400). [F0140]
-- HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115). [F0143]
+- HINDUNILVR, last month's move (big recent jumps often cool off): value \+0.0826, pushing the score down (-0.400). [F0116]
+- HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115). [F0119]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0141] [F0140]
-- Counter-point: HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115). [F0143]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0117] [F0116]
+- Counter-point: HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115). [F0119]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1011,10 +1005,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0141] "HINDUNILVR, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-sector_mom_1m`, 10 Dec 2026)
-- [F0142] "HINDUNILVR, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.190)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-idio_vol`, 10 Dec 2026)
-- [F0140] "HINDUNILVR, last month's move (big recent jumps often cool off): value \+0.0826, pushing the score down (-0.400)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-rev_1m`, 10 Dec 2026)
-- [F0143] "HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115)." (Quant engine, from earnings.csv, `CALC-HINDUNILVR-sue`, 10 Dec 2026)
+- [F0117] "HINDUNILVR, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-sector_mom_1m`, 10 Dec 2026)
+- [F0118] "HINDUNILVR, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0125, pushing the score up (\+0.190)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-idio_vol`, 10 Dec 2026)
+- [F0116] "HINDUNILVR, last month's move (big recent jumps often cool off): value \+0.0826, pushing the score down (-0.400)." (Quant engine, from prices.csv, `CALC-HINDUNILVR-rev_1m`, 10 Dec 2026)
+- [F0119] "HINDUNILVR, the latest earnings surprise (markets under-react to earnings at first): value -0.2457, pushing the score down (-0.115)." (Quant engine, from earnings.csv, `CALC-HINDUNILVR-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1025,16 +1019,16 @@ Our estimate: a **51% chance** (about 5 in 10) that ICICIBANK does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में ICICIBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- ICICIBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0145]
-- ICICIBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0121, pushing the score up (\+0.220). [F0146]
-- ICICIBANK, the latest earnings surprise (markets under-react to earnings at first): value \+1.4499, pushing the score up (\+0.177). [F0147]
+- ICICIBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0121]
+- ICICIBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0121, pushing the score up (\+0.220). [F0122]
+- ICICIBANK, the latest earnings surprise (markets under-react to earnings at first): value \+1.4499, pushing the score up (\+0.177). [F0123]
 
 **Why it might do worse**
-- ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128). [F0144]
+- ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128). [F0120]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0145] [F0144]
-- Counter-point: ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128). [F0144]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0121] [F0120]
+- Counter-point: ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128). [F0120]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1056,10 +1050,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0145] "ICICIBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-ICICIBANK-sector_mom_1m`, 10 Dec 2026)
-- [F0146] "ICICIBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0121, pushing the score up (\+0.220)." (Quant engine, from prices.csv, `CALC-ICICIBANK-idio_vol`, 10 Dec 2026)
-- [F0147] "ICICIBANK, the latest earnings surprise (markets under-react to earnings at first): value \+1.4499, pushing the score up (\+0.177)." (Quant engine, from earnings.csv, `CALC-ICICIBANK-sue`, 10 Dec 2026)
-- [F0144] "ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128)." (Quant engine, from prices.csv, `CALC-ICICIBANK-rev_1m`, 10 Dec 2026)
+- [F0121] "ICICIBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-ICICIBANK-sector_mom_1m`, 10 Dec 2026)
+- [F0122] "ICICIBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0121, pushing the score up (\+0.220)." (Quant engine, from prices.csv, `CALC-ICICIBANK-idio_vol`, 10 Dec 2026)
+- [F0123] "ICICIBANK, the latest earnings surprise (markets under-react to earnings at first): value \+1.4499, pushing the score up (\+0.177)." (Quant engine, from earnings.csv, `CALC-ICICIBANK-sue`, 10 Dec 2026)
+- [F0120] "ICICIBANK, last month's move (big recent jumps often cool off): value \+0.0171, pushing the score down (-0.128)." (Quant engine, from prices.csv, `CALC-ICICIBANK-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1070,16 +1064,16 @@ Our estimate: a **51% chance** (about 5 in 10) that INDUSINDBK does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में INDUSINDBK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- INDUSINDBK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0150]
-- INDUSINDBK, the latest earnings surprise (markets under-react to earnings at first): value \+1.1404, pushing the score up (\+0.124). [F0152]
+- INDUSINDBK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0125]
+- INDUSINDBK, the latest earnings surprise (markets under-react to earnings at first): value \+1.1404, pushing the score up (\+0.124). [F0127]
 
 **Why it might do worse**
-- INDUSINDBK, last month's move (big recent jumps often cool off): value \+0.0538, pushing the score down (-0.280). [F0149]
-- INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279). [F0151]
+- INDUSINDBK, last month's move (big recent jumps often cool off): value \+0.0538, pushing the score down (-0.280). [F0124]
+- INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279). [F0126]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0150] [F0149]
-- Counter-point: INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279). [F0151]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0125] [F0124]
+- Counter-point: INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279). [F0126]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1101,10 +1095,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0150] "INDUSINDBK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-sector_mom_1m`, 10 Dec 2026)
-- [F0152] "INDUSINDBK, the latest earnings surprise (markets under-react to earnings at first): value \+1.1404, pushing the score up (\+0.124)." (Quant engine, from earnings.csv, `CALC-INDUSINDBK-sue`, 10 Dec 2026)
-- [F0149] "INDUSINDBK, last month's move (big recent jumps often cool off): value \+0.0538, pushing the score down (-0.280)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-rev_1m`, 10 Dec 2026)
-- [F0151] "INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-idio_vol`, 10 Dec 2026)
+- [F0125] "INDUSINDBK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-sector_mom_1m`, 10 Dec 2026)
+- [F0127] "INDUSINDBK, the latest earnings surprise (markets under-react to earnings at first): value \+1.1404, pushing the score up (\+0.124)." (Quant engine, from earnings.csv, `CALC-INDUSINDBK-sue`, 10 Dec 2026)
+- [F0124] "INDUSINDBK, last month's move (big recent jumps often cool off): value \+0.0538, pushing the score down (-0.280)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-rev_1m`, 10 Dec 2026)
+- [F0126] "INDUSINDBK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0186, pushing the score down (-0.279)." (Quant engine, from prices.csv, `CALC-INDUSINDBK-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1115,16 +1109,16 @@ Our estimate: a **49% chance** (about 5 in 10) that INFY does better than the ov
 > हमारा अनुमान: अगले 4 हफ़्तों में INFY के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0155]
+- INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0130]
 
 **Why it might do worse**
-- Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0158]
-- INFY, last month's move (big recent jumps often cool off): value \+0.0355, pushing the score down (-0.204). [F0154]
-- INFY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0204, pushing the score down (-0.410). [F0156]
+- INFY, last month's move (big recent jumps often cool off): value \+0.0355, pushing the score down (-0.204). [F0129]
+- INFY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0204, pushing the score down (-0.410). [F0131]
+- INFY, the latest earnings surprise (markets under-react to earnings at first): value -0.0355, pushing the score down (-0.079). [F0132]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0155] [F0154]
-- Counter-point: INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0155]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0130] [F0129]
+- Counter-point: INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0130]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1146,10 +1140,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0155] "INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-INFY-sector_mom_1m`, 10 Dec 2026)
-- [F0158] "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading." (MT Newswires, `N-INFY-8f0012ec-d0d`, 07 Dec 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html)
-- [F0154] "INFY, last month's move (big recent jumps often cool off): value \+0.0355, pushing the score down (-0.204)." (Quant engine, from prices.csv, `CALC-INFY-rev_1m`, 10 Dec 2026)
-- [F0156] "INFY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0204, pushing the score down (-0.410)." (Quant engine, from prices.csv, `CALC-INFY-idio_vol`, 10 Dec 2026)
+- [F0130] "INFY, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-INFY-sector_mom_1m`, 10 Dec 2026)
+- [F0129] "INFY, last month's move (big recent jumps often cool off): value \+0.0355, pushing the score down (-0.204)." (Quant engine, from prices.csv, `CALC-INFY-rev_1m`, 10 Dec 2026)
+- [F0131] "INFY, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0204, pushing the score down (-0.410)." (Quant engine, from prices.csv, `CALC-INFY-idio_vol`, 10 Dec 2026)
+- [F0132] "INFY, the latest earnings surprise (markets under-react to earnings at first): value -0.0355, pushing the score down (-0.079)." (Quant engine, from earnings.csv, `CALC-INFY-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1160,16 +1154,16 @@ Our estimate: a **51% chance** (about 5 in 10) that ITC does better than the ove
 > हमारा अनुमान: अगले 4 हफ़्तों में ITC के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- ITC, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0161]
-- ITC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0134, pushing the score up (\+0.120). [F0162]
+- ITC, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0134]
+- ITC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0134, pushing the score up (\+0.120). [F0135]
 
 **Why it might do worse**
-- ITC, last month's move (big recent jumps often cool off): value \+0.0504, pushing the score down (-0.266). [F0160]
-- ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505). [F0163]
+- ITC, last month's move (big recent jumps often cool off): value \+0.0504, pushing the score down (-0.266). [F0133]
+- ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505). [F0136]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0161] [F0160]
-- Counter-point: ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505). [F0163]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0134] [F0133]
+- Counter-point: ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505). [F0136]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1191,10 +1185,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0161] "ITC, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-ITC-sector_mom_1m`, 10 Dec 2026)
-- [F0162] "ITC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0134, pushing the score up (\+0.120)." (Quant engine, from prices.csv, `CALC-ITC-idio_vol`, 10 Dec 2026)
-- [F0160] "ITC, last month's move (big recent jumps often cool off): value \+0.0504, pushing the score down (-0.266)." (Quant engine, from prices.csv, `CALC-ITC-rev_1m`, 10 Dec 2026)
-- [F0163] "ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505)." (Quant engine, from earnings.csv, `CALC-ITC-sue`, 10 Dec 2026)
+- [F0134] "ITC, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-ITC-sector_mom_1m`, 10 Dec 2026)
+- [F0135] "ITC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0134, pushing the score up (\+0.120)." (Quant engine, from prices.csv, `CALC-ITC-idio_vol`, 10 Dec 2026)
+- [F0133] "ITC, last month's move (big recent jumps often cool off): value \+0.0504, pushing the score down (-0.266)." (Quant engine, from prices.csv, `CALC-ITC-rev_1m`, 10 Dec 2026)
+- [F0136] "ITC, the latest earnings surprise (markets under-react to earnings at first): value -2.5136, pushing the score down (-0.505)." (Quant engine, from earnings.csv, `CALC-ITC-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1205,15 +1199,15 @@ Our estimate: a **49% chance** (about 5 in 10) that JIOFIN does better than the 
 > हमारा अनुमान: अगले 4 हफ़्तों में JIOFIN के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- JIOFIN, last month's move (big recent jumps often cool off): value -0.1050, pushing the score up (\+0.506). [F0164]
-- JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456). [F0166]
+- JIOFIN, last month's move (big recent jumps often cool off): value -0.1050, pushing the score up (\+0.506). [F0137]
+- JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456). [F0139]
 
 **Why it might do worse**
-- JIOFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.233). [F0165]
+- JIOFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.233). [F0138]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0164] [F0165]
-- Counter-point: JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456). [F0166]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0137] [F0138]
+- Counter-point: JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456). [F0139]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1237,9 +1231,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0164] "JIOFIN, last month's move (big recent jumps often cool off): value -0.1050, pushing the score up (\+0.506)." (Quant engine, from prices.csv, `CALC-JIOFIN-rev_1m`, 10 Dec 2026)
-- [F0166] "JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456)." (Quant engine, from prices.csv, `CALC-JIOFIN-idio_vol`, 10 Dec 2026)
-- [F0165] "JIOFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.233)." (Quant engine, from prices.csv, `CALC-JIOFIN-sector_mom_1m`, 10 Dec 2026)
+- [F0137] "JIOFIN, last month's move (big recent jumps often cool off): value -0.1050, pushing the score up (\+0.506)." (Quant engine, from prices.csv, `CALC-JIOFIN-rev_1m`, 10 Dec 2026)
+- [F0139] "JIOFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0105, pushing the score up (\+0.456)." (Quant engine, from prices.csv, `CALC-JIOFIN-idio_vol`, 10 Dec 2026)
+- [F0138] "JIOFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.233)." (Quant engine, from prices.csv, `CALC-JIOFIN-sector_mom_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1250,16 +1244,16 @@ Our estimate: a **49% chance** (about 5 in 10) that JSWSTEEL does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में JSWSTEEL के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- JSWSTEEL, last month's move (big recent jumps often cool off): value -0.0506, pushing the score up (\+0.154). [F0173]
-- JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374). [F0176]
+- JSWSTEEL, last month's move (big recent jumps often cool off): value -0.0506, pushing the score up (\+0.154). [F0145]
+- JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374). [F0148]
 
 **Why it might do worse**
-- JSWSTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0174]
-- JSWSTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0153, pushing the score down (-0.026). [F0175]
+- JSWSTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0146]
+- JSWSTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0153, pushing the score down (-0.026). [F0147]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0173] [F0174]
-- Counter-point: JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374). [F0176]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0145] [F0146]
+- Counter-point: JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374). [F0148]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1281,10 +1275,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0173] "JSWSTEEL, last month's move (big recent jumps often cool off): value -0.0506, pushing the score up (\+0.154)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-rev_1m`, 10 Dec 2026)
-- [F0176] "JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374)." (Quant engine, from earnings.csv, `CALC-JSWSTEEL-sue`, 10 Dec 2026)
-- [F0174] "JSWSTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-sector_mom_1m`, 10 Dec 2026)
-- [F0175] "JSWSTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0153, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-idio_vol`, 10 Dec 2026)
+- [F0145] "JSWSTEEL, last month's move (big recent jumps often cool off): value -0.0506, pushing the score up (\+0.154)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-rev_1m`, 10 Dec 2026)
+- [F0148] "JSWSTEEL, the latest earnings surprise (markets under-react to earnings at first): value \+2.5938, pushing the score up (\+0.374)." (Quant engine, from earnings.csv, `CALC-JSWSTEEL-sue`, 10 Dec 2026)
+- [F0146] "JSWSTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-sector_mom_1m`, 10 Dec 2026)
+- [F0147] "JSWSTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0153, pushing the score down (-0.026)." (Quant engine, from prices.csv, `CALC-JSWSTEEL-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1295,16 +1289,16 @@ Our estimate: a **51% chance** (about 5 in 10) that KOTAKBANK does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में KOTAKBANK के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- KOTAKBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0178]
-- KOTAKBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0122, pushing the score up (\+0.214). [F0179]
+- KOTAKBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0150]
+- KOTAKBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0122, pushing the score up (\+0.214). [F0151]
 
 **Why it might do worse**
-- KOTAKBANK, last month's move (big recent jumps often cool off): value \+0.0351, pushing the score down (-0.202). [F0177]
-- KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231). [F0180]
+- KOTAKBANK, last month's move (big recent jumps often cool off): value \+0.0351, pushing the score down (-0.202). [F0149]
+- KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231). [F0152]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0178] [F0177]
-- Counter-point: KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231). [F0180]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0150] [F0149]
+- Counter-point: KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231). [F0152]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1329,10 +1323,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0178] "KOTAKBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-sector_mom_1m`, 10 Dec 2026)
-- [F0179] "KOTAKBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0122, pushing the score up (\+0.214)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-idio_vol`, 10 Dec 2026)
-- [F0177] "KOTAKBANK, last month's move (big recent jumps often cool off): value \+0.0351, pushing the score down (-0.202)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-rev_1m`, 10 Dec 2026)
-- [F0180] "KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231)." (Quant engine, from earnings.csv, `CALC-KOTAKBANK-sue`, 10 Dec 2026)
+- [F0150] "KOTAKBANK, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-sector_mom_1m`, 10 Dec 2026)
+- [F0151] "KOTAKBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0122, pushing the score up (\+0.214)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-idio_vol`, 10 Dec 2026)
+- [F0149] "KOTAKBANK, last month's move (big recent jumps often cool off): value \+0.0351, pushing the score down (-0.202)." (Quant engine, from prices.csv, `CALC-KOTAKBANK-rev_1m`, 10 Dec 2026)
+- [F0152] "KOTAKBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.9214, pushing the score down (-0.231)." (Quant engine, from earnings.csv, `CALC-KOTAKBANK-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1343,16 +1337,16 @@ Our estimate: a **51% chance** (about 5 in 10) that LT does better than the over
 > हमारा अनुमान: अगले 4 हफ़्तों में LT के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion. [F0188]
-- India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips. [F0189]
-- L\&T says unit that houses drones to see threefold revenue growth over five years. [F0186]
+- India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion. [F0159]
+- India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips. [F0160]
+- L\&T says unit that houses drones to see threefold revenue growth over five years. [F0157]
 
 **Why it might do worse**
-- LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0183]
+- LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0154]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0182] [F0183]
-- Counter-point: LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0183]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0153] [F0154]
+- Counter-point: LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177). [F0154]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1374,11 +1368,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0188] "India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
-- [F0189] "India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
-- [F0186] "L\&T says unit that houses drones to see threefold revenue growth over five years." (Reuters, `N-LT-3ffd3667-38f`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/l-t-says-unit-houses-111015231.html)
-- [F0183] "LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177)." (Quant engine, from prices.csv, `CALC-LT-sector_mom_1m`, 10 Dec 2026)
-- [F0182] "LT, last month's move (big recent jumps often cool off): value -0.0439, pushing the score up (\+0.126)." (Quant engine, from prices.csv, `CALC-LT-rev_1m`, 10 Dec 2026)
+- [F0159] "India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
+- [F0160] "India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
+- [F0157] "L\&T says unit that houses drones to see threefold revenue growth over five years." (Reuters, `N-LT-3ffd3667-38f`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/l-t-says-unit-houses-111015231.html)
+- [F0154] "LT, its sector's recent performance: value -0.0421, pushing the score down (-0.177)." (Quant engine, from prices.csv, `CALC-LT-sector_mom_1m`, 10 Dec 2026)
+- [F0153] "LT, last month's move (big recent jumps often cool off): value -0.0439, pushing the score up (\+0.126)." (Quant engine, from prices.csv, `CALC-LT-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1389,17 +1383,17 @@ Our estimate: a **51% chance** (about 5 in 10) that M-M does better than the ove
 > हमारा अनुमान: अगले 4 हफ़्तों में M-M के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Gülen Bengi, Lead Chief Marketing Officer of Mars and Chief Growth Officer of Mars Snacking, explains why in a conversation with the WSJ Leadership Institute’s Patrick Coffee at the WSJLI CMO Council Summit in New York. [F0201]
-- M-M, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0132, pushing the score up (\+0.138). [F0197]
+- Gülen Bengi, Lead Chief Marketing Officer of Mars and Chief Growth Officer of Mars Snacking, explains why in a conversation with the WSJ Leadership Institute’s Patrick Coffee at the WSJLI CMO Council Summit in New York. [F0167]
+- M-M, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0132, pushing the score up (\+0.138). [F0164]
 
 **Why it might do worse**
-- M-M, last month's move (big recent jumps often cool off): value \+0.0079, pushing the score down (-0.089). [F0195]
-- M-M, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0196]
-- M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077). [F0198]
+- M-M, last month's move (big recent jumps often cool off): value \+0.0079, pushing the score down (-0.089). [F0162]
+- M-M, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0163]
+- M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077). [F0165]
 
 **Reasons to be careful**
-- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0197] [F0195]
-- Counter-point: M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077). [F0198]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0164] [F0162]
+- Counter-point: M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077). [F0165]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1421,11 +1415,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0201] "Gülen Bengi, Lead Chief Marketing Officer of Mars and Chief Growth Officer of Mars Snacking, explains why in a conversation with the WSJ Leadership Institute’s Patrick Coffee at the WSJLI CMO Council Summit in New York." (WSJ, `N-M-M-6e9f3395-06b`, 18 Nov 2026) [link](https://finance.yahoo.com/video/mars-finds-surprising-value-personalized-165600289.html)
-- [F0197] "M-M, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0132, pushing the score up (\+0.138)." (Quant engine, from prices.csv, `CALC-M-M-idio_vol`, 10 Dec 2026)
-- [F0195] "M-M, last month's move (big recent jumps often cool off): value \+0.0079, pushing the score down (-0.089)." (Quant engine, from prices.csv, `CALC-M-M-rev_1m`, 10 Dec 2026)
-- [F0196] "M-M, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-M-M-sector_mom_1m`, 10 Dec 2026)
-- [F0198] "M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077)." (Quant engine, from earnings.csv, `CALC-M-M-sue`, 10 Dec 2026)
+- [F0167] "Gülen Bengi, Lead Chief Marketing Officer of Mars and Chief Growth Officer of Mars Snacking, explains why in a conversation with the WSJ Leadership Institute’s Patrick Coffee at the WSJLI CMO Council Summit in New York." (WSJ, `N-M-M-6e9f3395-06b`, 18 Nov 2026) [link](https://finance.yahoo.com/video/mars-finds-surprising-value-personalized-165600289.html)
+- [F0164] "M-M, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0132, pushing the score up (\+0.138)." (Quant engine, from prices.csv, `CALC-M-M-idio_vol`, 10 Dec 2026)
+- [F0162] "M-M, last month's move (big recent jumps often cool off): value \+0.0079, pushing the score down (-0.089)." (Quant engine, from prices.csv, `CALC-M-M-rev_1m`, 10 Dec 2026)
+- [F0163] "M-M, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-M-M-sector_mom_1m`, 10 Dec 2026)
+- [F0165] "M-M, the latest earnings surprise (markets under-react to earnings at first): value -0.0288, pushing the score down (-0.077)." (Quant engine, from earnings.csv, `CALC-M-M-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1436,17 +1430,15 @@ Our estimate: a **51% chance** (about 5 in 10) that MARUTI does better than the 
 > हमारा अनुमान: अगले 4 हफ़्तों में MARUTI के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Aug 6 (Reuters) - India's Apollo Tyres reported on Thursday a nearly 9% increase in first-quarter profit before tax and exceptional items, helped by strong demand in Asia-Pacific, the Middle East and [F0209]
-- Castrol India's quarterly profit jumps on strong retail, industrial demand. [F0207]
-- Aug 4 (Reuters) - Engine oil maker Castrol India posted a 42.6% rise in its quarterly profit on Tuesday, helped by strong volume growth across its consumer, industrial and institutional businesses. [F0208]
+- Nothing strong on this side.
 
 **Why it might do worse**
-- MARUTI, last month's move (big recent jumps often cool off): value \+0.0284, pushing the score down (-0.174). [F0202]
-- MARUTI, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0203]
-- MARUTI, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.002). [F0204]
+- MARUTI, last month's move (big recent jumps often cool off): value \+0.0284, pushing the score down (-0.174). [F0168]
+- MARUTI, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0169]
+- MARUTI, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.002). [F0170]
 
 **Reasons to be careful**
-- Counter-point: MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.684). [F0205]
+- Counter-point: MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.684). [F0171]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1468,13 +1460,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0209] "Aug 6 (Reuters) - India's Apollo Tyres reported on Thursday a nearly 9% increase in first-quarter profit before tax and exceptional items, helped by strong demand in Asia-Pacific, the Middle East and" (Reuters, `N-MARUTI-c29447e0-69b`, 06 Aug 2026) [link](https://sg.finance.yahoo.com/news/indias-apollo-tyres-posts-quarterly-132207122.html)
-- [F0207] "Castrol India's quarterly profit jumps on strong retail, industrial demand." (Reuters, `N-MARUTI-da36a90a-b63`, 04 Aug 2026) [link](https://sg.finance.yahoo.com/news/castrol-indias-quarterly-profit-jumps-105949110.html)
-- [F0208] "Aug 4 (Reuters) - Engine oil maker Castrol India posted a 42.6% rise in its quarterly profit on Tuesday, helped by strong volume growth across its consumer, industrial and institutional businesses." (Reuters, `N-MARUTI-da36a90a-b63`, 04 Aug 2026) [link](https://sg.finance.yahoo.com/news/castrol-indias-quarterly-profit-jumps-105949110.html)
-- [F0202] "MARUTI, last month's move (big recent jumps often cool off): value \+0.0284, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-MARUTI-rev_1m`, 10 Dec 2026)
-- [F0203] "MARUTI, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-MARUTI-sector_mom_1m`, 10 Dec 2026)
-- [F0204] "MARUTI, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.002)." (Quant engine, from prices.csv, `CALC-MARUTI-idio_vol`, 10 Dec 2026)
-- [F0205] "MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.684)." (Quant engine, from earnings.csv, `CALC-MARUTI-sue`, 10 Dec 2026)
+- [F0168] "MARUTI, last month's move (big recent jumps often cool off): value \+0.0284, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-MARUTI-rev_1m`, 10 Dec 2026)
+- [F0169] "MARUTI, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-MARUTI-sector_mom_1m`, 10 Dec 2026)
+- [F0170] "MARUTI, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0150, pushing the score down (-0.002)." (Quant engine, from prices.csv, `CALC-MARUTI-idio_vol`, 10 Dec 2026)
+- [F0171] "MARUTI, the latest earnings surprise (markets under-react to earnings at first): value -3.5558, pushing the score down (-0.684)." (Quant engine, from earnings.csv, `CALC-MARUTI-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1485,17 +1474,16 @@ Our estimate: a **51% chance** (about 5 in 10) that NESTLEIND does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में NESTLEIND के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- Nestle India jumps after strong demand lifts first-quarter profit. [F0216]
-- By Mridula Kumar and Praveen Paramasivam July 22 (Reuters) - Nestle India posted a 48% surge in first-quarter profit on Wednesday, with all of its product groups clocking double-digit growth on strong [F0217]
-- India's FMCG sector faces margin squeeze as costs spike amid strong demand, price hikes. [F0214]
+- Nestle India jumps after strong demand lifts first-quarter profit. [F0177]
+- By Mridula Kumar and Praveen Paramasivam July 22 (Reuters) - Nestle India posted a 48% surge in first-quarter profit on Wednesday, with all of its product groups clocking double-digit growth on strong [F0178]
+- NESTLEIND, last month's move (big recent jumps often cool off): value -0.0382, pushing the score up (\+0.102). [F0173]
 
 **Why it might do worse**
-- By Surbhi Misra July 22 (Reuters) - Indian consumer goods companies are expected to report pressure on first-quarter profit margins, as the Iran war-fuelled higher raw material costs outweighed [F0215]
-- NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.209). [F0212]
+- NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.209). [F0175]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0210] [F0212]
-- Counter-point: By Surbhi Misra July 22 (Reuters) - Indian consumer goods companies are expected to report pressure on first-quarter profit margins, as the Iran war-fuelled higher raw material costs outweighed [F0215]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0173] [F0175]
+- Counter-point: NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.209). [F0175]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1517,12 +1505,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0216] "Nestle India jumps after strong demand lifts first-quarter profit." (Reuters, `N-NESTLEIND-3f4b330a-09b`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/nestle-india-jumps-strong-demand-075933132.html)
-- [F0217] "By Mridula Kumar and Praveen Paramasivam July 22 (Reuters) - Nestle India posted a 48% surge in first-quarter profit on Wednesday, with all of its product groups clocking double-digit growth on strong" (Reuters, `N-NESTLEIND-3f4b330a-09b`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/nestle-india-jumps-strong-demand-075933132.html)
-- [F0214] "India's FMCG sector faces margin squeeze as costs spike amid strong demand, price hikes." (Reuters, `N-NESTLEIND-9ee78e11-9b5`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-fmcg-sector-faces-margin-013501329.html)
-- [F0215] "By Surbhi Misra July 22 (Reuters) - Indian consumer goods companies are expected to report pressure on first-quarter profit margins, as the Iran war-fuelled higher raw material costs outweighed" (Reuters, `N-NESTLEIND-9ee78e11-9b5`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-fmcg-sector-faces-margin-013501329.html)
-- [F0212] "NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.209)." (Quant engine, from prices.csv, `CALC-NESTLEIND-idio_vol`, 10 Dec 2026)
-- [F0210] "NESTLEIND, last month's move (big recent jumps often cool off): value -0.0382, pushing the score up (\+0.102)." (Quant engine, from prices.csv, `CALC-NESTLEIND-rev_1m`, 10 Dec 2026)
+- [F0177] "Nestle India jumps after strong demand lifts first-quarter profit." (Reuters, `N-NESTLEIND-3f4b330a-09b`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/nestle-india-jumps-strong-demand-075933132.html)
+- [F0178] "By Mridula Kumar and Praveen Paramasivam July 22 (Reuters) - Nestle India posted a 48% surge in first-quarter profit on Wednesday, with all of its product groups clocking double-digit growth on strong" (Reuters, `N-NESTLEIND-3f4b330a-09b`, 22 Jul 2026) [link](https://sg.finance.yahoo.com/news/nestle-india-jumps-strong-demand-075933132.html)
+- [F0173] "NESTLEIND, last month's move (big recent jumps often cool off): value -0.0382, pushing the score up (\+0.102)." (Quant engine, from prices.csv, `CALC-NESTLEIND-rev_1m`, 10 Dec 2026)
+- [F0175] "NESTLEIND, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.209)." (Quant engine, from prices.csv, `CALC-NESTLEIND-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1533,16 +1519,16 @@ Our estimate: a **51% chance** (about 5 in 10) that NTPC does better than the ov
 > हमारा अनुमान: अगले 4 हफ़्तों में NTPC के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- NTPC, last month's move (big recent jumps often cool off): value -0.0739, pushing the score up (\+0.250). [F0219]
-- NTPC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0120, pushing the score up (\+0.224). [F0221]
+- NTPC, last month's move (big recent jumps often cool off): value -0.0739, pushing the score up (\+0.250). [F0179]
+- NTPC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0120, pushing the score up (\+0.224). [F0181]
 
 **Why it might do worse**
-- NTPC, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0220]
-- NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026). [F0222]
+- NTPC, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0180]
+- NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026). [F0182]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0219] [F0220]
-- Counter-point: NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026). [F0222]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0179] [F0180]
+- Counter-point: NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026). [F0182]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1564,10 +1550,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0219] "NTPC, last month's move (big recent jumps often cool off): value -0.0739, pushing the score up (\+0.250)." (Quant engine, from prices.csv, `CALC-NTPC-rev_1m`, 10 Dec 2026)
-- [F0221] "NTPC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0120, pushing the score up (\+0.224)." (Quant engine, from prices.csv, `CALC-NTPC-idio_vol`, 10 Dec 2026)
-- [F0220] "NTPC, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-NTPC-sector_mom_1m`, 10 Dec 2026)
-- [F0222] "NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026)." (Quant engine, from earnings.csv, `CALC-NTPC-sue`, 10 Dec 2026)
+- [F0179] "NTPC, last month's move (big recent jumps often cool off): value -0.0739, pushing the score up (\+0.250)." (Quant engine, from prices.csv, `CALC-NTPC-rev_1m`, 10 Dec 2026)
+- [F0181] "NTPC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0120, pushing the score up (\+0.224)." (Quant engine, from prices.csv, `CALC-NTPC-idio_vol`, 10 Dec 2026)
+- [F0180] "NTPC, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-NTPC-sector_mom_1m`, 10 Dec 2026)
+- [F0182] "NTPC, the latest earnings surprise (markets under-react to earnings at first): value \+0.2693, pushing the score down (-0.026)." (Quant engine, from earnings.csv, `CALC-NTPC-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1578,16 +1564,16 @@ Our estimate: a **51% chance** (about 5 in 10) that ONGC does better than the ov
 > हमारा अनुमान: अगले 4 हफ़्तों में ONGC के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- ONGC, last month's move (big recent jumps often cool off): value -0.0798, pushing the score up (\+0.275). [F0223]
-- ONGC, the latest earnings surprise (markets under-react to earnings at first): value \+1.1867, pushing the score up (\+0.132). [F0226]
+- ONGC, last month's move (big recent jumps often cool off): value -0.0798, pushing the score up (\+0.275). [F0183]
+- ONGC, the latest earnings surprise (markets under-react to earnings at first): value \+1.1867, pushing the score up (\+0.132). [F0186]
 
 **Why it might do worse**
-- ONGC, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0224]
-- ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039). [F0225]
+- ONGC, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0184]
+- ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039). [F0185]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0223] [F0224]
-- Counter-point: ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039). [F0225]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0183] [F0184]
+- Counter-point: ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039). [F0185]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1612,10 +1598,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0223] "ONGC, last month's move (big recent jumps often cool off): value -0.0798, pushing the score up (\+0.275)." (Quant engine, from prices.csv, `CALC-ONGC-rev_1m`, 10 Dec 2026)
-- [F0226] "ONGC, the latest earnings surprise (markets under-react to earnings at first): value \+1.1867, pushing the score up (\+0.132)." (Quant engine, from earnings.csv, `CALC-ONGC-sue`, 10 Dec 2026)
-- [F0224] "ONGC, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-ONGC-sector_mom_1m`, 10 Dec 2026)
-- [F0225] "ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039)." (Quant engine, from prices.csv, `CALC-ONGC-idio_vol`, 10 Dec 2026)
+- [F0183] "ONGC, last month's move (big recent jumps often cool off): value -0.0798, pushing the score up (\+0.275)." (Quant engine, from prices.csv, `CALC-ONGC-rev_1m`, 10 Dec 2026)
+- [F0186] "ONGC, the latest earnings surprise (markets under-react to earnings at first): value \+1.1867, pushing the score up (\+0.132)." (Quant engine, from earnings.csv, `CALC-ONGC-sue`, 10 Dec 2026)
+- [F0184] "ONGC, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-ONGC-sector_mom_1m`, 10 Dec 2026)
+- [F0185] "ONGC, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0155, pushing the score down (-0.039)." (Quant engine, from prices.csv, `CALC-ONGC-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1626,16 +1612,16 @@ Our estimate: a **51% chance** (about 5 in 10) that POWERGRID does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में POWERGRID के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- POWERGRID, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0137, pushing the score up (\+0.100). [F0229]
+- POWERGRID, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0137, pushing the score up (\+0.100). [F0189]
 
 **Why it might do worse**
-- POWERGRID, last month's move (big recent jumps often cool off): value -0.0038, pushing the score down (-0.041). [F0227]
-- POWERGRID, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0228]
-- POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051). [F0230]
+- POWERGRID, last month's move (big recent jumps often cool off): value -0.0038, pushing the score down (-0.041). [F0187]
+- POWERGRID, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0188]
+- POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051). [F0190]
 
 **Reasons to be careful**
-- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0229] [F0227]
-- Counter-point: POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051). [F0230]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0189] [F0187]
+- Counter-point: POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051). [F0190]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1657,10 +1643,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0229] "POWERGRID, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0137, pushing the score up (\+0.100)." (Quant engine, from prices.csv, `CALC-POWERGRID-idio_vol`, 10 Dec 2026)
-- [F0227] "POWERGRID, last month's move (big recent jumps often cool off): value -0.0038, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-POWERGRID-rev_1m`, 10 Dec 2026)
-- [F0228] "POWERGRID, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-POWERGRID-sector_mom_1m`, 10 Dec 2026)
-- [F0230] "POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051)." (Quant engine, from earnings.csv, `CALC-POWERGRID-sue`, 10 Dec 2026)
+- [F0189] "POWERGRID, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0137, pushing the score up (\+0.100)." (Quant engine, from prices.csv, `CALC-POWERGRID-idio_vol`, 10 Dec 2026)
+- [F0187] "POWERGRID, last month's move (big recent jumps often cool off): value -0.0038, pushing the score down (-0.041)." (Quant engine, from prices.csv, `CALC-POWERGRID-rev_1m`, 10 Dec 2026)
+- [F0188] "POWERGRID, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-POWERGRID-sector_mom_1m`, 10 Dec 2026)
+- [F0190] "POWERGRID, the latest earnings surprise (markets under-react to earnings at first): value \+0.1273, pushing the score down (-0.051)." (Quant engine, from earnings.csv, `CALC-POWERGRID-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1671,16 +1657,16 @@ Our estimate: a **51% chance** (about 5 in 10) that RELIANCE does better than th
 > हमारा अनुमान: अगले 4 हफ़्तों में RELIANCE के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- RELIANCE, last month's move (big recent jumps often cool off): value -0.0616, pushing the score up (\+0.199). [F0231]
+- RELIANCE, last month's move (big recent jumps often cool off): value -0.0616, pushing the score up (\+0.199). [F0191]
 
 **Why it might do worse**
-- RELIANCE, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0232]
-- RELIANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0156, pushing the score down (-0.049). [F0233]
-- RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254). [F0234]
+- RELIANCE, its sector's recent performance: value -0.0571, pushing the score down (-0.270). [F0192]
+- RELIANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0156, pushing the score down (-0.049). [F0193]
+- RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254). [F0194]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0231] [F0232]
-- Counter-point: RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254). [F0234]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0191] [F0192]
+- Counter-point: RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254). [F0194]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1702,10 +1688,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0231] "RELIANCE, last month's move (big recent jumps often cool off): value -0.0616, pushing the score up (\+0.199)." (Quant engine, from prices.csv, `CALC-RELIANCE-rev_1m`, 10 Dec 2026)
-- [F0232] "RELIANCE, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-RELIANCE-sector_mom_1m`, 10 Dec 2026)
-- [F0233] "RELIANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0156, pushing the score down (-0.049)." (Quant engine, from prices.csv, `CALC-RELIANCE-idio_vol`, 10 Dec 2026)
-- [F0234] "RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254)." (Quant engine, from earnings.csv, `CALC-RELIANCE-sue`, 10 Dec 2026)
+- [F0191] "RELIANCE, last month's move (big recent jumps often cool off): value -0.0616, pushing the score up (\+0.199)." (Quant engine, from prices.csv, `CALC-RELIANCE-rev_1m`, 10 Dec 2026)
+- [F0192] "RELIANCE, its sector's recent performance: value -0.0571, pushing the score down (-0.270)." (Quant engine, from prices.csv, `CALC-RELIANCE-sector_mom_1m`, 10 Dec 2026)
+- [F0193] "RELIANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0156, pushing the score down (-0.049)." (Quant engine, from prices.csv, `CALC-RELIANCE-idio_vol`, 10 Dec 2026)
+- [F0194] "RELIANCE, the latest earnings surprise (markets under-react to earnings at first): value -1.0515, pushing the score down (-0.254)." (Quant engine, from earnings.csv, `CALC-RELIANCE-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1716,17 +1702,17 @@ Our estimate: a **49% chance** (about 5 in 10) that SBILIFE does better than the
 > हमारा अनुमान: अगले 4 हफ़्तों में SBILIFE के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0242]
-- SBILIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.178). [F0240]
+- By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0202]
+- SBILIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.178). [F0200]
 
 **Why it might do worse**
-- SBILIFE, last month's move (big recent jumps often cool off): value -0.0031, pushing the score down (-0.044). [F0238]
-- SBILIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0239]
-- SBILIFE, the latest earnings surprise (markets under-react to earnings at first): value -0.0586, pushing the score down (-0.083). [F0241]
+- SBILIFE, last month's move (big recent jumps often cool off): value -0.0031, pushing the score down (-0.044). [F0198]
+- SBILIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0199]
+- SBILIFE, the latest earnings surprise (markets under-react to earnings at first): value -0.0586, pushing the score down (-0.083). [F0201]
 
 **Reasons to be careful**
-- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0240] [F0238]
-- Counter-point: By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0242]
+- Mixed signals: how jumpy the stock is (jumpier stocks tend to lag) is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0200] [F0198]
+- Counter-point: By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from [F0202]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1748,11 +1734,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0242] "By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from" (Reuters, `N-SBILIFE-e016ee78-375`, 24 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-sbi-life-posts-quarterly-092416584.html)
-- [F0240] "SBILIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.178)." (Quant engine, from prices.csv, `CALC-SBILIFE-idio_vol`, 10 Dec 2026)
-- [F0238] "SBILIFE, last month's move (big recent jumps often cool off): value -0.0031, pushing the score down (-0.044)." (Quant engine, from prices.csv, `CALC-SBILIFE-rev_1m`, 10 Dec 2026)
-- [F0239] "SBILIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-SBILIFE-sector_mom_1m`, 10 Dec 2026)
-- [F0241] "SBILIFE, the latest earnings surprise (markets under-react to earnings at first): value -0.0586, pushing the score down (-0.083)." (Quant engine, from earnings.csv, `CALC-SBILIFE-sue`, 10 Dec 2026)
+- [F0202] "By Nishit Navin BENGALURU, July 24 (Reuters) - India's SBI Life Insurance reported a 22% rise in first-quarter profit on Friday, helped by strong demand for retail policies and higher premiums from" (Reuters, `N-SBILIFE-e016ee78-375`, 24 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-sbi-life-posts-quarterly-092416584.html)
+- [F0200] "SBILIFE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.178)." (Quant engine, from prices.csv, `CALC-SBILIFE-idio_vol`, 10 Dec 2026)
+- [F0198] "SBILIFE, last month's move (big recent jumps often cool off): value -0.0031, pushing the score down (-0.044)." (Quant engine, from prices.csv, `CALC-SBILIFE-rev_1m`, 10 Dec 2026)
+- [F0199] "SBILIFE, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-SBILIFE-sector_mom_1m`, 10 Dec 2026)
+- [F0201] "SBILIFE, the latest earnings surprise (markets under-react to earnings at first): value -0.0586, pushing the score down (-0.083)." (Quant engine, from earnings.csv, `CALC-SBILIFE-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1763,16 +1749,16 @@ Our estimate: a **51% chance** (about 5 in 10) that SBIN does better than the ov
 > हमारा अनुमान: अगले 4 हफ़्तों में SBIN के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- SBIN, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0244]
-- SBIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0112, pushing the score up (\+0.290). [F0245]
-- SBIN, the latest earnings surprise (markets under-react to earnings at first): value \+3.8148, pushing the score up (\+0.584). [F0246]
+- SBIN, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352). [F0204]
+- SBIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0112, pushing the score up (\+0.290). [F0205]
+- SBIN, the latest earnings surprise (markets under-react to earnings at first): value \+3.8148, pushing the score up (\+0.584). [F0206]
 
 **Why it might do worse**
-- SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285). [F0243]
+- SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285). [F0203]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0244] [F0243]
-- Counter-point: SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285). [F0243]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0204] [F0203]
+- Counter-point: SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285). [F0203]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1794,10 +1780,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0244] "SBIN, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-SBIN-sector_mom_1m`, 10 Dec 2026)
-- [F0245] "SBIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0112, pushing the score up (\+0.290)." (Quant engine, from prices.csv, `CALC-SBIN-idio_vol`, 10 Dec 2026)
-- [F0246] "SBIN, the latest earnings surprise (markets under-react to earnings at first): value \+3.8148, pushing the score up (\+0.584)." (Quant engine, from earnings.csv, `CALC-SBIN-sue`, 10 Dec 2026)
-- [F0243] "SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285)." (Quant engine, from prices.csv, `CALC-SBIN-rev_1m`, 10 Dec 2026)
+- [F0204] "SBIN, its sector's recent performance: value \+0.0430, pushing the score up (\+0.352)." (Quant engine, from prices.csv, `CALC-SBIN-sector_mom_1m`, 10 Dec 2026)
+- [F0205] "SBIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0112, pushing the score up (\+0.290)." (Quant engine, from prices.csv, `CALC-SBIN-idio_vol`, 10 Dec 2026)
+- [F0206] "SBIN, the latest earnings surprise (markets under-react to earnings at first): value \+3.8148, pushing the score up (\+0.584)." (Quant engine, from earnings.csv, `CALC-SBIN-sue`, 10 Dec 2026)
+- [F0203] "SBIN, last month's move (big recent jumps often cool off): value \+0.0549, pushing the score down (-0.285)." (Quant engine, from prices.csv, `CALC-SBIN-rev_1m`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1808,16 +1794,16 @@ Our estimate: a **49% chance** (about 5 in 10) that SHRIRAMFIN does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में SHRIRAMFIN के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- SHRIRAMFIN, last month's move (big recent jumps often cool off): value -0.0963, pushing the score up (\+0.343). [F0247]
-- SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080). [F0250]
+- SHRIRAMFIN, last month's move (big recent jumps often cool off): value -0.0963, pushing the score up (\+0.343). [F0207]
+- SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080). [F0210]
 
 **Why it might do worse**
-- SHRIRAMFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0248]
-- SHRIRAMFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.344). [F0249]
+- SHRIRAMFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.174). [F0208]
+- SHRIRAMFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.344). [F0209]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0247] [F0248]
-- Counter-point: SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080). [F0250]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0207] [F0208]
+- Counter-point: SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080). [F0210]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1842,10 +1828,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0247] "SHRIRAMFIN, last month's move (big recent jumps often cool off): value -0.0963, pushing the score up (\+0.343)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-rev_1m`, 10 Dec 2026)
-- [F0250] "SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080)." (Quant engine, from earnings.csv, `CALC-SHRIRAMFIN-sue`, 10 Dec 2026)
-- [F0248] "SHRIRAMFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-sector_mom_1m`, 10 Dec 2026)
-- [F0249] "SHRIRAMFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-idio_vol`, 10 Dec 2026)
+- [F0207] "SHRIRAMFIN, last month's move (big recent jumps often cool off): value -0.0963, pushing the score up (\+0.343)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-rev_1m`, 10 Dec 2026)
+- [F0210] "SHRIRAMFIN, the latest earnings surprise (markets under-react to earnings at first): value \+0.8841, pushing the score up (\+0.080)." (Quant engine, from earnings.csv, `CALC-SHRIRAMFIN-sue`, 10 Dec 2026)
+- [F0208] "SHRIRAMFIN, its sector's recent performance: value -0.0417, pushing the score down (-0.174)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-sector_mom_1m`, 10 Dec 2026)
+- [F0209] "SHRIRAMFIN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-SHRIRAMFIN-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1856,18 +1842,16 @@ Our estimate: a **50% chance** (about 5 in 10) that SUNPHARMA does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में SUNPHARMA के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines [F0261]
-- SUNPHARMA, last month's move (big recent jumps often cool off): value -0.0195, pushing the score up (\+0.025). [F0252]
-- SUNPHARMA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0253]
+- By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines [F0217]
+- SUNPHARMA, last month's move (big recent jumps often cool off): value -0.0195, pushing the score up (\+0.025). [F0212]
+- SUNPHARMA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187). [F0213]
 
 **Why it might do worse**
-- JOHANNESBURG, July 21 (Reuters) - South Africa's health regulator is reviewing 12 applications for generic versions of ‌semaglutide, the active ingredient in Novo Nordisk's blockbuster diabetes ‌and weight-loss medicines, it said on Tuesday. [F0259]
-- Novo's patent on semaglutide — used in ​diabetes drug Ozempic and weight-loss treatment Wegovy — expired this year in South Africa, paving the way for drugmakers to flood the market. [F0260]
-- SUNPHARMA, the latest earnings surprise (markets under-react to earnings at first): value -1.7135, pushing the score down (-0.367). [F0255]
+- SUNPHARMA, the latest earnings surprise (markets under-react to earnings at first): value -1.7135, pushing the score down (-0.367). [F0215]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0252] [F0255]
-- Counter-point: By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines [F0261]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but the latest earnings surprise (markets under-react to earnings at first) is pushing the score down. [F0212] [F0215]
+- Counter-point: By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines [F0217]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1887,12 +1871,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0261] "By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines" (Reuters, `N-SUNPHARMA-48963924-37f`, 31 Jul 2026) [link](https://finance.yahoo.com/healthcare/articles/indias-sun-pharma-posts-higher-090749675.html)
-- [F0252] "SUNPHARMA, last month's move (big recent jumps often cool off): value -0.0195, pushing the score up (\+0.025)." (Quant engine, from prices.csv, `CALC-SUNPHARMA-rev_1m`, 10 Dec 2026)
-- [F0253] "SUNPHARMA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-SUNPHARMA-sector_mom_1m`, 10 Dec 2026)
-- [F0259] "JOHANNESBURG, July 21 (Reuters) - South Africa's health regulator is reviewing 12 applications for generic versions of ‌semaglutide, the active ingredient in Novo Nordisk's blockbuster diabetes ‌and weight-loss medicines, it said on Tuesday." (Reuters, `N-SUNPHARMA-2d0208e6-3e5`, 21 Jul 2026) [link](https://finance.yahoo.com/healthcare/articles/south-africa-regulator-reviews-12-110553989.html)
-- [F0260] "Novo's patent on semaglutide — used in ​diabetes drug Ozempic and weight-loss treatment Wegovy — expired this year in South Africa, paving the way for drugmakers to flood the market." (Reuters, `N-SUNPHARMA-2d0208e6-3e5`, 21 Jul 2026) [link](https://finance.yahoo.com/healthcare/articles/south-africa-regulator-reviews-12-110553989.html)
-- [F0255] "SUNPHARMA, the latest earnings surprise (markets under-react to earnings at first): value -1.7135, pushing the score down (-0.367)." (Quant engine, from earnings.csv, `CALC-SUNPHARMA-sue`, 10 Dec 2026)
+- [F0217] "By Kashish Tandon July 31 (Reuters) - India's Sun Pharmaceutical Industries reported a 27% rise in first-quarter profit on Friday, driven by robust growth in its high-margin specialty medicines" (Reuters, `N-SUNPHARMA-48963924-37f`, 31 Jul 2026) [link](https://finance.yahoo.com/healthcare/articles/indias-sun-pharma-posts-higher-090749675.html)
+- [F0212] "SUNPHARMA, last month's move (big recent jumps often cool off): value -0.0195, pushing the score up (\+0.025)." (Quant engine, from prices.csv, `CALC-SUNPHARMA-rev_1m`, 10 Dec 2026)
+- [F0213] "SUNPHARMA, its sector's recent performance: value \+0.0165, pushing the score up (\+0.187)." (Quant engine, from prices.csv, `CALC-SUNPHARMA-sector_mom_1m`, 10 Dec 2026)
+- [F0215] "SUNPHARMA, the latest earnings surprise (markets under-react to earnings at first): value -1.7135, pushing the score down (-0.367)." (Quant engine, from earnings.csv, `CALC-SUNPHARMA-sue`, 10 Dec 2026)
 
 
 ### TATACONSUM · Tata Consumer Products (FMCG): no clear edge
@@ -1902,16 +1884,16 @@ Our estimate: a **51% chance** (about 5 in 10) that TATACONSUM does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में TATACONSUM के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TATACONSUM, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0263]
-- TATACONSUM, the latest earnings surprise (markets under-react to earnings at first): value \+0.5321, pushing the score up (\+0.019). [F0265]
+- TATACONSUM, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258). [F0219]
+- TATACONSUM, the latest earnings surprise (markets under-react to earnings at first): value \+0.5321, pushing the score up (\+0.019). [F0221]
 
 **Why it might do worse**
-- TATACONSUM, last month's move (big recent jumps often cool off): value \+0.0168, pushing the score down (-0.126). [F0262]
-- TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195). [F0264]
+- TATACONSUM, last month's move (big recent jumps often cool off): value \+0.0168, pushing the score down (-0.126). [F0218]
+- TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195). [F0220]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0263] [F0262]
-- Counter-point: TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195). [F0264]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0219] [F0218]
+- Counter-point: TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195). [F0220]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1933,10 +1915,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0263] "TATACONSUM, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-TATACONSUM-sector_mom_1m`, 10 Dec 2026)
-- [F0265] "TATACONSUM, the latest earnings surprise (markets under-react to earnings at first): value \+0.5321, pushing the score up (\+0.019)." (Quant engine, from earnings.csv, `CALC-TATACONSUM-sue`, 10 Dec 2026)
-- [F0262] "TATACONSUM, last month's move (big recent jumps often cool off): value \+0.0168, pushing the score down (-0.126)." (Quant engine, from prices.csv, `CALC-TATACONSUM-rev_1m`, 10 Dec 2026)
-- [F0264] "TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195)." (Quant engine, from prices.csv, `CALC-TATACONSUM-idio_vol`, 10 Dec 2026)
+- [F0219] "TATACONSUM, its sector's recent performance: value \+0.0279, pushing the score up (\+0.258)." (Quant engine, from prices.csv, `CALC-TATACONSUM-sector_mom_1m`, 10 Dec 2026)
+- [F0221] "TATACONSUM, the latest earnings surprise (markets under-react to earnings at first): value \+0.5321, pushing the score up (\+0.019)." (Quant engine, from earnings.csv, `CALC-TATACONSUM-sue`, 10 Dec 2026)
+- [F0218] "TATACONSUM, last month's move (big recent jumps often cool off): value \+0.0168, pushing the score down (-0.126)." (Quant engine, from prices.csv, `CALC-TATACONSUM-rev_1m`, 10 Dec 2026)
+- [F0220] "TATACONSUM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0175, pushing the score down (-0.195)." (Quant engine, from prices.csv, `CALC-TATACONSUM-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1947,16 +1929,16 @@ Our estimate: a **49% chance** (about 5 in 10) that TATASTEEL does better than t
 > हमारा अनुमान: अगले 4 हफ़्तों में TATASTEEL के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598). [F0267]
+- TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598). [F0223]
 
 **Why it might do worse**
-- TATASTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0268]
-- TATASTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0170, pushing the score down (-0.158). [F0269]
-- TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.257). [F0270]
+- TATASTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0224]
+- TATASTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0170, pushing the score down (-0.158). [F0225]
+- TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.257). [F0226]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0267] [F0268]
-- Counter-point: TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598). [F0267]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0223] [F0224]
+- Counter-point: TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598). [F0223]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -1978,10 +1960,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0267] "TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598)." (Quant engine, from prices.csv, `CALC-TATASTEEL-rev_1m`, 10 Dec 2026)
-- [F0268] "TATASTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-TATASTEEL-sector_mom_1m`, 10 Dec 2026)
-- [F0269] "TATASTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0170, pushing the score down (-0.158)." (Quant engine, from prices.csv, `CALC-TATASTEEL-idio_vol`, 10 Dec 2026)
-- [F0270] "TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.257)." (Quant engine, from earnings.csv, `CALC-TATASTEEL-sue`, 10 Dec 2026)
+- [F0223] "TATASTEEL, last month's move (big recent jumps often cool off): value -0.1575, pushing the score up (\+0.598)." (Quant engine, from prices.csv, `CALC-TATASTEEL-rev_1m`, 10 Dec 2026)
+- [F0224] "TATASTEEL, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-TATASTEEL-sector_mom_1m`, 10 Dec 2026)
+- [F0225] "TATASTEEL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0170, pushing the score down (-0.158)." (Quant engine, from prices.csv, `CALC-TATASTEEL-idio_vol`, 10 Dec 2026)
+- [F0226] "TATASTEEL, the latest earnings surprise (markets under-react to earnings at first): value -1.0721, pushing the score down (-0.257)." (Quant engine, from earnings.csv, `CALC-TATASTEEL-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -1992,16 +1974,16 @@ Our estimate: a **49% chance** (about 5 in 10) that TCS does better than the ove
 > हमारा अनुमान: अगले 4 हफ़्तों में TCS के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0274]
+- TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0228]
 
 **Why it might do worse**
-- Trump administration proposes axing grace period for H-1B visa holders after job loss. [F0279]
-- TCS, last month's move (big recent jumps often cool off): value \+0.0491, pushing the score down (-0.261). [F0273]
-- TCS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0200, pushing the score down (-0.378). [F0275]
+- TCS, last month's move (big recent jumps often cool off): value \+0.0491, pushing the score down (-0.261). [F0227]
+- TCS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0200, pushing the score down (-0.378). [F0229]
+- TCS, the latest earnings surprise (markets under-react to earnings at first): value \+0.2660, pushing the score down (-0.027). [F0230]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0274] [F0273]
-- Counter-point: TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0274]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0228] [F0227]
+- Counter-point: TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0228]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2026,10 +2008,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0274] "TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-TCS-sector_mom_1m`, 10 Dec 2026)
-- [F0279] "Trump administration proposes axing grace period for H-1B visa holders after job loss." (Reuters, `N-TCS-605cb1a4-3eb`, 10 Sep 2026) [link](https://finance.yahoo.com/news/trump-administration-proposes-waiving-grace-152322715.html)
-- [F0273] "TCS, last month's move (big recent jumps often cool off): value \+0.0491, pushing the score down (-0.261)." (Quant engine, from prices.csv, `CALC-TCS-rev_1m`, 10 Dec 2026)
-- [F0275] "TCS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0200, pushing the score down (-0.378)." (Quant engine, from prices.csv, `CALC-TCS-idio_vol`, 10 Dec 2026)
+- [F0228] "TCS, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-TCS-sector_mom_1m`, 10 Dec 2026)
+- [F0227] "TCS, last month's move (big recent jumps often cool off): value \+0.0491, pushing the score down (-0.261)." (Quant engine, from prices.csv, `CALC-TCS-rev_1m`, 10 Dec 2026)
+- [F0229] "TCS, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0200, pushing the score down (-0.378)." (Quant engine, from prices.csv, `CALC-TCS-idio_vol`, 10 Dec 2026)
+- [F0230] "TCS, the latest earnings surprise (markets under-react to earnings at first): value \+0.2660, pushing the score down (-0.027)." (Quant engine, from earnings.csv, `CALC-TCS-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -2040,17 +2022,17 @@ Our estimate: a **49% chance** (about 5 in 10) that TECHM does better than the o
 > हमारा अनुमान: अगले 4 हफ़्तों में TECHM के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- India's Tech Mahindra gains as strong deal wins lift growth outlook. [F0285]
-- Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers. [F0286]
-- TECHM, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0282]
+- India's Tech Mahindra gains as strong deal wins lift growth outlook. [F0235]
+- Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers. [F0236]
+- TECHM, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0232]
 
 **Why it might do worse**
-- TECHM, last month's move (big recent jumps often cool off): value \+0.0224, pushing the score down (-0.149). [F0281]
-- TECHM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.348). [F0283]
+- TECHM, last month's move (big recent jumps often cool off): value \+0.0224, pushing the score down (-0.149). [F0231]
+- TECHM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.348). [F0233]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0282] [F0281]
-- Counter-point: Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers. [F0286]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0232] [F0231]
+- Counter-point: Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers. [F0236]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2072,11 +2054,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0285] "India's Tech Mahindra gains as strong deal wins lift growth outlook." (Reuters, `N-TECHM-7f511ecf-c54`, 17 Jul 2026) [link](https://finance.yahoo.com/markets/stocks/articles/indias-tech-mahindra-gains-revenue-035641436.html)
-- [F0286] "Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers." (Reuters, `N-TECHM-7f511ecf-c54`, 17 Jul 2026) [link](https://finance.yahoo.com/markets/stocks/articles/indias-tech-mahindra-gains-revenue-035641436.html)
-- [F0282] "TECHM, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-TECHM-sector_mom_1m`, 10 Dec 2026)
-- [F0281] "TECHM, last month's move (big recent jumps often cool off): value \+0.0224, pushing the score down (-0.149)." (Quant engine, from prices.csv, `CALC-TECHM-rev_1m`, 10 Dec 2026)
-- [F0283] "TECHM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.348)." (Quant engine, from prices.csv, `CALC-TECHM-idio_vol`, 10 Dec 2026)
+- [F0235] "India's Tech Mahindra gains as strong deal wins lift growth outlook." (Reuters, `N-TECHM-7f511ecf-c54`, 17 Jul 2026) [link](https://finance.yahoo.com/markets/stocks/articles/indias-tech-mahindra-gains-revenue-035641436.html)
+- [F0236] "Shares of India's Tech Mahindra rose as much as 3.5% on ‌Friday after the IT services firm ‌posted better-than-expected quarterly revenue, with analysts saying strong deal wins ​and margin improvement could make it one of the fastest growing companies among its peers." (Reuters, `N-TECHM-7f511ecf-c54`, 17 Jul 2026) [link](https://finance.yahoo.com/markets/stocks/articles/indias-tech-mahindra-gains-revenue-035641436.html)
+- [F0232] "TECHM, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-TECHM-sector_mom_1m`, 10 Dec 2026)
+- [F0231] "TECHM, last month's move (big recent jumps often cool off): value \+0.0224, pushing the score down (-0.149)." (Quant engine, from prices.csv, `CALC-TECHM-rev_1m`, 10 Dec 2026)
+- [F0233] "TECHM, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0195, pushing the score down (-0.348)." (Quant engine, from prices.csv, `CALC-TECHM-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -2087,16 +2069,16 @@ Our estimate: a **50% chance** (about 5 in 10) that TITAN does better than the o
 > हमारा अनुमान: अगले 4 हफ़्तों में TITAN के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TITAN, last month's move (big recent jumps often cool off): value -0.0656, pushing the score up (\+0.216). [F0288]
-- TITAN, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0289]
-- TITAN, the latest earnings surprise (markets under-react to earnings at first): value \+0.5375, pushing the score up (\+0.020). [F0291]
+- TITAN, last month's move (big recent jumps often cool off): value -0.0656, pushing the score up (\+0.216). [F0238]
+- TITAN, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0239]
+- TITAN, the latest earnings surprise (markets under-react to earnings at first): value \+0.5375, pushing the score up (\+0.020). [F0241]
 
 **Why it might do worse**
-- TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010). [F0290]
+- TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010). [F0240]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0288] [F0290]
-- Counter-point: TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010). [F0290]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0238] [F0240]
+- Counter-point: TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010). [F0240]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2116,10 +2098,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0288] "TITAN, last month's move (big recent jumps often cool off): value -0.0656, pushing the score up (\+0.216)." (Quant engine, from prices.csv, `CALC-TITAN-rev_1m`, 10 Dec 2026)
-- [F0289] "TITAN, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-TITAN-sector_mom_1m`, 10 Dec 2026)
-- [F0291] "TITAN, the latest earnings surprise (markets under-react to earnings at first): value \+0.5375, pushing the score up (\+0.020)." (Quant engine, from earnings.csv, `CALC-TITAN-sue`, 10 Dec 2026)
-- [F0290] "TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010)." (Quant engine, from prices.csv, `CALC-TITAN-idio_vol`, 10 Dec 2026)
+- [F0238] "TITAN, last month's move (big recent jumps often cool off): value -0.0656, pushing the score up (\+0.216)." (Quant engine, from prices.csv, `CALC-TITAN-rev_1m`, 10 Dec 2026)
+- [F0239] "TITAN, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-TITAN-sector_mom_1m`, 10 Dec 2026)
+- [F0241] "TITAN, the latest earnings surprise (markets under-react to earnings at first): value \+0.5375, pushing the score up (\+0.020)." (Quant engine, from earnings.csv, `CALC-TITAN-sue`, 10 Dec 2026)
+- [F0240] "TITAN, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0151, pushing the score down (-0.010)." (Quant engine, from prices.csv, `CALC-TITAN-idio_vol`, 10 Dec 2026)
 
 
 ### TMPV · Tata Motors Passenger Vehicles (Auto): no clear edge
@@ -2129,16 +2111,16 @@ Our estimate: a **51% chance** (about 5 in 10) that TMPV does better than the ov
 > हमारा अनुमान: अगले 4 हफ़्तों में TMPV के पूरे बाज़ार से बेहतर करने की **51% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TMPV, last month's move (big recent jumps often cool off): value -0.1606, pushing the score up (\+0.610). [F0292]
-- TMPV, the latest earnings surprise (markets under-react to earnings at first): value \+1.9155, pushing the score up (\+0.257). [F0295]
+- TMPV, last month's move (big recent jumps often cool off): value -0.1606, pushing the score up (\+0.610). [F0242]
+- TMPV, the latest earnings surprise (markets under-react to earnings at first): value \+1.9155, pushing the score up (\+0.257). [F0245]
 
 **Why it might do worse**
-- TMPV, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0293]
-- TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349). [F0294]
+- TMPV, its sector's recent performance: value -0.0328, pushing the score down (-0.119). [F0243]
+- TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349). [F0244]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0292] [F0293]
-- Counter-point: TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349). [F0294]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0242] [F0243]
+- Counter-point: TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349). [F0244]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2160,10 +2142,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0292] "TMPV, last month's move (big recent jumps often cool off): value -0.1606, pushing the score up (\+0.610)." (Quant engine, from prices.csv, `CALC-TMPV-rev_1m`, 10 Dec 2026)
-- [F0295] "TMPV, the latest earnings surprise (markets under-react to earnings at first): value \+1.9155, pushing the score up (\+0.257)." (Quant engine, from earnings.csv, `CALC-TMPV-sue`, 10 Dec 2026)
-- [F0293] "TMPV, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-TMPV-sector_mom_1m`, 10 Dec 2026)
-- [F0294] "TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349)." (Quant engine, from prices.csv, `CALC-TMPV-idio_vol`, 10 Dec 2026)
+- [F0242] "TMPV, last month's move (big recent jumps often cool off): value -0.1606, pushing the score up (\+0.610)." (Quant engine, from prices.csv, `CALC-TMPV-rev_1m`, 10 Dec 2026)
+- [F0245] "TMPV, the latest earnings surprise (markets under-react to earnings at first): value \+1.9155, pushing the score up (\+0.257)." (Quant engine, from earnings.csv, `CALC-TMPV-sue`, 10 Dec 2026)
+- [F0243] "TMPV, its sector's recent performance: value -0.0328, pushing the score down (-0.119)." (Quant engine, from prices.csv, `CALC-TMPV-sector_mom_1m`, 10 Dec 2026)
+- [F0244] "TMPV, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0196, pushing the score down (-0.349)." (Quant engine, from prices.csv, `CALC-TMPV-idio_vol`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -2174,16 +2156,16 @@ Our estimate: a **50% chance** (about 5 in 10) that TRENT does better than the o
 > हमारा अनुमान: अगले 4 हफ़्तों में TRENT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- TRENT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0298]
+- TRENT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134). [F0247]
 
 **Why it might do worse**
-- TRENT, last month's move (big recent jumps often cool off): value \+0.0132, pushing the score down (-0.111). [F0297]
-- TRENT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0208, pushing the score down (-0.443). [F0299]
-- TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266). [F0300]
+- TRENT, last month's move (big recent jumps often cool off): value \+0.0132, pushing the score down (-0.111). [F0246]
+- TRENT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0208, pushing the score down (-0.443). [F0248]
+- TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266). [F0249]
 
 **Reasons to be careful**
-- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0298] [F0297]
-- Counter-point: TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266). [F0300]
+- Mixed signals: its sector's recent performance is pushing the score up, but last month's move (big recent jumps often cool off) is pushing the score down. [F0247] [F0246]
+- Counter-point: TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266). [F0249]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2203,10 +2185,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 <!-- sources -->
 **Sources**
 
-- [F0298] "TRENT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-TRENT-sector_mom_1m`, 10 Dec 2026)
-- [F0297] "TRENT, last month's move (big recent jumps often cool off): value \+0.0132, pushing the score down (-0.111)." (Quant engine, from prices.csv, `CALC-TRENT-rev_1m`, 10 Dec 2026)
-- [F0299] "TRENT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0208, pushing the score down (-0.443)." (Quant engine, from prices.csv, `CALC-TRENT-idio_vol`, 10 Dec 2026)
-- [F0300] "TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266)." (Quant engine, from earnings.csv, `CALC-TRENT-sue`, 10 Dec 2026)
+- [F0247] "TRENT, its sector's recent performance: value \+0.0079, pushing the score up (\+0.134)." (Quant engine, from prices.csv, `CALC-TRENT-sector_mom_1m`, 10 Dec 2026)
+- [F0246] "TRENT, last month's move (big recent jumps often cool off): value \+0.0132, pushing the score down (-0.111)." (Quant engine, from prices.csv, `CALC-TRENT-rev_1m`, 10 Dec 2026)
+- [F0248] "TRENT, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0208, pushing the score down (-0.443)." (Quant engine, from prices.csv, `CALC-TRENT-idio_vol`, 10 Dec 2026)
+- [F0249] "TRENT, the latest earnings surprise (markets under-react to earnings at first): value -1.1240, pushing the score down (-0.266)." (Quant engine, from earnings.csv, `CALC-TRENT-sue`, 10 Dec 2026)
 
 
 ### ULTRACEMCO · UltraTech Cement (Materials): no clear edge
@@ -2216,17 +2198,17 @@ Our estimate: a **49% chance** (about 5 in 10) that ULTRACEMCO does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में ULTRACEMCO के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- India's Ultratech cement tops cost pressures with strong demand. [F0305]
-- By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase [F0306]
-- ULTRACEMCO, last month's move (big recent jumps often cool off): value -0.0315, pushing the score up (\+0.074). [F0301]
+- India's Ultratech cement tops cost pressures with strong demand. [F0254]
+- By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase [F0255]
+- ULTRACEMCO, last month's move (big recent jumps often cool off): value -0.0315, pushing the score up (\+0.074). [F0250]
 
 **Why it might do worse**
-- ULTRACEMCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0302]
-- ULTRACEMCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.0606, pushing the score down (-0.062). [F0304]
+- ULTRACEMCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344). [F0251]
+- ULTRACEMCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.0606, pushing the score down (-0.062). [F0253]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0301] [F0302]
-- Counter-point: By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase [F0306]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but its sector's recent performance is pushing the score down. [F0250] [F0251]
+- Counter-point: By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase [F0255]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2248,11 +2230,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0305] "India's Ultratech cement tops cost pressures with strong demand." (Reuters, `N-ULTRACEMCO-b50d6969-894`, 20 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-ultratech-cement-tops-cost-103320016.html)
-- [F0306] "By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase" (Reuters, `N-ULTRACEMCO-b50d6969-894`, 20 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-ultratech-cement-tops-cost-103320016.html)
-- [F0301] "ULTRACEMCO, last month's move (big recent jumps often cool off): value -0.0315, pushing the score up (\+0.074)." (Quant engine, from prices.csv, `CALC-ULTRACEMCO-rev_1m`, 10 Dec 2026)
-- [F0302] "ULTRACEMCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-ULTRACEMCO-sector_mom_1m`, 10 Dec 2026)
-- [F0304] "ULTRACEMCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.0606, pushing the score down (-0.062)." (Quant engine, from earnings.csv, `CALC-ULTRACEMCO-sue`, 10 Dec 2026)
+- [F0254] "India's Ultratech cement tops cost pressures with strong demand." (Reuters, `N-ULTRACEMCO-b50d6969-894`, 20 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-ultratech-cement-tops-cost-103320016.html)
+- [F0255] "By Urvi Dugar BENGALURU, July 20 (Reuters) - UltraTech Cement, India's largest cement producer by capacity, reported a near 17% rise in first-quarter profit on Monday and unveiled plans to increase" (Reuters, `N-ULTRACEMCO-b50d6969-894`, 20 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-ultratech-cement-tops-cost-103320016.html)
+- [F0250] "ULTRACEMCO, last month's move (big recent jumps often cool off): value -0.0315, pushing the score up (\+0.074)." (Quant engine, from prices.csv, `CALC-ULTRACEMCO-rev_1m`, 10 Dec 2026)
+- [F0251] "ULTRACEMCO, its sector's recent performance: value -0.0691, pushing the score down (-0.344)." (Quant engine, from prices.csv, `CALC-ULTRACEMCO-sector_mom_1m`, 10 Dec 2026)
+- [F0253] "ULTRACEMCO, the latest earnings surprise (markets under-react to earnings at first): value \+0.0606, pushing the score down (-0.062)." (Quant engine, from earnings.csv, `CALC-ULTRACEMCO-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 
@@ -2263,17 +2245,16 @@ Our estimate: a **49% chance** (about 5 in 10) that WIPRO does better than the o
 > हमारा अनुमान: अगले 4 हफ़्तों में WIPRO के पूरे बाज़ार से बेहतर करने की **49% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- WIPRO, last month's move (big recent jumps often cool off): value -0.0214, pushing the score up (\+0.032). [F0307]
-- WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0308]
+- WIPRO, last month's move (big recent jumps often cool off): value -0.0214, pushing the score up (\+0.032). [F0256]
+- WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0257]
 
 **Why it might do worse**
-- Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading. [F0311]
-- WIPRO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.204). [F0309]
-- WIPRO, the latest earnings surprise (markets under-react to earnings at first): value -0.2677, pushing the score down (-0.119). [F0310]
+- WIPRO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.204). [F0258]
+- WIPRO, the latest earnings surprise (markets under-react to earnings at first): value -0.2677, pushing the score down (-0.119). [F0259]
 
 **Reasons to be careful**
-- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0307] [F0309]
-- Counter-point: WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0308]
+- Mixed signals: last month's move (big recent jumps often cool off) is pushing the score up, but how jumpy the stock is (jumpier stocks tend to lag) is pushing the score down. [F0256] [F0258]
+- Counter-point: WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283). [F0257]
 
 **What would change this view**
 - The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
@@ -2295,11 +2276,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 4
 <!-- sources -->
 **Sources**
 
-- [F0307] "WIPRO, last month's move (big recent jumps often cool off): value -0.0214, pushing the score up (\+0.032)." (Quant engine, from prices.csv, `CALC-WIPRO-rev_1m`, 10 Dec 2026)
-- [F0308] "WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-WIPRO-sector_mom_1m`, 10 Dec 2026)
-- [F0311] "Asian Equities Traded in the US as American Depositary Receipts Decline in Monday Trading." (MT Newswires, `N-WIPRO-8f0012ec-d0d`, 07 Dec 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154038395.html)
-- [F0309] "WIPRO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.204)." (Quant engine, from prices.csv, `CALC-WIPRO-idio_vol`, 10 Dec 2026)
-- [F0310] "WIPRO, the latest earnings surprise (markets under-react to earnings at first): value -0.2677, pushing the score down (-0.119)." (Quant engine, from earnings.csv, `CALC-WIPRO-sue`, 10 Dec 2026)
+- [F0256] "WIPRO, last month's move (big recent jumps often cool off): value -0.0214, pushing the score up (\+0.032)." (Quant engine, from prices.csv, `CALC-WIPRO-rev_1m`, 10 Dec 2026)
+- [F0257] "WIPRO, its sector's recent performance: value \+0.0320, pushing the score up (\+0.283)." (Quant engine, from prices.csv, `CALC-WIPRO-sector_mom_1m`, 10 Dec 2026)
+- [F0258] "WIPRO, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0177, pushing the score down (-0.204)." (Quant engine, from prices.csv, `CALC-WIPRO-idio_vol`, 10 Dec 2026)
+- [F0259] "WIPRO, the latest earnings surprise (markets under-react to earnings at first): value -0.2677, pushing the score down (-0.119)." (Quant engine, from earnings.csv, `CALC-WIPRO-sue`, 10 Dec 2026)
 - [F0001] "The Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent." (RBI Monetary Policy Committee, `RBI-2026-12-04`, 04 Dec 2026) [link](https://www.rbi.org.in/Scripts/Annualpolicy.aspx)
 
 ---
