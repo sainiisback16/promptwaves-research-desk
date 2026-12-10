@@ -3,7 +3,7 @@
 pytest==9.1.1
 pytest-cov==7.1.0
 ruff==0.17.6
-mypy==2.3.1
+mypy==2.4.1
 bandit==1.9.4
 defusedxml==0.7.1   # tests of the RSS parser in scripts/fetch_live.py
 pip-audit==2.10.1
