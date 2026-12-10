@@ -293,10 +293,12 @@ UI: dict[str, dict[str, str]] = {
     "no_change_accepted": {"en": "The item was accepted, but its measured effect is too small to change any forecast.",
                            "hi": "आइटम स्वीकार किया गया, पर इसका मापा गया असर किसी अनुमान को बदलने के लिए बहुत छोटा है।"},
     "n_changed": {"en": "{n} forecasts changed.", "hi": "{n} अनुमान बदले।"},
-    "rbi_why": {"en": "Why: the RBI surprise is mapped to each sector through a study of past RBI surprises in "
-                      "this dataset (rate-sensitive sectors such as banking and realty usually lag).",
-                "hi": "क्यों: RBI के सरप्राइज़ का असर हर सेक्टर पर इस डेटासेट के पिछले RBI सरप्राइज़ के अध्ययन से "
-                      "निकाला गया है (बैंकिंग और रियल्टी जैसे ब्याज-संवेदनशील सेक्टर अक्सर पीछे रहते हैं)।"},
+    "rbi_why": {"en": "Why: each sector moves by how it reacted to earlier RBI surprises in this data, at most 5 "
+                      "points. A new surprise replaces the previous one, so a hike right after a hike moves little. "
+                      "Open a card to see the effect and the cited RBI statement.",
+                "hi": "क्यों: हर सेक्टर उतना बदलता है जितना उसने इस डेटा में पिछले RBI सरप्राइज़ पर प्रतिक्रिया दी थी, "
+                      "अधिकतम 5 अंक। नया सरप्राइज़ पिछले की जगह लेता है, इसलिए बढ़ोतरी के तुरंत बाद एक और बढ़ोतरी "
+                      "कम असर डालती है। असर और RBI का उद्धृत बयान देखने के लिए कार्ड खोलें।"},
     "updated_card": {"en": "Updated research card: {cid}", "hi": "अपडेटेड रिसर्च कार्ड: {cid}"},
     "col_before": {"en": "Before", "hi": "पहले"},
     "col_after": {"en": "After", "hi": "बाद में"},

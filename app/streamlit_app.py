@@ -121,7 +121,9 @@ with tab_over:
     bt = res.backtest
     st.write(ui("overview_simple", lang, n=len(ds.company_ids)))
     c1, c2, c3, c4 = st.columns(4)
-    c1.metric(ui("m_brier", lang), bt["brier_model"], ui("m_brier_delta", lang, d=bt["brier_model"] - 0.25),
+    gap = bt["brier_model"] - 0.25
+    # A tie with the coin flip is shown as a neutral "same as", not as a red arrow.
+    c1.metric(ui("m_brier", lang), bt["brier_model"], ui("m_brier_delta", lang, d=gap) if abs(gap) >= 5e-5 else None,
               delta_color="inverse")
     c2.metric(ui("m_n", lang), bt["n_forecasts"])
     c3.metric(ui("m_facts", lang), len(res.store.facts))
@@ -267,8 +269,10 @@ with tab_shock:
             st.markdown(ui("n_changed", lang, n=len(out.changes)))
             if out.macro_event is not None:
                 st.caption(ui("rbi_why", lang))
-            ch = out.changes.rename(columns={"before": ui("col_before", lang), "after": ui("col_after", lang),
-                                             "change": ui("col_change", lang)})
+            ch = pd.DataFrame({ui("col_before", lang): (out.changes["before"] * 100).map("{:.1f}%".format),
+                               ui("col_after", lang): (out.changes["after"] * 100).map("{:.1f}%".format),
+                               ui("col_change", lang): (out.changes["change"] * 100).map("{:+.1f} pts".format)})
+            ch.index.name = ui("col_company", lang)
             st.dataframe(ch, width="stretch")
         for c in out.targets:
             with st.expander(ui("updated_card", lang, cid=c), expanded=len(out.targets) == 1):
