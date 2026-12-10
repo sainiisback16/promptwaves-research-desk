@@ -250,7 +250,15 @@ that company (`support.mentions_company`, with the short names the press uses, s
 L&T), so a market wrap cannot move INFY. The same rule now decides which stories appear on a card at all:
 Yahoo tags one story to several tickers (an Airtel story to Jio Financial, a US-listed ADR round-up to HDFC
 Bank), and 93 of the 135 do not name the company they are tagged to. Mock benchmark: unchanged (mock news
-has no company names, so the rule is off there). Rate news is neutral only when
+has no company names, so the rule is off there).
+
+**Tone of real news.** The tone lexicon came from the mock news (14 positive, 15 negative words), so real
+wire copy was often read as neutral, and a mixed sentence such as "Q1 is usually a strong one for IT, but
+analysts expect a slow start" counted as good news. We added common inflected forms (rose, slumped,
+subdued, missed…) and VADER's contrastive rule (Hutto & Gilbert 2014: before "but" counts half, after
+"but" 1.5 times). **Exception to the rule, reported:** the mock benchmark cannot measure this (its news
+uses the original words), so every metric is unchanged; it is kept as a correctness fix for live news,
+with unit tests. Rate news is neutral only when
 it is about a central-bank decision (repo rate, MPC, monetary policy); "HDFC Bank raises FD rates" keeps
 its tone. The false-alarm benchmark keeps the earlier 587-item snapshot as a fixture, so it did not shrink:
 2 of 530 distinct real items are flagged (0.4%), both the same Simply Wall St article.
@@ -262,7 +270,8 @@ Prado (2014) The deflated Sharpe ratio. *J. of Portfolio Management* · Brier (1
 (2024) AgentDojo. *NeurIPS D&B* · DeMiguel, Garlappi & Uppal (2009) Optimal versus naive diversification.
 *RFS* · Diebold & Mariano (1995) Comparing predictive accuracy. *JBES* · Flesch (1948) · Galesic,
 Garcia-Retamero & Gigerenzer (2009) Using icon arrays to communicate medical risks. *Health Psychology* ·
-Grossman & Zhou (1993) Optimal investment strategies for controlling drawdowns. *Mathematical Finance* ·
+Grossman & Zhou (1993) Optimal investment strategies for controlling drawdowns. *Mathematical Finance* · Hutto & Gilbert
+(2014) VADER: a parsimonious rule-based model for sentiment analysis. *ICWSM* ·
 Gao et al. (2023) Enabling LLMs to generate text with citations (ALCE). *EMNLP* · Gigerenzer & Hoffrage
 (1995) *Psych. Review* · Greshake et al. (2023) Not what you've signed up for: indirect prompt injection.
 *AISec* · Hines et al. (2024) Defending against indirect prompt injection with spotlighting · Ledoit &

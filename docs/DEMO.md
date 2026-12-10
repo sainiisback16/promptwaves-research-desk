@@ -30,7 +30,7 @@ the first run is cached, switch to a 1366×768 window, and close other tabs.
 | 2:00 | **Poisoned document** → run | "A news item with hidden instructions: blocked before any agent reads it." | Manipulation, tie-breaker |
 | 2:10 | Manipulation firewall tab | "On 183 generated attacks, success fell from 78% to 1%; 13% on a held-out set we never tuned on. And on 530 real news items it flags 2, down from 7% to 0.4%." | Manipulation |
 | 2:25 | Paper portfolio | "Limits on position, sector and cash, stress tests and Monte Carlo. Walk-forward since July 2025: plus 4.8% with an 8.8% worst fall, versus NIFTY 50 plus 1.3% and 13.4%." | Risk 15% |
-| 2:45 | `BENCHMARKS.md` on GitHub | "Every change was measured against a baseline and kept only if it won; the ones that lost are documented. 297 tests, CI on three operating systems." | Engineering 10% |
+| 2:45 | `BENCHMARKS.md` on GitHub | "Every change was measured against a baseline and kept only if it won; the ones that lost are documented. 299 tests, CI on three operating systems." | Engineering 10% |
 | 2:55 | Overview | "Signal in the noise: research you can check." | — |
 
 Say only numbers that are on screen, in `README.md` or in `BENCHMARKS.md`. Do not claim a Brier gain: it is

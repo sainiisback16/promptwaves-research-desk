@@ -14,6 +14,9 @@
 - Removed the drawdown control (it lowered live Sharpe from 0.31 to −0.19).
 - A news story appears on a company's card only if it names that company (press short names such as
   HCLTech, Airtel, L&T included); 93 of 135 Yahoo-tagged stories did not.
+- Tone of real wire copy: common inflected words (rose, slumped, subdued…) and VADER's "but" rule, so
+  "a strong quarter, but a slow start expected" no longer reads as good news.
+- The Overview tab says where the data comes from ("Where the data comes from").
 - The real-news false-alarm benchmark keeps the earlier 587-item snapshot as a fixture: 2 of 530 flagged.
 
 ## 1.3.0 (live NSE data, for the final problem statement)

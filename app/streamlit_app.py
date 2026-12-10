@@ -118,6 +118,16 @@ tabs = st.tabs([ui(k, lang) for k in ("tab_overview", "tab_company", "tab_portfo
                                       "tab_shock", "tab_glossary")])
 tab_over, tab_co, tab_port, tab_fw, tab_shock, tab_gloss = tabs
 
+
+def _data_sources(lang: str) -> str:
+    """Where the loaded dataset comes from (live snapshot metadata, or the mock generator)."""
+    meta = C.DATA_DIR / C.default_dataset() / "snapshot.json"
+    if not meta.exists():
+        return ui("data_sources_mock", lang)
+    m = json.loads(meta.read_text(encoding="utf-8"))
+    return ui("data_sources_live", lang, first=m.get("first_day", "?"), last=m.get("last_day", "?"),
+              fetched=m.get("fetched_at_utc", "?"))
+
 with tab_over:
     bt = res.backtest
     st.write(ui("overview_simple", lang, n=len(ds.company_ids)))
@@ -147,6 +157,8 @@ with tab_over:
         st.markdown(ui("how_made_body", lang))
         if level == "detailed":
             st.json({"signal_information_coefficients": bt["signal_ic"], "calibration": bt["calibration_table"]})
+    with st.expander(ui("data_sources", lang)):
+        st.markdown(_data_sources(lang))
 
 with tab_co:
     ids = sorted(res.verdicts)

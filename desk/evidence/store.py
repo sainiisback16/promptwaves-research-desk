@@ -17,6 +17,12 @@ POSITIVE = {"raised", "strong", "growth", "record", "won", "award", "expanded", 
             "increase", "improved", "added", "healthy", "upgrade", "order"}
 NEGATIVE = {"soft", "pressure", "decline", "loss", "weak", "fraud", "raided", "default",
             "downgrade", "impairment", "probe", "cut", "fell", "crash", "penalty"}
+# Inflected forms common in real wire copy (Reuters, PTI, ET); the core lists above came from the mock news.
+POSITIVE |= {"rose", "rise", "rises", "gain", "gains", "gained", "jumped", "jumps", "surged", "surges", "beats",
+             "upgraded", "outperformed", "wins", "boosted", "strongest"}
+NEGATIVE |= {"slow", "slower", "slowdown", "subdued", "muted", "weaker", "declined", "declines", "falls", "drop",
+             "dropped", "drops", "plunged", "slumped", "tumbled", "missed", "misses", "downgraded", "losses",
+             "headwinds", "shortfall"}
 
 _SENTENCE = re.compile(r"(?<=[.!?])\s+")
 
@@ -48,9 +54,16 @@ _RATE_NEWS = re.compile(r"\b(repo rate|policy rates?|monetary policy|MPC|central
 def stance_of(text: str) -> int:
     if _RATE_NEWS.search(text):
         return 0
-    words = set(re.findall(r"[a-z]+", text.lower()))
-    pos, neg = len(words & POSITIVE), len(words & NEGATIVE)
-    return (pos > neg) - (neg > pos)
+    # "X, but Y": the clause after "but" carries more weight (the VADER rule, Hutto & Gilbert 2014:
+    # words before "but" count half, words after count 1.5 times).
+    head, sep, tail = text.lower().partition(" but ")
+    total = _tone(head) * (0.5 if sep else 1.0) + (1.5 * _tone(tail) if sep else 0.0)
+    return (total > 0) - (total < 0)
+
+
+def _tone(text: str) -> int:
+    words = set(re.findall(r"[a-z]+", text))
+    return len(words & POSITIVE) - len(words & NEGATIVE)
 
 
 def sentences(doc: Document) -> list[str]:

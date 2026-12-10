@@ -62,3 +62,14 @@ def test_rapid_reruns_hit_the_cooldown(app):
     app.button[0].click().run()
     app.button[0].click().run()                         # immediately again
     assert not app.exception and any("wait" in w.value for w in app.warning)
+
+
+def test_overview_says_where_the_data_comes_from(app):
+    assert "Where the data comes from" in [e.label for e in app.expander]
+
+
+def test_a_but_clause_outweighs_what_comes_before():
+    """VADER's contrastive rule: 'strong quarter, but a slow start expected' is not good news."""
+    from desk.evidence.store import stance_of
+    assert stance_of("Q1 is usually a strong one for IT, but analysts expect a slow start.") == -1
+    assert stance_of("Revenue was weak, but margins improved and orders rose.") == 1

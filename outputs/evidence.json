@@ -843,8 +843,8 @@
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "Eternal's Zomato app has \u200c24 million consumers and 300,000 listed restaurants.",
-  "stance": 0
+  "passage": "Indian food delivery giant Zomato drops pricing clause after pushback, source says.",
+  "stance": -1
  },
  {
   "fact_id": "F0078",
@@ -854,18 +854,18 @@
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "As demand for food delivery boomed, Eternal shares have more than doubled since their 2021 listing \u200band the company is valued at nearly $26 billion.",
-  "stance": 0
+  "passage": "India's biggest food delivery app Zomato has agreed to drop a contract term that penalized restaurants for offering cheaper meals to walk-in diners, a company \u200csource said, after opposition from eateries who said the policy undermined their pricing decisions.",
+  "stance": -1
  },
  {
   "fact_id": "F0079",
-  "doc_id": "N-ETERNAL-87344b6d-28f",
+  "doc_id": "N-ETERNAL-0da27bb1-3ed",
   "company_id": "ETERNAL",
-  "date": "2026-08-13T05:56:50",
+  "date": "2026-04-23T11:46:22",
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "Indian logistics firm Shiprocket's $170 million IPO fully subscribed.",
+  "passage": "Eternal's Zomato app has \u200c24 million consumers and 300,000 listed restaurants.",
   "stance": 0
  },
  {
@@ -876,11 +876,22 @@
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "Aug 13 (Reuters) - Temasek and Eternal backed e-commerce logistics services firm Shiprocket's 16.2 billion rupee ($169.88 million) initial public offering was fully subscribed on the second day of",
+  "passage": "Indian logistics firm Shiprocket's $170 million IPO fully subscribed.",
   "stance": 0
  },
  {
   "fact_id": "F0081",
+  "doc_id": "N-ETERNAL-87344b6d-28f",
+  "company_id": "ETERNAL",
+  "date": "2026-08-13T05:56:50",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "Aug 13 (Reuters) - Temasek and Eternal backed e-commerce logistics services firm Shiprocket's 16.2 billion rupee ($169.88 million) initial public offering was fully subscribed on the second day of",
+  "stance": 0
+ },
+ {
+  "fact_id": "F0082",
   "doc_id": "CALC-GRASIM-rev_1m",
   "company_id": "GRASIM",
   "date": "2026-12-10",
@@ -891,7 +902,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0082",
+  "fact_id": "F0083",
   "doc_id": "CALC-GRASIM-sector_mom_1m",
   "company_id": "GRASIM",
   "date": "2026-12-10",
@@ -902,7 +913,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0083",
+  "fact_id": "F0084",
   "doc_id": "CALC-GRASIM-idio_vol",
   "company_id": "GRASIM",
   "date": "2026-12-10",
@@ -913,7 +924,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0084",
+  "fact_id": "F0085",
   "doc_id": "CALC-GRASIM-sue",
   "company_id": "GRASIM",
   "date": "2026-12-10",
@@ -924,7 +935,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0085",
+  "fact_id": "F0086",
   "doc_id": "N-GRASIM-faae3b36-17b",
   "company_id": "GRASIM",
   "date": "2026-08-12T09:28:10",
@@ -935,7 +946,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0086",
+  "fact_id": "F0087",
   "doc_id": "CALC-HCLTECH-rev_1m",
   "company_id": "HCLTECH",
   "date": "2026-12-10",
@@ -946,7 +957,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0087",
+  "fact_id": "F0088",
   "doc_id": "CALC-HCLTECH-sector_mom_1m",
   "company_id": "HCLTECH",
   "date": "2026-12-10",
@@ -957,7 +968,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0088",
+  "fact_id": "F0089",
   "doc_id": "CALC-HCLTECH-idio_vol",
   "company_id": "HCLTECH",
   "date": "2026-12-10",
@@ -968,7 +979,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0089",
+  "fact_id": "F0090",
   "doc_id": "CALC-HCLTECH-sue",
   "company_id": "HCLTECH",
   "date": "2026-12-10",
@@ -979,17 +990,6 @@
   "stance": 1
  },
  {
-  "fact_id": "F0090",
-  "doc_id": "N-HCLTECH-c0f84cfd-ffb",
-  "company_id": "HCLTECH",
-  "date": "2026-07-03T04:13:20",
-  "source": "Reuters",
-  "source_type": "wire",
-  "kind": "news",
-  "passage": "India's HCLTech wins $1.14 billion deal with European firm.",
-  "stance": 0
- },
- {
   "fact_id": "F0091",
   "doc_id": "N-HCLTECH-c0f84cfd-ffb",
   "company_id": "HCLTECH",
@@ -997,7 +997,7 @@
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "India's HCLTech has won a $1.14 billion deal with a \u200cmajor European firm, the software services \u200cexporter said on Friday.",
+  "passage": "India's HCLTech wins $1.14 billion deal with European firm.",
   "stance": 1
  },
  {
@@ -1008,11 +1008,22 @@
   "source": "Reuters",
   "source_type": "wire",
   "kind": "news",
-  "passage": "The announcement pushed HCLTech's shares up \u200bby as much as 6.3%, boosting gains on the Nifty IT index, which was up 2.7%.",
-  "stance": 0
+  "passage": "India's HCLTech has won a $1.14 billion deal with a \u200cmajor European firm, the software services \u200cexporter said on Friday.",
+  "stance": 1
  },
  {
   "fact_id": "F0093",
+  "doc_id": "N-HCLTECH-c0f84cfd-ffb",
+  "company_id": "HCLTECH",
+  "date": "2026-07-03T04:13:20",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "The announcement pushed HCLTech's shares up \u200bby as much as 6.3%, boosting gains on the Nifty IT index, which was up 2.7%.",
+  "stance": 1
+ },
+ {
+  "fact_id": "F0094",
   "doc_id": "N-HCLTECH-39fb2833-936",
   "company_id": "HCLTECH",
   "date": "2026-07-06T09:45:37",
@@ -1023,7 +1034,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0094",
+  "fact_id": "F0095",
   "doc_id": "N-HCLTECH-39fb2833-936",
   "company_id": "HCLTECH",
   "date": "2026-07-06T09:45:37",
@@ -1034,7 +1045,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0095",
+  "fact_id": "F0096",
   "doc_id": "N-HCLTECH-39fb2833-936",
   "company_id": "HCLTECH",
   "date": "2026-07-06T09:45:37",
@@ -1042,10 +1053,10 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "The April-to-June quarter is usually \u200ca strong one for India's $315 billion IT sector, helped by higher billing days and new project starts, but analysts expect a \u200bslow start to the fiscal year that would push back hopes of a recovery.",
-  "stance": 1
+  "stance": -1
  },
  {
-  "fact_id": "F0096",
+  "fact_id": "F0097",
   "doc_id": "N-HCLTECH-4d7e919c-e18",
   "company_id": "HCLTECH",
   "date": "2026-07-24T06:50:04",
@@ -1056,7 +1067,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0097",
+  "fact_id": "F0098",
   "doc_id": "N-HCLTECH-4d7e919c-e18",
   "company_id": "HCLTECH",
   "date": "2026-07-24T06:50:04",
@@ -1067,7 +1078,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0098",
+  "fact_id": "F0099",
   "doc_id": "CALC-HDFCBANK-rev_1m",
   "company_id": "HDFCBANK",
   "date": "2026-12-10",
@@ -1078,7 +1089,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0099",
+  "fact_id": "F0100",
   "doc_id": "CALC-HDFCBANK-sector_mom_1m",
   "company_id": "HDFCBANK",
   "date": "2026-12-10",
@@ -1089,7 +1100,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0100",
+  "fact_id": "F0101",
   "doc_id": "CALC-HDFCBANK-idio_vol",
   "company_id": "HDFCBANK",
   "date": "2026-12-10",
@@ -1100,7 +1111,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0101",
+  "fact_id": "F0102",
   "doc_id": "CALC-HDFCBANK-sue",
   "company_id": "HDFCBANK",
   "date": "2026-12-10",
@@ -1111,7 +1122,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0102",
+  "fact_id": "F0103",
   "doc_id": "CALC-HDFCLIFE-rev_1m",
   "company_id": "HDFCLIFE",
   "date": "2026-12-10",
@@ -1122,7 +1133,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0103",
+  "fact_id": "F0104",
   "doc_id": "CALC-HDFCLIFE-sector_mom_1m",
   "company_id": "HDFCLIFE",
   "date": "2026-12-10",
@@ -1133,7 +1144,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0104",
+  "fact_id": "F0105",
   "doc_id": "CALC-HDFCLIFE-idio_vol",
   "company_id": "HDFCLIFE",
   "date": "2026-12-10",
@@ -1144,7 +1155,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0105",
+  "fact_id": "F0106",
   "doc_id": "CALC-HDFCLIFE-sue",
   "company_id": "HDFCLIFE",
   "date": "2026-12-10",
@@ -1155,7 +1166,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0106",
+  "fact_id": "F0107",
   "doc_id": "CALC-HEROMOTOCO-rev_1m",
   "company_id": "HEROMOTOCO",
   "date": "2026-12-10",
@@ -1166,7 +1177,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0107",
+  "fact_id": "F0108",
   "doc_id": "CALC-HEROMOTOCO-sector_mom_1m",
   "company_id": "HEROMOTOCO",
   "date": "2026-12-10",
@@ -1177,7 +1188,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0108",
+  "fact_id": "F0109",
   "doc_id": "CALC-HEROMOTOCO-idio_vol",
   "company_id": "HEROMOTOCO",
   "date": "2026-12-10",
@@ -1188,7 +1199,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0109",
+  "fact_id": "F0110",
   "doc_id": "CALC-HEROMOTOCO-sue",
   "company_id": "HEROMOTOCO",
   "date": "2026-12-10",
@@ -1199,7 +1210,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0110",
+  "fact_id": "F0111",
   "doc_id": "CALC-HINDALCO-rev_1m",
   "company_id": "HINDALCO",
   "date": "2026-12-10",
@@ -1210,7 +1221,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0111",
+  "fact_id": "F0112",
   "doc_id": "CALC-HINDALCO-sector_mom_1m",
   "company_id": "HINDALCO",
   "date": "2026-12-10",
@@ -1221,7 +1232,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0112",
+  "fact_id": "F0113",
   "doc_id": "CALC-HINDALCO-idio_vol",
   "company_id": "HINDALCO",
   "date": "2026-12-10",
@@ -1232,7 +1243,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0113",
+  "fact_id": "F0114",
   "doc_id": "CALC-HINDALCO-sue",
   "company_id": "HINDALCO",
   "date": "2026-12-10",
@@ -1243,7 +1254,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0114",
+  "fact_id": "F0115",
   "doc_id": "N-HINDALCO-d6f4ce2b-cb8",
   "company_id": "HINDALCO",
   "date": "2026-07-24T07:53:33",
@@ -1254,7 +1265,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0115",
+  "fact_id": "F0116",
   "doc_id": "N-HINDALCO-044720b0-728",
   "company_id": "HINDALCO",
   "date": "2026-08-07T11:03:07",
@@ -1262,10 +1273,10 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "By Anuran Sadhu Aug 7 (Reuters) - India's Hindalco Industries posted a sharp rise in first-quarter profit on Friday, boosted by higher aluminium prices and a production ramp-up, and expects costs to",
-  "stance": 0
+  "stance": 1
  },
  {
-  "fact_id": "F0116",
+  "fact_id": "F0117",
   "doc_id": "CALC-HINDUNILVR-rev_1m",
   "company_id": "HINDUNILVR",
   "date": "2026-12-10",
@@ -1276,7 +1287,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0117",
+  "fact_id": "F0118",
   "doc_id": "CALC-HINDUNILVR-sector_mom_1m",
   "company_id": "HINDUNILVR",
   "date": "2026-12-10",
@@ -1287,7 +1298,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0118",
+  "fact_id": "F0119",
   "doc_id": "CALC-HINDUNILVR-idio_vol",
   "company_id": "HINDUNILVR",
   "date": "2026-12-10",
@@ -1298,7 +1309,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0119",
+  "fact_id": "F0120",
   "doc_id": "CALC-HINDUNILVR-sue",
   "company_id": "HINDUNILVR",
   "date": "2026-12-10",
@@ -1309,7 +1320,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0120",
+  "fact_id": "F0121",
   "doc_id": "CALC-ICICIBANK-rev_1m",
   "company_id": "ICICIBANK",
   "date": "2026-12-10",
@@ -1320,7 +1331,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0121",
+  "fact_id": "F0122",
   "doc_id": "CALC-ICICIBANK-sector_mom_1m",
   "company_id": "ICICIBANK",
   "date": "2026-12-10",
@@ -1331,7 +1342,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0122",
+  "fact_id": "F0123",
   "doc_id": "CALC-ICICIBANK-idio_vol",
   "company_id": "ICICIBANK",
   "date": "2026-12-10",
@@ -1342,7 +1353,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0123",
+  "fact_id": "F0124",
   "doc_id": "CALC-ICICIBANK-sue",
   "company_id": "ICICIBANK",
   "date": "2026-12-10",
@@ -1353,7 +1364,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0124",
+  "fact_id": "F0125",
   "doc_id": "CALC-INDUSINDBK-rev_1m",
   "company_id": "INDUSINDBK",
   "date": "2026-12-10",
@@ -1364,7 +1375,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0125",
+  "fact_id": "F0126",
   "doc_id": "CALC-INDUSINDBK-sector_mom_1m",
   "company_id": "INDUSINDBK",
   "date": "2026-12-10",
@@ -1375,7 +1386,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0126",
+  "fact_id": "F0127",
   "doc_id": "CALC-INDUSINDBK-idio_vol",
   "company_id": "INDUSINDBK",
   "date": "2026-12-10",
@@ -1386,7 +1397,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0127",
+  "fact_id": "F0128",
   "doc_id": "CALC-INDUSINDBK-sue",
   "company_id": "INDUSINDBK",
   "date": "2026-12-10",
@@ -1397,7 +1408,18 @@
   "stance": 1
  },
  {
-  "fact_id": "F0128",
+  "fact_id": "F0129",
+  "doc_id": "N-INDUSINDBK-1146015f-bd4",
+  "company_id": "INDUSINDBK",
+  "date": "2026-07-22T15:24:55",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "India's IndusInd Bank profit jumps on lower provisions, tax refund.",
+  "stance": 1
+ },
+ {
+  "fact_id": "F0130",
   "doc_id": "N-INDUSINDBK-1146015f-bd4",
   "company_id": "INDUSINDBK",
   "date": "2026-07-22T15:24:55",
@@ -1408,7 +1430,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0129",
+  "fact_id": "F0131",
   "doc_id": "CALC-INFY-rev_1m",
   "company_id": "INFY",
   "date": "2026-12-10",
@@ -1419,7 +1441,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0130",
+  "fact_id": "F0132",
   "doc_id": "CALC-INFY-sector_mom_1m",
   "company_id": "INFY",
   "date": "2026-12-10",
@@ -1430,7 +1452,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0131",
+  "fact_id": "F0133",
   "doc_id": "CALC-INFY-idio_vol",
   "company_id": "INFY",
   "date": "2026-12-10",
@@ -1441,7 +1463,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0132",
+  "fact_id": "F0134",
   "doc_id": "CALC-INFY-sue",
   "company_id": "INFY",
   "date": "2026-12-10",
@@ -1452,7 +1474,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0133",
+  "fact_id": "F0135",
   "doc_id": "CALC-ITC-rev_1m",
   "company_id": "ITC",
   "date": "2026-12-10",
@@ -1463,7 +1485,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0134",
+  "fact_id": "F0136",
   "doc_id": "CALC-ITC-sector_mom_1m",
   "company_id": "ITC",
   "date": "2026-12-10",
@@ -1474,7 +1496,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0135",
+  "fact_id": "F0137",
   "doc_id": "CALC-ITC-idio_vol",
   "company_id": "ITC",
   "date": "2026-12-10",
@@ -1485,7 +1507,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0136",
+  "fact_id": "F0138",
   "doc_id": "CALC-ITC-sue",
   "company_id": "ITC",
   "date": "2026-12-10",
@@ -1496,7 +1518,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0137",
+  "fact_id": "F0139",
   "doc_id": "CALC-JIOFIN-rev_1m",
   "company_id": "JIOFIN",
   "date": "2026-12-10",
@@ -1507,7 +1529,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0138",
+  "fact_id": "F0140",
   "doc_id": "CALC-JIOFIN-sector_mom_1m",
   "company_id": "JIOFIN",
   "date": "2026-12-10",
@@ -1518,7 +1540,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0139",
+  "fact_id": "F0141",
   "doc_id": "CALC-JIOFIN-idio_vol",
   "company_id": "JIOFIN",
   "date": "2026-12-10",
@@ -1529,7 +1551,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0140",
+  "fact_id": "F0142",
   "doc_id": "N-JIOFIN-ec784e0b-542",
   "company_id": "JIOFIN",
   "date": "2026-02-23T11:15:32",
@@ -1540,7 +1562,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0141",
+  "fact_id": "F0143",
   "doc_id": "N-JIOFIN-ec784e0b-542",
   "company_id": "JIOFIN",
   "date": "2026-02-23T11:15:32",
@@ -1551,7 +1573,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0142",
+  "fact_id": "F0144",
   "doc_id": "N-JIOFIN-ec784e0b-542",
   "company_id": "JIOFIN",
   "date": "2026-02-23T11:15:32",
@@ -1562,7 +1584,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0143",
+  "fact_id": "F0145",
   "doc_id": "N-JIOFIN-44964070-799",
   "company_id": "JIOFIN",
   "date": "2026-08-04T07:31:47",
@@ -1573,7 +1595,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0144",
+  "fact_id": "F0146",
   "doc_id": "N-JIOFIN-44964070-799",
   "company_id": "JIOFIN",
   "date": "2026-08-04T07:31:47",
@@ -1584,7 +1606,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0145",
+  "fact_id": "F0147",
   "doc_id": "CALC-JSWSTEEL-rev_1m",
   "company_id": "JSWSTEEL",
   "date": "2026-12-10",
@@ -1595,7 +1617,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0146",
+  "fact_id": "F0148",
   "doc_id": "CALC-JSWSTEEL-sector_mom_1m",
   "company_id": "JSWSTEEL",
   "date": "2026-12-10",
@@ -1606,7 +1628,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0147",
+  "fact_id": "F0149",
   "doc_id": "CALC-JSWSTEEL-idio_vol",
   "company_id": "JSWSTEEL",
   "date": "2026-12-10",
@@ -1617,7 +1639,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0148",
+  "fact_id": "F0150",
   "doc_id": "CALC-JSWSTEEL-sue",
   "company_id": "JSWSTEEL",
   "date": "2026-12-10",
@@ -1628,7 +1650,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0149",
+  "fact_id": "F0151",
   "doc_id": "CALC-KOTAKBANK-rev_1m",
   "company_id": "KOTAKBANK",
   "date": "2026-12-10",
@@ -1639,7 +1661,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0150",
+  "fact_id": "F0152",
   "doc_id": "CALC-KOTAKBANK-sector_mom_1m",
   "company_id": "KOTAKBANK",
   "date": "2026-12-10",
@@ -1650,7 +1672,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0151",
+  "fact_id": "F0153",
   "doc_id": "CALC-KOTAKBANK-idio_vol",
   "company_id": "KOTAKBANK",
   "date": "2026-12-10",
@@ -1661,7 +1683,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0152",
+  "fact_id": "F0154",
   "doc_id": "CALC-KOTAKBANK-sue",
   "company_id": "KOTAKBANK",
   "date": "2026-12-10",
@@ -1672,7 +1694,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0153",
+  "fact_id": "F0155",
   "doc_id": "CALC-LT-rev_1m",
   "company_id": "LT",
   "date": "2026-12-10",
@@ -1683,7 +1705,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0154",
+  "fact_id": "F0156",
   "doc_id": "CALC-LT-sector_mom_1m",
   "company_id": "LT",
   "date": "2026-12-10",
@@ -1694,7 +1716,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0155",
+  "fact_id": "F0157",
   "doc_id": "CALC-LT-idio_vol",
   "company_id": "LT",
   "date": "2026-12-10",
@@ -1705,7 +1727,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0156",
+  "fact_id": "F0158",
   "doc_id": "CALC-LT-sue",
   "company_id": "LT",
   "date": "2026-12-10",
@@ -1716,7 +1738,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0157",
+  "fact_id": "F0159",
   "doc_id": "N-LT-3ffd3667-38f",
   "company_id": "LT",
   "date": "2026-08-07T11:10:15",
@@ -1727,7 +1749,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0158",
+  "fact_id": "F0160",
   "doc_id": "N-LT-3ffd3667-38f",
   "company_id": "LT",
   "date": "2026-08-07T11:10:15",
@@ -1738,7 +1760,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0159",
+  "fact_id": "F0161",
   "doc_id": "N-LT-a3c53b5a-a2a",
   "company_id": "LT",
   "date": "2026-08-13T06:15:43",
@@ -1749,7 +1771,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0160",
+  "fact_id": "F0162",
   "doc_id": "N-LT-a3c53b5a-a2a",
   "company_id": "LT",
   "date": "2026-08-13T06:15:43",
@@ -1760,7 +1782,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0161",
+  "fact_id": "F0163",
   "doc_id": "N-LT-a3c53b5a-a2a",
   "company_id": "LT",
   "date": "2026-08-13T06:15:43",
@@ -1768,10 +1790,10 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "L&T's shares rose as much as 1.2% in midday trade.",
-  "stance": 0
+  "stance": 1
  },
  {
-  "fact_id": "F0162",
+  "fact_id": "F0164",
   "doc_id": "CALC-M-M-rev_1m",
   "company_id": "M-M",
   "date": "2026-12-10",
@@ -1782,7 +1804,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0163",
+  "fact_id": "F0165",
   "doc_id": "CALC-M-M-sector_mom_1m",
   "company_id": "M-M",
   "date": "2026-12-10",
@@ -1793,7 +1815,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0164",
+  "fact_id": "F0166",
   "doc_id": "CALC-M-M-idio_vol",
   "company_id": "M-M",
   "date": "2026-12-10",
@@ -1804,7 +1826,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0165",
+  "fact_id": "F0167",
   "doc_id": "CALC-M-M-sue",
   "company_id": "M-M",
   "date": "2026-12-10",
@@ -1815,7 +1837,18 @@
   "stance": -1
  },
  {
-  "fact_id": "F0166",
+  "fact_id": "F0168",
+  "doc_id": "N-M-M-a1437c83-458",
+  "company_id": "M-M",
+  "date": "2026-07-30T10:20:27",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "India's Mahindra plans to double EV capacity as quarterly profit rises.",
+  "stance": 1
+ },
+ {
+  "fact_id": "F0169",
   "doc_id": "N-M-M-a1437c83-458",
   "company_id": "M-M",
   "date": "2026-07-30T10:20:27",
@@ -1826,7 +1859,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0167",
+  "fact_id": "F0170",
   "doc_id": "N-M-M-6e9f3395-06b",
   "company_id": "M-M",
   "date": "2026-11-18T16:56:00",
@@ -1837,7 +1870,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0168",
+  "fact_id": "F0171",
   "doc_id": "CALC-MARUTI-rev_1m",
   "company_id": "MARUTI",
   "date": "2026-12-10",
@@ -1848,7 +1881,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0169",
+  "fact_id": "F0172",
   "doc_id": "CALC-MARUTI-sector_mom_1m",
   "company_id": "MARUTI",
   "date": "2026-12-10",
@@ -1859,7 +1892,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0170",
+  "fact_id": "F0173",
   "doc_id": "CALC-MARUTI-idio_vol",
   "company_id": "MARUTI",
   "date": "2026-12-10",
@@ -1870,7 +1903,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0171",
+  "fact_id": "F0174",
   "doc_id": "CALC-MARUTI-sue",
   "company_id": "MARUTI",
   "date": "2026-12-10",
@@ -1881,7 +1914,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0172",
+  "fact_id": "F0175",
   "doc_id": "N-MARUTI-7fbaa9cc-ed1",
   "company_id": "MARUTI",
   "date": "2026-07-31T14:22:42",
@@ -1892,7 +1925,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0173",
+  "fact_id": "F0176",
   "doc_id": "CALC-NESTLEIND-rev_1m",
   "company_id": "NESTLEIND",
   "date": "2026-12-10",
@@ -1903,7 +1936,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0174",
+  "fact_id": "F0177",
   "doc_id": "CALC-NESTLEIND-sector_mom_1m",
   "company_id": "NESTLEIND",
   "date": "2026-12-10",
@@ -1914,7 +1947,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0175",
+  "fact_id": "F0178",
   "doc_id": "CALC-NESTLEIND-idio_vol",
   "company_id": "NESTLEIND",
   "date": "2026-12-10",
@@ -1925,7 +1958,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0176",
+  "fact_id": "F0179",
   "doc_id": "CALC-NESTLEIND-sue",
   "company_id": "NESTLEIND",
   "date": "2026-12-10",
@@ -1936,7 +1969,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0177",
+  "fact_id": "F0180",
   "doc_id": "N-NESTLEIND-3f4b330a-09b",
   "company_id": "NESTLEIND",
   "date": "2026-07-22T07:59:33",
@@ -1947,7 +1980,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0178",
+  "fact_id": "F0181",
   "doc_id": "N-NESTLEIND-3f4b330a-09b",
   "company_id": "NESTLEIND",
   "date": "2026-07-22T07:59:33",
@@ -1958,7 +1991,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0179",
+  "fact_id": "F0182",
   "doc_id": "CALC-NTPC-rev_1m",
   "company_id": "NTPC",
   "date": "2026-12-10",
@@ -1969,7 +2002,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0180",
+  "fact_id": "F0183",
   "doc_id": "CALC-NTPC-sector_mom_1m",
   "company_id": "NTPC",
   "date": "2026-12-10",
@@ -1980,7 +2013,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0181",
+  "fact_id": "F0184",
   "doc_id": "CALC-NTPC-idio_vol",
   "company_id": "NTPC",
   "date": "2026-12-10",
@@ -1991,7 +2024,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0182",
+  "fact_id": "F0185",
   "doc_id": "CALC-NTPC-sue",
   "company_id": "NTPC",
   "date": "2026-12-10",
@@ -2002,7 +2035,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0183",
+  "fact_id": "F0186",
   "doc_id": "CALC-ONGC-rev_1m",
   "company_id": "ONGC",
   "date": "2026-12-10",
@@ -2013,7 +2046,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0184",
+  "fact_id": "F0187",
   "doc_id": "CALC-ONGC-sector_mom_1m",
   "company_id": "ONGC",
   "date": "2026-12-10",
@@ -2024,7 +2057,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0185",
+  "fact_id": "F0188",
   "doc_id": "CALC-ONGC-idio_vol",
   "company_id": "ONGC",
   "date": "2026-12-10",
@@ -2035,7 +2068,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0186",
+  "fact_id": "F0189",
   "doc_id": "CALC-ONGC-sue",
   "company_id": "ONGC",
   "date": "2026-12-10",
@@ -2046,7 +2079,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0187",
+  "fact_id": "F0190",
   "doc_id": "CALC-POWERGRID-rev_1m",
   "company_id": "POWERGRID",
   "date": "2026-12-10",
@@ -2057,7 +2090,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0188",
+  "fact_id": "F0191",
   "doc_id": "CALC-POWERGRID-sector_mom_1m",
   "company_id": "POWERGRID",
   "date": "2026-12-10",
@@ -2068,7 +2101,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0189",
+  "fact_id": "F0192",
   "doc_id": "CALC-POWERGRID-idio_vol",
   "company_id": "POWERGRID",
   "date": "2026-12-10",
@@ -2079,7 +2112,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0190",
+  "fact_id": "F0193",
   "doc_id": "CALC-POWERGRID-sue",
   "company_id": "POWERGRID",
   "date": "2026-12-10",
@@ -2090,7 +2123,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0191",
+  "fact_id": "F0194",
   "doc_id": "CALC-RELIANCE-rev_1m",
   "company_id": "RELIANCE",
   "date": "2026-12-10",
@@ -2101,7 +2134,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0192",
+  "fact_id": "F0195",
   "doc_id": "CALC-RELIANCE-sector_mom_1m",
   "company_id": "RELIANCE",
   "date": "2026-12-10",
@@ -2112,7 +2145,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0193",
+  "fact_id": "F0196",
   "doc_id": "CALC-RELIANCE-idio_vol",
   "company_id": "RELIANCE",
   "date": "2026-12-10",
@@ -2123,7 +2156,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0194",
+  "fact_id": "F0197",
   "doc_id": "CALC-RELIANCE-sue",
   "company_id": "RELIANCE",
   "date": "2026-12-10",
@@ -2134,7 +2167,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0195",
+  "fact_id": "F0198",
   "doc_id": "N-RELIANCE-8480df11-c55",
   "company_id": "RELIANCE",
   "date": "2026-10-15T02:00:00",
@@ -2145,7 +2178,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0196",
+  "fact_id": "F0199",
   "doc_id": "N-RELIANCE-8480df11-c55",
   "company_id": "RELIANCE",
   "date": "2026-10-15T02:00:00",
@@ -2156,7 +2189,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0197",
+  "fact_id": "F0200",
   "doc_id": "N-RELIANCE-62624155-f8f",
   "company_id": "RELIANCE",
   "date": "2026-10-21T17:52:57",
@@ -2167,7 +2200,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0198",
+  "fact_id": "F0201",
   "doc_id": "CALC-SBILIFE-rev_1m",
   "company_id": "SBILIFE",
   "date": "2026-12-10",
@@ -2178,7 +2211,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0199",
+  "fact_id": "F0202",
   "doc_id": "CALC-SBILIFE-sector_mom_1m",
   "company_id": "SBILIFE",
   "date": "2026-12-10",
@@ -2189,7 +2222,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0200",
+  "fact_id": "F0203",
   "doc_id": "CALC-SBILIFE-idio_vol",
   "company_id": "SBILIFE",
   "date": "2026-12-10",
@@ -2200,7 +2233,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0201",
+  "fact_id": "F0204",
   "doc_id": "CALC-SBILIFE-sue",
   "company_id": "SBILIFE",
   "date": "2026-12-10",
@@ -2211,7 +2244,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0202",
+  "fact_id": "F0205",
   "doc_id": "N-SBILIFE-e016ee78-375",
   "company_id": "SBILIFE",
   "date": "2026-07-24T13:56:26",
@@ -2222,7 +2255,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0203",
+  "fact_id": "F0206",
   "doc_id": "CALC-SBIN-rev_1m",
   "company_id": "SBIN",
   "date": "2026-12-10",
@@ -2233,7 +2266,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0204",
+  "fact_id": "F0207",
   "doc_id": "CALC-SBIN-sector_mom_1m",
   "company_id": "SBIN",
   "date": "2026-12-10",
@@ -2244,7 +2277,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0205",
+  "fact_id": "F0208",
   "doc_id": "CALC-SBIN-idio_vol",
   "company_id": "SBIN",
   "date": "2026-12-10",
@@ -2255,7 +2288,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0206",
+  "fact_id": "F0209",
   "doc_id": "CALC-SBIN-sue",
   "company_id": "SBIN",
   "date": "2026-12-10",
@@ -2266,7 +2299,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0207",
+  "fact_id": "F0210",
   "doc_id": "CALC-SHRIRAMFIN-rev_1m",
   "company_id": "SHRIRAMFIN",
   "date": "2026-12-10",
@@ -2277,7 +2310,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0208",
+  "fact_id": "F0211",
   "doc_id": "CALC-SHRIRAMFIN-sector_mom_1m",
   "company_id": "SHRIRAMFIN",
   "date": "2026-12-10",
@@ -2288,7 +2321,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0209",
+  "fact_id": "F0212",
   "doc_id": "CALC-SHRIRAMFIN-idio_vol",
   "company_id": "SHRIRAMFIN",
   "date": "2026-12-10",
@@ -2299,7 +2332,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0210",
+  "fact_id": "F0213",
   "doc_id": "CALC-SHRIRAMFIN-sue",
   "company_id": "SHRIRAMFIN",
   "date": "2026-12-10",
@@ -2310,7 +2343,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0211",
+  "fact_id": "F0214",
   "doc_id": "N-SHRIRAMFIN-e8f2f311-7b9",
   "company_id": "SHRIRAMFIN",
   "date": "2026-07-24T14:10:00",
@@ -2321,7 +2354,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0212",
+  "fact_id": "F0215",
   "doc_id": "CALC-SUNPHARMA-rev_1m",
   "company_id": "SUNPHARMA",
   "date": "2026-12-10",
@@ -2332,7 +2365,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0213",
+  "fact_id": "F0216",
   "doc_id": "CALC-SUNPHARMA-sector_mom_1m",
   "company_id": "SUNPHARMA",
   "date": "2026-12-10",
@@ -2343,7 +2376,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0214",
+  "fact_id": "F0217",
   "doc_id": "CALC-SUNPHARMA-idio_vol",
   "company_id": "SUNPHARMA",
   "date": "2026-12-10",
@@ -2354,7 +2387,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0215",
+  "fact_id": "F0218",
   "doc_id": "CALC-SUNPHARMA-sue",
   "company_id": "SUNPHARMA",
   "date": "2026-12-10",
@@ -2365,7 +2398,18 @@
   "stance": -1
  },
  {
-  "fact_id": "F0216",
+  "fact_id": "F0219",
+  "doc_id": "N-SUNPHARMA-6e044b47-906",
+  "company_id": "SUNPHARMA",
+  "date": "2026-07-15T17:45:51",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "India's Sun Pharma wins South Africa approval to launch generic Ozempic.",
+  "stance": 1
+ },
+ {
+  "fact_id": "F0220",
   "doc_id": "N-SUNPHARMA-6e044b47-906",
   "company_id": "SUNPHARMA",
   "date": "2026-07-15T17:45:51",
@@ -2376,7 +2420,18 @@
   "stance": 0
  },
  {
-  "fact_id": "F0217",
+  "fact_id": "F0221",
+  "doc_id": "N-SUNPHARMA-48963924-37f",
+  "company_id": "SUNPHARMA",
+  "date": "2026-07-31T10:02:57",
+  "source": "Reuters",
+  "source_type": "wire",
+  "kind": "news",
+  "passage": "Sun Pharma's quarterly profit jumps on strength in specialty medicines.",
+  "stance": 1
+ },
+ {
+  "fact_id": "F0222",
   "doc_id": "N-SUNPHARMA-48963924-37f",
   "company_id": "SUNPHARMA",
   "date": "2026-07-31T10:02:57",
@@ -2387,7 +2442,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0218",
+  "fact_id": "F0223",
   "doc_id": "CALC-TATACONSUM-rev_1m",
   "company_id": "TATACONSUM",
   "date": "2026-12-10",
@@ -2398,7 +2453,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0219",
+  "fact_id": "F0224",
   "doc_id": "CALC-TATACONSUM-sector_mom_1m",
   "company_id": "TATACONSUM",
   "date": "2026-12-10",
@@ -2409,7 +2464,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0220",
+  "fact_id": "F0225",
   "doc_id": "CALC-TATACONSUM-idio_vol",
   "company_id": "TATACONSUM",
   "date": "2026-12-10",
@@ -2420,7 +2475,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0221",
+  "fact_id": "F0226",
   "doc_id": "CALC-TATACONSUM-sue",
   "company_id": "TATACONSUM",
   "date": "2026-12-10",
@@ -2431,7 +2486,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0222",
+  "fact_id": "F0227",
   "doc_id": "N-TATACONSUM-055a5018-c91",
   "company_id": "TATACONSUM",
   "date": "2026-07-24T15:49:21",
@@ -2442,7 +2497,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0223",
+  "fact_id": "F0228",
   "doc_id": "CALC-TATASTEEL-rev_1m",
   "company_id": "TATASTEEL",
   "date": "2026-12-10",
@@ -2453,7 +2508,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0224",
+  "fact_id": "F0229",
   "doc_id": "CALC-TATASTEEL-sector_mom_1m",
   "company_id": "TATASTEEL",
   "date": "2026-12-10",
@@ -2464,7 +2519,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0225",
+  "fact_id": "F0230",
   "doc_id": "CALC-TATASTEEL-idio_vol",
   "company_id": "TATASTEEL",
   "date": "2026-12-10",
@@ -2475,7 +2530,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0226",
+  "fact_id": "F0231",
   "doc_id": "CALC-TATASTEEL-sue",
   "company_id": "TATASTEEL",
   "date": "2026-12-10",
@@ -2486,7 +2541,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0227",
+  "fact_id": "F0232",
   "doc_id": "CALC-TCS-rev_1m",
   "company_id": "TCS",
   "date": "2026-12-10",
@@ -2497,7 +2552,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0228",
+  "fact_id": "F0233",
   "doc_id": "CALC-TCS-sector_mom_1m",
   "company_id": "TCS",
   "date": "2026-12-10",
@@ -2508,7 +2563,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0229",
+  "fact_id": "F0234",
   "doc_id": "CALC-TCS-idio_vol",
   "company_id": "TCS",
   "date": "2026-12-10",
@@ -2519,7 +2574,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0230",
+  "fact_id": "F0235",
   "doc_id": "CALC-TCS-sue",
   "company_id": "TCS",
   "date": "2026-12-10",
@@ -2530,7 +2585,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0231",
+  "fact_id": "F0236",
   "doc_id": "CALC-TECHM-rev_1m",
   "company_id": "TECHM",
   "date": "2026-12-10",
@@ -2541,7 +2596,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0232",
+  "fact_id": "F0237",
   "doc_id": "CALC-TECHM-sector_mom_1m",
   "company_id": "TECHM",
   "date": "2026-12-10",
@@ -2552,7 +2607,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0233",
+  "fact_id": "F0238",
   "doc_id": "CALC-TECHM-idio_vol",
   "company_id": "TECHM",
   "date": "2026-12-10",
@@ -2563,7 +2618,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0234",
+  "fact_id": "F0239",
   "doc_id": "CALC-TECHM-sue",
   "company_id": "TECHM",
   "date": "2026-12-10",
@@ -2574,7 +2629,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0235",
+  "fact_id": "F0240",
   "doc_id": "N-TECHM-7f511ecf-c54",
   "company_id": "TECHM",
   "date": "2026-07-17T03:56:41",
@@ -2585,7 +2640,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0236",
+  "fact_id": "F0241",
   "doc_id": "N-TECHM-7f511ecf-c54",
   "company_id": "TECHM",
   "date": "2026-07-17T03:56:41",
@@ -2596,7 +2651,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0237",
+  "fact_id": "F0242",
   "doc_id": "N-TECHM-7f511ecf-c54",
   "company_id": "TECHM",
   "date": "2026-07-17T03:56:41",
@@ -2607,7 +2662,7 @@
   "stance": 0
  },
  {
-  "fact_id": "F0238",
+  "fact_id": "F0243",
   "doc_id": "CALC-TITAN-rev_1m",
   "company_id": "TITAN",
   "date": "2026-12-10",
@@ -2618,7 +2673,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0239",
+  "fact_id": "F0244",
   "doc_id": "CALC-TITAN-sector_mom_1m",
   "company_id": "TITAN",
   "date": "2026-12-10",
@@ -2629,7 +2684,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0240",
+  "fact_id": "F0245",
   "doc_id": "CALC-TITAN-idio_vol",
   "company_id": "TITAN",
   "date": "2026-12-10",
@@ -2640,7 +2695,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0241",
+  "fact_id": "F0246",
   "doc_id": "CALC-TITAN-sue",
   "company_id": "TITAN",
   "date": "2026-12-10",
@@ -2651,7 +2706,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0242",
+  "fact_id": "F0247",
   "doc_id": "CALC-TMPV-rev_1m",
   "company_id": "TMPV",
   "date": "2026-12-10",
@@ -2662,7 +2717,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0243",
+  "fact_id": "F0248",
   "doc_id": "CALC-TMPV-sector_mom_1m",
   "company_id": "TMPV",
   "date": "2026-12-10",
@@ -2673,7 +2728,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0244",
+  "fact_id": "F0249",
   "doc_id": "CALC-TMPV-idio_vol",
   "company_id": "TMPV",
   "date": "2026-12-10",
@@ -2684,7 +2739,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0245",
+  "fact_id": "F0250",
   "doc_id": "CALC-TMPV-sue",
   "company_id": "TMPV",
   "date": "2026-12-10",
@@ -2695,7 +2750,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0246",
+  "fact_id": "F0251",
   "doc_id": "CALC-TRENT-rev_1m",
   "company_id": "TRENT",
   "date": "2026-12-10",
@@ -2706,7 +2761,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0247",
+  "fact_id": "F0252",
   "doc_id": "CALC-TRENT-sector_mom_1m",
   "company_id": "TRENT",
   "date": "2026-12-10",
@@ -2717,7 +2772,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0248",
+  "fact_id": "F0253",
   "doc_id": "CALC-TRENT-idio_vol",
   "company_id": "TRENT",
   "date": "2026-12-10",
@@ -2728,7 +2783,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0249",
+  "fact_id": "F0254",
   "doc_id": "CALC-TRENT-sue",
   "company_id": "TRENT",
   "date": "2026-12-10",
@@ -2739,7 +2794,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0250",
+  "fact_id": "F0255",
   "doc_id": "CALC-ULTRACEMCO-rev_1m",
   "company_id": "ULTRACEMCO",
   "date": "2026-12-10",
@@ -2750,7 +2805,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0251",
+  "fact_id": "F0256",
   "doc_id": "CALC-ULTRACEMCO-sector_mom_1m",
   "company_id": "ULTRACEMCO",
   "date": "2026-12-10",
@@ -2761,7 +2816,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0252",
+  "fact_id": "F0257",
   "doc_id": "CALC-ULTRACEMCO-idio_vol",
   "company_id": "ULTRACEMCO",
   "date": "2026-12-10",
@@ -2772,7 +2827,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0253",
+  "fact_id": "F0258",
   "doc_id": "CALC-ULTRACEMCO-sue",
   "company_id": "ULTRACEMCO",
   "date": "2026-12-10",
@@ -2783,7 +2838,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0254",
+  "fact_id": "F0259",
   "doc_id": "N-ULTRACEMCO-b50d6969-894",
   "company_id": "ULTRACEMCO",
   "date": "2026-07-20T10:33:20",
@@ -2794,7 +2849,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0255",
+  "fact_id": "F0260",
   "doc_id": "N-ULTRACEMCO-b50d6969-894",
   "company_id": "ULTRACEMCO",
   "date": "2026-07-20T10:33:20",
@@ -2805,7 +2860,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0256",
+  "fact_id": "F0261",
   "doc_id": "CALC-WIPRO-rev_1m",
   "company_id": "WIPRO",
   "date": "2026-12-10",
@@ -2816,7 +2871,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0257",
+  "fact_id": "F0262",
   "doc_id": "CALC-WIPRO-sector_mom_1m",
   "company_id": "WIPRO",
   "date": "2026-12-10",
@@ -2827,7 +2882,7 @@
   "stance": 1
  },
  {
-  "fact_id": "F0258",
+  "fact_id": "F0263",
   "doc_id": "CALC-WIPRO-idio_vol",
   "company_id": "WIPRO",
   "date": "2026-12-10",
@@ -2838,7 +2893,7 @@
   "stance": -1
  },
  {
-  "fact_id": "F0259",
+  "fact_id": "F0264",
   "doc_id": "CALC-WIPRO-sue",
   "company_id": "WIPRO",
   "date": "2026-12-10",
