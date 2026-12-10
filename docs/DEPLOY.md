@@ -41,8 +41,9 @@ nothing else needs uploading.
   Paper portfolio, Firewall, Market Shock lab (all three presets), Glossary.
 - Add the URL at the top of the README and in the Devfolio submission.
 
-## Official dataset
+## Data
 
-Put it in `data/official/`, commit it only if the rules allow redistribution, and add
-`DESK_DATA = "official"` to the secrets, or keep the demo on mock data and run
-the official data locally with `python -m desk run --data official`.
+The app uses the live NSE snapshot in `data/live/` by default (it is in the repo, so the cloud app needs no
+network access to Yahoo Finance). `DESK_DATA = "mock"` in the secrets switches to the synthetic dataset. To
+refresh the snapshot, run `pip install -r requirements-live.txt && python scripts/fetch_live.py` locally,
+then commit `data/live/` and `outputs/`.
