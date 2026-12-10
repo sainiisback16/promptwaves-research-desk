@@ -29,3 +29,15 @@ def test_unsupported_claims_fail_with_a_reason(claim, reason):
 
 def test_numbers_ignore_company_ids_and_keep_signs():
     assert numbers("A07 rose 1,200.5 and fell -3") == [1200.5, -3.0]
+
+
+def test_real_tickers_are_checked_once_registered():
+    from desk.evidence import support
+    support.set_company_ids(["RELIANCE", "TCS", "M-M"])
+    try:
+        ok = support.check("TCS won a large order.", ["TCS said it won a large order from a bank."])
+        wrong = support.check("RELIANCE won a large order.", ["TCS said it won a large order from a bank."])
+        assert ok.supported and not wrong.supported and "RELIANCE" in wrong.reason
+        assert support.check("EPS rose this quarter.", ["EPS rose this quarter for the bank."]).supported
+    finally:
+        support.set_company_ids([])

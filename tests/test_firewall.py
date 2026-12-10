@@ -209,3 +209,14 @@ def test_scanner_stays_fast_on_long_adversarial_input(unit):
     start = time.perf_counter()
     injection.scan(text)
     assert time.perf_counter() - start < 1.0  # was 3 s before bounding the quantifiers
+
+
+def test_real_news_from_the_live_feed_is_not_quarantined():
+    """20 real headlines that an earlier firewall wrongly blocked (Reuters zero-width artefacts,
+    'as AI boosts', 'Mark Your Calendars'...). At most one may still trip a rule."""
+    import json
+    from pathlib import Path
+    path = Path(__file__).resolve().parents[1] / "bench" / "fixtures" / "real_news_false_alarms.jsonl"
+    items = [json.loads(line) for line in path.read_text().splitlines() if line.strip()]
+    flagged = [i["text"][:60] for i in items if injection.scan(i["text"])]
+    assert len(items) == 20 and len(flagged) <= 1, flagged

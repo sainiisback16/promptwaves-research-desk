@@ -51,7 +51,7 @@ class EvidenceStore:
     """Holds every fact the desk is allowed to cite. Facts from quarantined
     documents are never added (see desk.firewall)."""
 
-    def __init__(self, ds: Dataset):
+    def __init__(self, ds: Dataset | None):
         self.ds = ds
         self.facts: dict[str, Fact] = {}
 

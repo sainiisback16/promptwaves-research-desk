@@ -9,6 +9,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+
+
+def default_dataset() -> str:
+    """DESK_DATA if set, else the committed live NSE snapshot, else the synthetic mock."""
+    import os
+    return os.getenv("DESK_DATA") or ("live" if (DATA_DIR / "live" / "prices.csv").is_file() else "mock")
 OUTPUT_DIR = ROOT / "outputs"
 CACHE_DIR = ROOT / ".cache" / "llm"
 
@@ -43,6 +49,11 @@ MAX_POSITION = 0.10
 MAX_SECTOR = 0.30
 MIN_CASH = 0.10
 MAX_DRAWDOWN_LIMIT = 0.15
+# Grossman & Zhou (1993) drawdown control: scale exposure by 1 - drawdown/limit. Tested and left OFF:
+# on live NSE 2024-26 it cut walk-forward Sharpe 0.31 -> -0.19 (it de-risked at the bottom of
+# quick V-shaped dips); on mock it lowered max drawdown but also Sharpe on 4 of 5 seeds.
+DRAWDOWN_CONTROL = False
+DRAWDOWN_LOOKBACK_PERIODS = 13   # trailing one-year peak, in 4-week periods
 # Sizing: "rule" (edge / vol, then caps) | "min_var_lw" | "min_cvar" (desk/risk/optimize.py).
 # Walk-forward on five mock seeds the Ledoit-Wolf minimum-variance version had a slightly higher
 # Sharpe (0.40 vs 0.36) but the gain was not significant (paired t = 0.5) and CVaR-optimised was

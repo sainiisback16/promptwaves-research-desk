@@ -28,6 +28,7 @@ import pandas as pd
 from desk import config
 
 _NAME_RX = re.compile(config.DATASET_NAME_PATTERN)
+_URL_RX = re.compile(r"https://[A-Za-z0-9.\-]{1,253}(/[^\s()<>\"\\]{0,400})?")
 
 # file -> (required columns, date columns, numeric columns)
 SCHEMA: dict[str, tuple[set[str], list[str], list[str]]] = {
@@ -39,7 +40,7 @@ SCHEMA: dict[str, tuple[set[str], list[str], list[str]]] = {
                          ["rate_change_bps", "expected_bps"]),
 }
 DOC_REQUIRED = {"doc_id", "date", "kind", "source", "source_type", "title", "text"}
-DOC_FIELDS = DOC_REQUIRED | {"company_id", "author"}
+DOC_FIELDS = DOC_REQUIRED | {"company_id", "author", "url"}
 
 
 class DatasetError(ValueError):
@@ -57,6 +58,7 @@ class Document:
     text: str
     company_id: str | None = None
     author: str | None = None
+    url: str | None = None   # https link to the original, shown next to the citation
 
     @property
     def day(self) -> pd.Timestamp:
@@ -121,6 +123,13 @@ class Dataset:
 
     def sector_of(self, company_id: str) -> str:
         return self.sectors[company_id]
+
+    def name_of(self, company_id: str) -> str | None:
+        """Company name when the dataset has one (live data), else None (mock codes)."""
+        names = self.memo(STATIC + "names", lambda: dict(zip(self.companies["company_id"],
+                          self.companies["name"], strict=True)) if "name" in self.companies else {})
+        name = names.get(company_id)
+        return str(name) if isinstance(name, str) and name.strip() else None
 
     def doc(self, doc_id: str) -> Document | None:
         return self.memo("doc_index", lambda: {d.doc_id: d for d in self.documents}).get(doc_id)
@@ -195,6 +204,8 @@ def parse_document(line: str) -> Document | None:
         return None
     if any(clean[k] is not None and not isinstance(clean[k], str) for k in ("company_id", "author")):
         return None
+    url = clean.get("url")
+    clean["url"] = url if isinstance(url, str) and _URL_RX.fullmatch(url) else None  # bad link: keep the text
     return Document(**clean)  # type: ignore[arg-type]  # types checked just above
 
 

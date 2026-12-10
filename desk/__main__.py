@@ -24,7 +24,8 @@ from desk.validation import LANGS, LEVELS, SOURCE_TYPES, ValidationError, valida
 
 def _parser() -> argparse.ArgumentParser:
     common = argparse.ArgumentParser(add_help=False)
-    common.add_argument("--data", default=os.getenv("DESK_DATA", "mock"), help="dataset folder name inside data/")
+    common.add_argument("--data", default=config.default_dataset(),
+                        help="dataset folder inside data/ (default: live snapshot, else mock)")
     common.add_argument("--llm", default=None, choices=["offline", "gemini"], help="default: DESK_LLM or offline")
     ap = argparse.ArgumentParser(prog="desk", description="Signal in the Noise: AI research desk (paper trading only).")
     sub = ap.add_subparsers(dest="cmd", required=True)

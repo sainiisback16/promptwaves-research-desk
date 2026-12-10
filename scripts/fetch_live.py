@@ -119,10 +119,9 @@ RBI_DECISIONS = [
 # Established news organisations: their stories count as attributed wire copy. Everything else from
 # the Yahoo feed is treated as an ordinary web source (rss) and has to pass the rumour screen.
 WIRE_PUBLISHERS = {
-    "reuters", "bloomberg", "press trust of india", "pti", "the economic times", "economic times",
-    "business standard", "mint", "livemint", "moneycontrol", "the hindu businessline", "financial times",
-    "cnbc", "cnbc-tv18", "ndtv profit", "the times of india", "the hindu", "associated press",
-    "investing.com", "investing.com india", "simply wall st.", "globaldata", "investment monitor",
+    "reuters", "bloomberg", "press trust of india", "pti", "mt newswires", "associated press", "dow jones",
+    "the economic times", "economic times", "business standard", "mint", "livemint", "moneycontrol",
+    "the hindu businessline", "financial times", "cnbc", "cnbc-tv18", "ndtv profit", "the hindu",
 }
 
 

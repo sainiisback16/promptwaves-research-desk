@@ -16,6 +16,7 @@ from desk.agents.debate import Verdict, run_debate
 from desk.agents.llm import LLM
 from desk.agents.research import computed_facts, macro_fact, research_company
 from desk.data.loader import Dataset, Document
+from desk.evidence import support
 from desk.evidence.store import EvidenceStore
 from desk.explain import counterfactual
 from desk.explain.counterfactual import Flip
@@ -49,6 +50,7 @@ class DeskResult:
 class Desk:
     def __init__(self, ds: Dataset, llm: LLM | None = None, engine: QuantEngine | None = None):
         self.ds = ds
+        support.set_company_ids(ds.company_ids)
         self.llm = llm or LLM()
         self.engine = engine or QuantEngine(ds)
 
@@ -68,6 +70,7 @@ class Desk:
         verdicts = self._debate_all(forecasts, targets, screenings, store, macro_info)
         flips = self._flips(forecasts, verdicts)
         cards = {cid: company_card(v, self.ds.sector_of(cid), store, level="detailed",
+                                   name=self.ds.name_of(cid),
                                    drivers=_drivers(forecasts, cid), flip=flips.get(cid))
                  for cid, v in verdicts.items()}
         f = _apply_verdicts(forecasts, verdicts)
@@ -132,6 +135,7 @@ def _apply_verdicts(forecasts: pd.DataFrame, verdicts: dict[str, Verdict]) -> pd
 def card_for(res: DeskResult, ds: Dataset, cid: str, lang: str = "en", level: str = "simple") -> str:
     """Re-render one company's card in another language or reading level (no re-run needed)."""
     return company_card(res.verdicts[cid], ds.sector_of(cid), res.store, lang=lang, level=level,
+                        name=ds.name_of(cid),
                         drivers=_drivers(res.forecasts, cid), flip=res.flips.get(cid))
 
 

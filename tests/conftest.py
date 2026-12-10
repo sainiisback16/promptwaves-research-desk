@@ -7,8 +7,11 @@ No test touches the network: the LLM runs offline or through `FakeProvider`.
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
+
+os.environ.setdefault("DESK_DATA", "mock")  # tests use the synthetic dataset unless they say otherwise
 
 import pytest
 

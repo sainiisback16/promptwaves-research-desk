@@ -187,8 +187,8 @@ def fmt_inr(amount: float) -> str:
 UI: dict[str, dict[str, str]] = {
     "title": {"en": "Signal in the Noise: an AI research desk you can check",
               "hi": "शोर में संकेत: एक AI रिसर्च डेस्क जिसे आप जाँच सकते हैं"},
-    "caption": {"en": "Dataset `{name}` · as of {date} · {n} anonymised companies · AI model: {llm}",
-                "hi": "डेटासेट `{name}` · {date} तक · {n} गुमनाम कंपनियाँ · AI मॉडल: {llm}"},
+    "caption": {"en": "Dataset `{name}` · prices up to {date} · {n} companies · AI model: {llm}",
+                "hi": "डेटासेट `{name}` · {date} तक की कीमतें · {n} कंपनियाँ · AI मॉडल: {llm}"},
     "settings": {"en": "Display settings", "hi": "दिखावट की सेटिंग"},
     "language": {"en": "Language / भाषा", "hi": "भाषा / Language"},
     "level": {"en": "Reading level", "hi": "पढ़ने का स्तर"},

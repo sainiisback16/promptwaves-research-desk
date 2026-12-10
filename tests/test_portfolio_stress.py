@@ -86,3 +86,12 @@ def test_core_satellite_keeps_limits_and_never_sits_idle_without_an_edge():
     assert abs(port["weight"].sum() - (1 - C.MIN_CASH)) < 1e-3
     lagging = flat.assign(p_final=[0.40] + [0.5] * 11)
     assert "S00" not in set(P.build_core_satellite(lagging, ds)["company_id"])
+
+
+def test_drawdown_multiplier_scales_exposure_down_as_the_portfolio_falls():
+    from desk.risk.portfolio import drawdown_multiplier
+    assert drawdown_multiplier([]) == 1.0
+    assert drawdown_multiplier([1.05, 1.10]) == 1.0                       # at a new high
+    assert abs(drawdown_multiplier([1.0, 0.95], limit=0.15) - (1 - 0.05 / 0.15)) < 1e-9
+    assert drawdown_multiplier([1.0, 0.80], limit=0.15) == 0.0             # beyond the limit: all cash
+    assert drawdown_multiplier([2.0] + [1.0] * 13, limit=0.15, lookback=13) == 1.0  # old peak forgotten

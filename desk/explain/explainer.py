@@ -96,16 +96,19 @@ def _cited_ids(v: Verdict, limit: int | None = None) -> list[str]:
 
 def source_line(store: EvidenceStore, fact_id: str) -> str:
     f = store.facts[fact_id]
+    doc = store.ds.doc(f.doc_id) if store.ds is not None else None
+    link = f" [link]({doc.url})" if doc is not None and doc.url else ""  # url validated by the loader
     return (f'- [{f.fact_id}] "{md_escape(f.passage)}" ({md_escape(f.source)}, {md_code(f.doc_id)}, '
-            f"{fmt_date(f.date[:10])})")
+            f"{fmt_date(f.date[:10])}){link}")
 
 
 def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en", level: str = "simple",
-                 drivers: dict[str, float] | None = None, flip: Flip | None = None) -> str:
+                 drivers: dict[str, float] | None = None, flip: Flip | None = None, name: str | None = None) -> str:
     validate_choice(lang, tuple(LANGS), "Language")
     validate_choice(level, LEVELS, "Reading level")
     limit = SIMPLE_MAX_POINTS if level == "simple" else None
-    lines = [f"### {md_escape(v.company_id)} ({md_escape(sector)}): {stance_text(v.stance, lang)}", "",
+    who = f"{md_escape(v.company_id)} · {md_escape(name)}" if name else md_escape(v.company_id)
+    lines = [f"### {who} ({md_escape(sector)}): {stance_text(v.stance, lang)}", "",
              headline(v, lang), ""]
     if lang == "en":
         lines += [f"> {headline_hi(v)}", ""]

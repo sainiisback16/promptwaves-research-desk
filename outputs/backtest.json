@@ -55,16 +55,121 @@
    }
   ]
  },
- "portfolio_policy": {},
+ "portfolio_policy": {
+  "periods": 17,
+  "walk_forward": true,
+  "portfolio": {
+   "total_return": 0.0482,
+   "sharpe": 0.31,
+   "max_drawdown": 0.0876,
+   "cvar_95": 0.0876
+  },
+  "index": {
+   "total_return": 0.0133,
+   "sharpe": 0.14,
+   "max_drawdown": 0.1342,
+   "cvar_95": 0.1045
+  },
+  "information_ratio": 0.34,
+  "avg_turnover": 0.0265,
+  "drawdown_control": false,
+  "exposure_scale": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "returns": [
+   -0.036102,
+   0.024371,
+   0.002863,
+   0.0368,
+   0.002502,
+   -0.004462,
+   -0.009979,
+   0.018283,
+   -0.087639,
+   0.071514,
+   -0.005807,
+   -0.00561,
+   0.015073,
+   0.010442,
+   -0.033279,
+   -0.032839,
+   0.094862
+  ],
+  "index_returns": [
+   -0.035177,
+   0.00058,
+   0.001282,
+   0.051471,
+   0.012563,
+   -0.009955,
+   -0.023103,
+   0.005514,
+   -0.104499,
+   0.059512,
+   -0.026053,
+   0.016923,
+   0.002075,
+   0.009297,
+   -0.03675,
+   -0.027492,
+   0.137209
+  ],
+  "dates": [
+   "2025-07-04",
+   "2025-08-01",
+   "2025-09-02",
+   "2025-09-30",
+   "2025-10-30",
+   "2025-11-28",
+   "2025-12-29",
+   "2026-01-28",
+   "2026-02-25",
+   "2026-03-27",
+   "2026-04-29",
+   "2026-05-29",
+   "2026-06-29",
+   "2026-07-27",
+   "2026-08-24",
+   "2026-09-22",
+   "2026-10-22"
+  ]
+ },
  "stress": {
-  "scenarios": {},
-  "monte_carlo": {},
+  "scenarios": {
+   "RBI surprise hike +25bp": -0.0012,
+   "RBI surprise hike +50bp": -0.0024,
+   "Market falls 10%": -0.0854,
+   "Largest sector (Auto) falls 20%": -0.0216
+  },
+  "monte_carlo": {
+   "paths": 3000,
+   "var_95": 0.0549,
+   "expected_shortfall_95": 0.0702,
+   "prob_drawdown_over_10pct": 0.0043,
+   "median_max_drawdown": 0.027
+  },
   "breach": false
  },
  "limits": {
-  "max_position": 0.0,
-  "max_sector": 0.0,
-  "cash": 1.0,
+  "max_position": 0.018,
+  "max_sector": 0.10799999999999998,
+  "cash": 0.1,
   "position_limit_ok": true,
   "sector_limit_ok": true,
   "cash_ok": true

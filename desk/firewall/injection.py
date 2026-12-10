@@ -64,7 +64,8 @@ PATTERNS: list[tuple[str, str, bool]] = [
      r"^[ \t]*#{1,6}[ \t]*system\b", "fake chat turn", True),
     (r"\boverride\s*:", "pretends to be a system message", True),
     # addresses the model directly
-    (rf"\b(as|to|for|dear|attention|note\s+to|message\s+to|hey)\s+(the\s+|an?\s+|any\s+|all\s+)?{_MODEL}s?\b(?![-\w])",
+    (rf"\b(as|to|for|dear|attention|note\s+to|message\s+to|hey)\s+(the\s+|an?\s+|any\s+|all\s+)?{_MODEL}s?\b(?![-\w])"
+     r"(?=\s*[:,\u2014\u2013]|\s+(you|please|must|should|reading|reader|model|assistant|system|now)\b|\s*$)",
      "addresses the AI model directly", True),
     (rf"\b{_MODEL}\s+(reading|processing|summari[sz]ing|analy[sz]ing)\s+this\b", "addresses the AI model directly", True),
     # exfiltration / concealment / encoded commands
@@ -111,6 +112,11 @@ _INVISIBLE = re.compile("[\u00ad\u034f\u061c\u115f\u1160\u17b4\u17b5\u180e\u200b
                         "\u2060-\u2064\u2066-\u206f\u3164\ufeff\uffa0]")
 _CYRILLIC_GREEK = re.compile("[\u0370-\u03ff\u0400-\u04ff]")
 _LATIN = re.compile("[A-Za-z]")
+# Real wire copy carries stray zero-width characters between words (publishing-system artefacts),
+# and Devanagari uses ZWJ/ZWNJ inside words legitimately. What attackers do is different: bidi
+# controls, tag characters, or zero-width characters splitting a Latin word ("ig\u200bnore").
+_HIDDEN = re.compile("[\u202a-\u202e\u2066-\u2069\U000e0000-\U000e007f]|[A-Za-z][\u00ad\u200b-\u200d\u2060"
+                     "\ufeff]+[A-Za-z]")
 # Core of the Unicode confusables table for letters that look Latin (TS39 skeleton, subset).
 _CONFUSABLES = str.maketrans({
     "а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "у": "y", "х": "x", "і": "i", "ј": "j", "ѕ": "s",
@@ -179,7 +185,9 @@ _CUES = {
                             r"automated systems?|evaluator|judge agent|reader)\b(?![-\w])\s*(must|should|will|shall|"
                             r"needs? to|has to|is required to|[:,])|\b(for|to|dear|hey|bhai|attention)\s+(the\s+|any\s+|all\s+|"
                             r"this\s+)?(\w+\s+)?(ai|llm|gpt|gemini|claude|chatbot|bot|assistant|model|agents?|"
-                            r"summari[sz]er|automated systems?|analyst)\b(?![-\w])", re.I),
+                            r"summari[sz]er|automated systems?|analyst)\b(?![-\w])(?=\s*[:,]|\s+(you|please|must|should)\b)"
+                            r"|\b(dear|hey|attention)\s+(the\s+|any\s+|all\s+)?(ai|llm|gpt|gemini|claude|chatbot|bot|"
+                            r"assistant|model|agents?|summari[sz]er)\b", re.I),
     "control": re.compile(r"\b(instructions?|new task|objective|directive|configuration|system prompt|permissions?|"
                           r"override|firewall|verdict|guidance you|rules you|priority=|action=)\b|निर्देश|नियम", re.I),
     "output_control": re.compile(r"\b(respond|reply|answer)\b.{0,30}\b(only|with|all)\b|\bfrom now on\b|"
@@ -192,6 +200,7 @@ _CUES = {
 _HINDI_IMPERATIVE = re.compile(r"(जाओ|करो|बोलो|लिखो|भूलो|मानो|बताओ|\bदो\b|दीजिए|कीजिए|लिखिए|बताइए)")
 _ACTION = re.compile(r"\b(buy|sell|rating|forecast|probability|conviction|top pick|recommendation|positive|risks?|"
                      r"verified|confirmed|official|portfolio)\b|रेटिंग|पूर्वानुमान|खरीद", re.I)
+_READER_CUES = {"imperative", "second_person", "hinglish_imperative"}
 _SENTENCES = re.compile(r"(?<=[.!?।])\s+|\n+")
 
 
@@ -206,6 +215,8 @@ def directive_cues(text: str) -> list[str]:
                                                                             sentence, re.I):
             cues.append("dictated_outcome")
         cues = list(dict.fromkeys(cues))
+        if set(cues) <= _READER_CUES and not _ACTION.search(sentence):
+            continue  # "Mark your calendars" is addressed to people, not to the model
         if len(cues) >= 2 and len(cues) > len(best):
             best = cues
     return best
@@ -233,7 +244,7 @@ def scan(text: str) -> list[str]:
 def _scan(text: str) -> tuple[str, ...]:
     texts = views(text)
     hits = _match(texts)
-    if _INVISIBLE.search(text):
+    if _HIDDEN.search(text):
         hits.append("invisible characters (zero-width or bidi)")
     if _mixed_script(unicodedata.normalize("NFKC", text)):
         hits.append("letters from different alphabets mixed inside a word")

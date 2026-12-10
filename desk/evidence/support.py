@@ -25,7 +25,21 @@ from desk.evidence.store import NEGATIVE, POSITIVE
 MIN_COVERAGE = 0.6
 ANCHORED_COVERAGE = 0.25  # a claim whose numbers all match the evidence may paraphrase more freely
 _NUM = re.compile(r"(?<![\w.])[-+]?\d[\d,]*(?:\.\d+)?")  # "A07" is an ID, not the number 7
-_CID = re.compile(r"\b[A-Z]{1,3}\d{2,3}\b")
+_CID = re.compile(r"\b[A-Z]{1,3}\d{2,3}\b")   # anonymised codes such as A12
+_KNOWN_IDS: frozenset[str] = frozenset()      # real tickers of the loaded dataset (set_company_ids)
+
+
+def set_company_ids(ids: list[str] | set[str]) -> None:
+    """Register the dataset's company IDs so claims about real tickers (RELIANCE, TCS) are checked too."""
+    global _KNOWN_IDS
+    _KNOWN_IDS = frozenset(i for i in ids if isinstance(i, str) and len(i) >= 2)
+
+
+def company_ids_in(text: str) -> set[str]:
+    found = set(_CID.findall(text))
+    if _KNOWN_IDS:
+        found |= {w for w in re.findall(r"[A-Z][A-Z0-9&\-]{1,15}", text) if w in _KNOWN_IDS}
+    return found
 _STOP = {"a", "an", "the", "of", "to", "in", "for", "and", "or", "is", "are", "was", "were", "be", "been", "it",
          "its", "on", "by", "at", "with", "from", "as", "that", "this", "these", "those", "has", "have", "had",
          "will", "would", "can", "could", "may", "might", "not", "no", "than", "then", "so", "such", "into", "over",
@@ -78,7 +92,7 @@ def check(claim: str, passages: list[str], min_coverage: float = MIN_COVERAGE) -
             return SupportResult(False, f"number {x:g} is not in the cited facts")
     if claim_nums:
         min_coverage = min(min_coverage, ANCHORED_COVERAGE)
-    for cid in set(_CID.findall(claim)) - set(_CID.findall(evidence)):
+    for cid in sorted(company_ids_in(claim) - company_ids_in(evidence)):
         return SupportResult(False, f"{cid} is not mentioned in the cited facts")
     claim_words = set(re.findall(r"[a-z]+", claim.lower()))
     ev_words = set(re.findall(r"[a-z]+", evidence.lower()))

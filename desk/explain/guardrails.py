@@ -5,8 +5,9 @@ import re
 
 DISCLAIMER = (
     "Educational research only, not investment advice. Probabilities are estimates and can be wrong; "
-    "past patterns do not guarantee future returns. All trades shown are paper trades on an anonymised "
-    "historical dataset. Do your own research and consider speaking to a SEBI-registered adviser "
+    "past patterns do not guarantee future returns. All trades shown are paper trades (no real money) "
+    "on market data from public sources, which can be delayed or wrong. Do your own research and "
+    "consider speaking to a SEBI-registered adviser "
     "before investing real money."
 )
 DISCLAIMER_HI = (
