@@ -6,6 +6,8 @@
 ![platforms](https://img.shields.io/badge/tested%20on-Linux%20%7C%20Windows%20%7C%20macOS-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
+**Live app:** https://promptwaves-research-desk-9vuuaajfgnwojf3kizvnvu.streamlit.app/
+
 **PromptWaves 2026 (jsmyn.labs) submission.** A multi-agent research desk for first-time investors that
 **forecasts with honest probabilities, cites every claim, refuses to be fooled, and runs a risk-managed
 paper portfolio**, then explains it all in plain English or Hindi, at a simple or detailed reading level.
