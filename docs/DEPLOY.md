@@ -1,7 +1,7 @@
 # Deploy: Streamlit Community Cloud (free)
 
 Measured on a clean Python 3.12 install of `requirements.txt` only: first full render in **6 s**,
-**214 MB** RAM, all six tabs load with no browser errors. Data ships in the repo (`data/mock/`), so
+**214 MB** RAM, all six tabs load with no browser errors. Data ships in the repo (`data/live/`, the NSE snapshot), so
 nothing else needs uploading.
 
 ## Steps (about 10 minutes)
