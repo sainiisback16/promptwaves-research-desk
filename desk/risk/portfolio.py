@@ -1,8 +1,15 @@
 """Paper portfolio (requirement 06). Long-only, cash allowed, hard limits, no real trades.
 
+"rule" (satellite only):
 weight_i  proportional to  (p_i - 0.5) / vol_i       bigger edge, calmer stock -> bigger weight
 then:  cap each position at MAX_POSITION, each sector at MAX_SECTOR, keep >= MIN_CASH.
 Excess from caps stays in cash (conservative by design).
+
+"core_satellite" (default): the rule's high-conviction picks (satellite), and whatever budget they
+leave is spread equally (1/N) over every stock the desk does not expect to lag (core). With no
+edge anywhere this is a diversified 1/N basket, not all cash. 1/N is hard to beat out of sample
+(DeMiguel, Garlappi & Uppal 2009); on the live NSE walk-forward it beat cash, the rule alone, a
+Ledoit-Wolf minimum-variance core and the NIFTY 50 (BENCHMARKS.md).
 """
 from __future__ import annotations
 
@@ -45,11 +52,35 @@ def build(forecasts: pd.DataFrame, ds: Dataset, prob_col: str = "p_final",
     return out.reset_index()
 
 
+def build_core_satellite(forecasts: pd.DataFrame, ds: Dataset, prob_col: str = "p_final",
+                         at: pd.Timestamp | None = None) -> pd.DataFrame:
+    sat = build(forecasts, ds, prob_col=prob_col, at=at).set_index("company_id")["weight"] if len(forecasts) else None
+    f = forecasts.set_index("company_id")
+    w = pd.Series(0.0, index=f.index)
+    if sat is not None and len(sat):
+        w[sat.index] = sat
+    core = f.index[f[prob_col] > 1 - C.MIN_PROB_TO_HOLD]          # not expected to lag
+    left = (1 - C.MIN_CASH) - w.sum()
+    if len(core) and left > 0:
+        w[core] += left / len(core)
+    w = w.clip(upper=C.MAX_POSITION)
+    sectors = f["sector"]
+    for sector, total in w.groupby(sectors).sum().items():
+        if total > C.MAX_SECTOR:
+            w[sectors == sector] *= C.MAX_SECTOR / total
+    vol = daily_vol(ds, at).reindex(f.index)
+    out = pd.DataFrame({"sector": sectors, "weight": w.round(4), "p": f[prob_col], "daily_vol": vol.round(4)})
+    out = out[out["weight"] > 0].sort_values("weight", ascending=False)
+    return out.reset_index()
+
+
 def sizer_for(method: str | None = None):
     """The sizing function for `method` (default config.PORTFOLIO_METHOD)."""
     method = method or C.PORTFOLIO_METHOD
     if method == "rule":
         return build
+    if method == "core_satellite":
+        return build_core_satellite
     from functools import partial
 
     from desk.risk.optimize import build_optimised

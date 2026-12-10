@@ -46,8 +46,12 @@ MAX_DRAWDOWN_LIMIT = 0.15
 # Sizing: "rule" (edge / vol, then caps) | "min_var_lw" | "min_cvar" (desk/risk/optimize.py).
 # Walk-forward on five mock seeds the Ledoit-Wolf minimum-variance version had a slightly higher
 # Sharpe (0.40 vs 0.36) but the gain was not significant (paired t = 0.5) and CVaR-optimised was
-# worse, echoing DeMiguel, Garlappi & Uppal (2009). The simple rule stays.
-PORTFOLIO_METHOD = "rule"  # if a stress scenario breaches this, scale exposure down
+# worse, echoing DeMiguel, Garlappi & Uppal (2009).
+# On live NSE data (2024-2026) no stock clears the 53% bar out of sample, so the rule alone sat in
+# cash. "core_satellite" keeps the rule's picks and spreads the rest 1/N: walk-forward on live data
+# +4.8%, Sharpe 0.31, max drawdown 8.8% vs NIFTY 50 +1.3%, 0.14, 13.4%; a Ledoit-Wolf
+# minimum-variance core lost 8.2%. Information ratio was also higher on all five mock seeds.
+PORTFOLIO_METHOD = "core_satellite"  # if a stress scenario breaches this, scale exposure down
 
 # ---- Firewall --------------------------------------------------------------
 TRUSTED_SOURCE_TYPES = {"exchange_filing", "regulator", "company_release", "wire"}

@@ -64,3 +64,25 @@ def test_mock_portfolio_limits_and_policy(result, desk):
     assert (first == 0.5).all()  # no past forecasts yet -> fully shrunk -> no position
     ins = P.backtest_policy(desk.engine, in_sample=True)
     assert ins["periods"] == len(desk.engine.backtest_dates()) and not ins["walk_forward"]
+
+
+def test_core_satellite_keeps_limits_and_never_sits_idle_without_an_edge():
+    import pandas as pd
+
+    from desk import config as C
+    from desk.risk import portfolio as P
+    ids = [f"S{i:02d}" for i in range(12)]
+    sectors = ["A", "B", "C", "D"] * 3
+    flat = pd.DataFrame({"company_id": ids, "sector": sectors, "p_final": [0.5] * 12})
+
+    class DS:  # only what daily_vol needs
+        pass
+    ds = DS()
+    ds.close = pd.DataFrame(100.0 + pd.DataFrame(range(80)).to_numpy().repeat(12, axis=1) * 0.1, columns=ids)
+    ds.memo = lambda key, fn: fn()
+    port = P.build_core_satellite(flat, ds)
+    lim = P.check_limits(port)
+    assert len(port) == 12 and lim["position_limit_ok"] and lim["sector_limit_ok"] and lim["cash_ok"]
+    assert abs(port["weight"].sum() - (1 - C.MIN_CASH)) < 1e-3
+    lagging = flat.assign(p_final=[0.40] + [0.5] * 11)
+    assert "S00" not in set(P.build_core_satellite(lagging, ds)["company_id"])

@@ -1,0 +1,51 @@
+company_id,sector,name,symbol
+ADANIENT,Industrials,Adani Enterprises,ADANIENT
+ADANIPORTS,Industrials,Adani Ports & SEZ,ADANIPORTS
+APOLLOHOSP,Healthcare,Apollo Hospitals,APOLLOHOSP
+ASIANPAINT,Consumer,Asian Paints,ASIANPAINT
+AXISBANK,Banking,Axis Bank,AXISBANK
+BAJAJ-AUTO,Auto,Bajaj Auto,BAJAJ-AUTO
+BAJFINANCE,Financials,Bajaj Finance,BAJFINANCE
+BAJAJFINSV,Financials,Bajaj Finserv,BAJAJFINSV
+BEL,Industrials,Bharat Electronics,BEL
+BHARTIARTL,Telecom,Bharti Airtel,BHARTIARTL
+CIPLA,Healthcare,Cipla,CIPLA
+COALINDIA,Energy,Coal India,COALINDIA
+DRREDDY,Healthcare,Dr. Reddy's Laboratories,DRREDDY
+EICHERMOT,Auto,Eicher Motors,EICHERMOT
+ETERNAL,Consumer,Eternal (Zomato),ETERNAL
+GRASIM,Materials,Grasim Industries,GRASIM
+HCLTECH,IT,HCL Technologies,HCLTECH
+HDFCBANK,Banking,HDFC Bank,HDFCBANK
+HDFCLIFE,Financials,HDFC Life Insurance,HDFCLIFE
+HEROMOTOCO,Auto,Hero MotoCorp,HEROMOTOCO
+HINDALCO,Materials,Hindalco Industries,HINDALCO
+HINDUNILVR,FMCG,Hindustan Unilever,HINDUNILVR
+ICICIBANK,Banking,ICICI Bank,ICICIBANK
+INDUSINDBK,Banking,IndusInd Bank,INDUSINDBK
+INFY,IT,Infosys,INFY
+ITC,FMCG,ITC,ITC
+JIOFIN,Financials,Jio Financial Services,JIOFIN
+JSWSTEEL,Materials,JSW Steel,JSWSTEEL
+KOTAKBANK,Banking,Kotak Mahindra Bank,KOTAKBANK
+LT,Industrials,Larsen & Toubro,LT
+M-M,Auto,Mahindra & Mahindra,M&M
+MARUTI,Auto,Maruti Suzuki,MARUTI
+NESTLEIND,FMCG,Nestle India,NESTLEIND
+NTPC,Energy,NTPC,NTPC
+ONGC,Energy,Oil & Natural Gas Corp,ONGC
+POWERGRID,Energy,Power Grid Corp,POWERGRID
+RELIANCE,Energy,Reliance Industries,RELIANCE
+SBILIFE,Financials,SBI Life Insurance,SBILIFE
+SHRIRAMFIN,Financials,Shriram Finance,SHRIRAMFIN
+SBIN,Banking,State Bank of India,SBIN
+SUNPHARMA,Healthcare,Sun Pharmaceutical,SUNPHARMA
+TATACONSUM,FMCG,Tata Consumer Products,TATACONSUM
+TMPV,Auto,Tata Motors Passenger Vehicles,TMPV
+TATASTEEL,Materials,Tata Steel,TATASTEEL
+TCS,IT,Tata Consultancy Services,TCS
+TECHM,IT,Tech Mahindra,TECHM
+TITAN,Consumer,Titan Company,TITAN
+TRENT,Consumer,Trent,TRENT
+ULTRACEMCO,Materials,UltraTech Cement,ULTRACEMCO
+WIPRO,IT,Wipro,WIPRO

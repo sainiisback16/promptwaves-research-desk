@@ -1,0 +1,15 @@
+{
+ "fetched_at_utc": "2026-12-10 10:01",
+ "first_day": "2024-01-01",
+ "last_day": "2026-12-10",
+ "companies": 50,
+ "dropped": [],
+ "trading_days": 726,
+ "earnings_rows": 587,
+ "news_items": 571,
+ "rbi_decisions": 16,
+ "sources": {
+  "prices_news_earnings": "Yahoo Finance via yfinance",
+  "rbi": "RBI MPC statements"
+ }
+}

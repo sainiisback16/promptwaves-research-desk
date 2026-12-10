@@ -46,5 +46,6 @@ def test_optimiser_falls_back_to_rule_without_enough_names(result, ds):
 
 
 def test_sizer_for_defaults_to_config():
-    assert P.sizer_for() is P.build and C.PORTFOLIO_METHOD == "rule"
+    assert P.sizer_for() is P.build_core_satellite and C.PORTFOLIO_METHOD == "core_satellite"
+    assert P.sizer_for("rule") is P.build
     assert P.sizer_for("min_cvar").keywords == {"risk": "min_cvar"}

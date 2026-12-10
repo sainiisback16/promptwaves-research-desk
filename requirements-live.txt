@@ -1,0 +1,2 @@
+# Only for refreshing the live snapshot (scripts/fetch_live.py); the app and tests do not need it.
+yfinance==1.8.0

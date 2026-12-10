@@ -13,7 +13,7 @@ from desk.quant.model import QuantEngine
 from desk.risk import metrics as M
 from desk.risk import portfolio as P
 
-N_TRIALS = 3  # sizing variants tried in this project: rule, min_var_lw, min_cvar (update if more are tried)
+N_TRIALS = 5  # sizing variants tried: rule, min_var_lw, min_cvar, core min-variance, core_satellite
 
 
 def evaluate(seeds=data.SEEDS, builder=None, engines: dict | None = None) -> dict:
@@ -37,7 +37,7 @@ def evaluate(seeds=data.SEEDS, builder=None, engines: dict | None = None) -> dic
     return {"pooled": out, "per_seed": per_seed}
 
 
-def compare_methods(methods=("rule", "min_var_lw", "min_cvar"), seeds=data.SEEDS) -> dict:
+def compare_methods(methods=("rule", "core_satellite", "min_var_lw", "min_cvar"), seeds=data.SEEDS) -> dict:
     engines = {}
     for s in seeds:
         engines[s] = QuantEngine(data.visible(s))
