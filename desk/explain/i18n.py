@@ -36,6 +36,8 @@ STRINGS: dict[str, dict[str, str]] = {
         "hi": "**हाल की पुष्ट ख़बरों** ने हमारा अनुमान {adj} प्रतिशत अंक बदला (केवल क्वांट मॉडल: {pq})।",
     },
     "ignored": {"en": "What we ignored, and why", "hi": "हमने क्या नज़रअंदाज़ किया, और क्यों"},
+    "ignored_more": {"en": "...and {n} more. All of them are listed in the Manipulation firewall tab.",
+                     "hi": "...और {n} और। सभी 'हेरफेर फ़ायरवॉल' टैब में दिए गए हैं।"},
     "sources": {"en": "Sources", "hi": "स्रोत"},
     "quote_note": {
         "en": "",

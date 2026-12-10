@@ -102,6 +102,14 @@ def source_line(store: EvidenceStore, fact_id: str) -> str:
             f"{fmt_date(f.date[:10])}){link}")
 
 
+IGNORED_SHOWN = {"simple": 3, "detailed": 10}
+
+
+def _short(text: str, n: int = 70) -> str:
+    text = " ".join(text.split())
+    return text if len(text) <= n else text[: n - 1].rsplit(" ", 1)[0] + "\u2026"
+
+
 def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en", level: str = "simple",
                  drivers: dict[str, float] | None = None, flip: Flip | None = None, name: str | None = None) -> str:
     validate_choice(lang, tuple(LANGS), "Language")
@@ -125,11 +133,21 @@ def company_card(v: Verdict, sector: str, store: EvidenceStore, lang: str = "en"
                   + " ".join(f"[{i}]" for i in v.adjustment_facts), ""]
     if v.ignored:
         lines.append(f"**{t('ignored', lang)}**")
-        for item in v.ignored:
+        # Most serious first (blocked, then rejected, then unconfirmed); a short list for beginners.
+        order = {"quarantined": 0, "rejected": 1, "unverified": 2}
+        items = sorted(v.ignored, key=lambda i: order.get(i["verdict"], 3))
+        cap = IGNORED_SHOWN[level]
+        for item in items[:cap]:
             verdict = t(item["verdict"], lang) if item["verdict"] in ("rejected", "quarantined", "unverified") \
                 else md_escape(item["verdict"])
             reason = md_escape(item["reasons"][0]) if item["reasons"] else ""
-            lines.append(f"- {md_code(item['doc_id'])}: {verdict}: {reason}")
+            doc = store.ds.doc(item["doc_id"]) if store.ds is not None else None
+            # Never echo a blocked document's words: they may carry the injected instructions.
+            title = f" \u201c{md_escape(_short(doc.title))}\u201d" \
+                if doc is not None and doc.title and item["verdict"] != "quarantined" else ""
+            lines.append(f"- {md_code(item['doc_id'])}{title}: {verdict}: {reason}")
+        if len(items) > cap:
+            lines.append(t("ignored_more", lang, n=len(items) - cap))
         lines.append("")
     cited = _cited_ids(v, limit)
     if cited:

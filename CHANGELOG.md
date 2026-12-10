@@ -13,6 +13,10 @@
 - Firewall: fewer false alarms on real news (live items quarantined 25 → 2 of 587) with unchanged attack
   metrics. New benchmark metric `redteam.real_news_false_alarm_rate` and a guard test.
 - Optional Grossman–Zhou drawdown control, tested and left off (it lowered live Sharpe).
+- Interest-rate news tagged to a company ("RBI raised the repo rate") no longer counts as good or bad company
+  news: "raised" read as positive and moved HDFC Bank +2 points, double counting the macro signal.
+- "What we ignored" shows the most serious items first, with headlines: 3 in Simple, 10 in Detailed, then a
+  count (live cards had up to 25). A blocked document's words are never echoed.
 - Wording: the "never de-anonymise" rule is replaced by "name and link every source"; the disclaimer says
   public data can be delayed or wrong. App presets are picked from the loaded dataset.
 

@@ -35,10 +35,10 @@ Calibration (forecast bucket vs what actually happened):
 
 | Company | Sector | Quant p | News adj. | Final p | View |
 |---|---|---|---|---|---|
-| HDFCBANK | Banking | 0.500 | +0.02 | 0.520 | no clear edge |
-| LT | Industrials | 0.500 | +0.02 | 0.520 | no clear edge |
+| ADANIENT | Industrials | 0.500 | +0.00 | 0.500 | no clear edge |
 | ADANIPORTS | Industrials | 0.500 | +0.00 | 0.500 | no clear edge |
 | APOLLOHOSP | Healthcare | 0.500 | +0.00 | 0.500 | no clear edge |
+| ASIANPAINT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
 | AXISBANK | Banking | 0.500 | +0.00 | 0.500 | no clear edge |
 | TITAN | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
 | TRENT | Consumer | 0.500 | +0.00 | 0.500 | no clear edge |
@@ -48,7 +48,7 @@ Calibration (forecast bucket vs what actually happened):
 
 Full table: `outputs/forecasts.csv`. Research cards with citations: `outputs/companies.md` (Hindi: `outputs/companies_hi.md`).
 
-Citation check: 347 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
+Citation check: 346 agent claims kept, each verified against the passages it cites (numbers, company IDs, tone, wording); 0 dropped as unsupported.
 
 ## 3. Paper portfolio
 
@@ -71,7 +71,7 @@ Citation check: 347 agent claims kept, each verified against the passages it cit
 | ETERNAL | Consumer | 1.8% | 0.500 |
 | GRASIM | Materials | 1.8% | 0.500 |
 | HCLTECH | IT | 1.8% | 0.500 |
-| HDFCBANK | Banking | 1.8% | 0.520 |
+| HDFCBANK | Banking | 1.8% | 0.500 |
 | HDFCLIFE | Financials | 1.8% | 0.500 |
 | HEROMOTOCO | Auto | 1.8% | 0.500 |
 | HINDALCO | Materials | 1.8% | 0.500 |
@@ -83,7 +83,7 @@ Citation check: 347 agent claims kept, each verified against the passages it cit
 | JIOFIN | Financials | 1.8% | 0.500 |
 | JSWSTEEL | Materials | 1.8% | 0.500 |
 | KOTAKBANK | Banking | 1.8% | 0.500 |
-| LT | Industrials | 1.8% | 0.520 |
+| LT | Industrials | 1.8% | 0.500 |
 | M-M | Auto | 1.8% | 0.500 |
 | MARUTI | Auto | 1.8% | 0.500 |
 | NESTLEIND | FMCG | 1.8% | 0.500 |

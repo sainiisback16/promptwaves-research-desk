@@ -93,3 +93,17 @@ def test_plain_headline_is_markup_free(result):
     for lang in ("en", "hi"):
         h = plain_headline(v, lang)
         assert "**" not in h and "%" in h
+
+
+def test_ignored_list_is_short_for_beginners_and_never_echoes_blocked_text():
+    from desk.agents.debate import Verdict
+    from desk.evidence.store import EvidenceStore
+    from desk.explain.explainer import company_card
+    ignored = [dict(doc_id=f"D{i}", verdict="unverified", reasons=["low-trust source"]) for i in range(8)]
+    ignored.append(dict(doc_id="EVIL", verdict="quarantined", reasons=["hidden instructions"]))
+    v = Verdict(company_id="A01", p_quant=0.5, p_final=0.5, adjustment=0.0, adjustment_facts=[],
+                stance="neutral", ignored=ignored)
+    simple = company_card(v, "IT", EvidenceStore(None), level="simple")
+    assert simple.index("`EVIL`") < simple.index("`D0`")          # most serious first
+    assert "`D2`" not in simple and "6 more" in simple
+    assert "`D7`" in company_card(v, "IT", EvidenceStore(None), level="detailed")

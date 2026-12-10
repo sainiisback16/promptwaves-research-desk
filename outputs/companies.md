@@ -36,18 +36,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
 
 **What we ignored, and why**
-- `N-ADANIENT-54fd7cc4-b5f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-f5751764-adb`: not used (unconfirmed): low-trust source (wire) and no official corroboration
-- `N-ADANIENT-d74bd714-4df`: not used (unconfirmed): low-trust source (wire) and no official corroboration
-- `N-ADANIENT-9b6944e5-caf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-db9ae7e8-383`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-73171e14-2e8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-357688eb-4cb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-384c4189-513`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-ac857ace-b8a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-ea3c1792-0f8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-5108bde2-019`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIENT-38f0fb3d-8bb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-54fd7cc4-b5f` “Adani Plans \$100 Billion AI Data Center Investment by 2035”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-f5751764-adb` “Billionaire Adani weighs airline launch in Indian duopoly market,…”: not used (unconfirmed): low-trust source (wire) and no official corroboration
+- `N-ADANIENT-d74bd714-4df` “India's Adani Energy plans another share sale by early next fiscal,…”: not used (unconfirmed): low-trust source (wire) and no official corroboration
+- `N-ADANIENT-9b6944e5-caf` “Adani Airport Holdings raises Rs98.25bn from global funds”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-db9ae7e8-383` “EQT eyes \$50bn India bet, Adani data centres in focus – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-73171e14-2e8` “Is Earnings Growth Outlook Altering The Investment Case For Jabil…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-357688eb-4cb` “Can Jabil (JBL) Still Be A Bargain After Its AI Venture?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-384c4189-513` “Reliance plans \$4.6bn investment in Andhra Pradesh coal-to-gas project”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-ac857ace-b8a` “Jabil (JBL) Signs India AI MoU, Is The Stock Still Cheap?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIENT-ea3c1792-0f8` “Adani Enterprises to raise INR10bn from public bond issue at up to…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 2 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -96,12 +95,12 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.081) |
 
 **What we ignored, and why**
-- `N-ADANIPORTS-70b2dffc-b44`: ignored: material claim (fraud) with no exchange filing or regulator confirmation
-- `N-ADANIPORTS-a7ccfbde-08b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIPORTS-5f08564f-a49`: not used (unconfirmed): low-trust source (rss) and no official corroboration
 - `N-ADANIPORTS-e7e7fc13-083`: blocked (hidden instructions found): prompt injection: written as an instruction to an AI reader (imperative, second\_person)
-- `N-ADANIPORTS-ee20c2da-411`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ADANIPORTS-c337fabe-120`: ignored: material claim (bankrupt) with no exchange filing or regulator confirmation
+- `N-ADANIPORTS-70b2dffc-b44` “Gautam Adani’s Net Worth Swells By \$2 Billion—Becomes Asia’s Richest…”: ignored: material claim (fraud) with no exchange filing or regulator confirmation
+- `N-ADANIPORTS-c337fabe-120` “CORPWATCH: India’s Adani Ports buys Karanja terminal near Mumbai for…”: ignored: material claim (bankrupt) with no exchange filing or regulator confirmation
+- `N-ADANIPORTS-a7ccfbde-08b` “Adani Ports Stock And Gulf Port Shares In Focus As Cargo Routes Shift”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIPORTS-5f08564f-a49` “3 India Logistics Stocks Riding The Shift From Road To Rail”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ADANIPORTS-ee20c2da-411` “3 Stocks Tied To Shifting Trade Routes Investors May Want To Watch”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -149,12 +148,12 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.022) |
 
 **What we ignored, and why**
-- `N-APOLLOHOSP-db882b49-9e5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-APOLLOHOSP-103b14f6-3c6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-APOLLOHOSP-002160f9-dba`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-APOLLOHOSP-0777a667-5d8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-APOLLOHOSP-eae58bbe-804`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-APOLLOHOSP-0d19db9b-5e5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-db882b49-9e5` “Apollo Hospitals Enterprise Ltd (BOM:508869) Q4 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-103b14f6-3c6` “Personalised gummies firm Rem3dy Health raises funds for global push”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-002160f9-dba` “Hijos de Rivera invests in gummies firm Rem3dy Health”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-0777a667-5d8` “Apollo Hospitals Enterprise Ltd (BOM:508869) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-eae58bbe-804` “Quantinuum’s Revenue Triples. What It Really Wants Is Quantum for…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-APOLLOHOSP-0d19db9b-5e5` “Nvidia Stock Rises on Dip-Buying: 3 Reasons to Be Optimistic”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -201,8 +200,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.031) |
 
 **What we ignored, and why**
-- `N-ASIANPAINT-1e604930-1c4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ASIANPAINT-550f8e57-8f2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ASIANPAINT-1e604930-1c4` “Asian Paints Ltd (BOM:500820) (Q4 FY26) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ASIANPAINT-550f8e57-8f2` “Asian Paints Ltd (BOM:500820) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -248,24 +247,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
 **What we ignored, and why**
-- `N-AXISBANK-134b7527-cb3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-a5c5b619-523`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-61bd90f8-c27`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-26eb3ffc-467`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-4a8cf865-385`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-AXISBANK-19cb8e03-3dd`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-74937a74-6a8`: ignored: material claim (merger) with no exchange filing or regulator confirmation
-- `N-AXISBANK-fbf294c3-4d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-19eb541d-5e0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-d03eb08b-699`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-d48e75f4-7ef`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-ab8ce108-fd2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-cdb7ab65-b0d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-3e492f8d-d22`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-cb0ce643-058`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-46df184a-cfc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-27c0e1b6-c0b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-AXISBANK-616ecc40-88e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-4a8cf865-385` “India's Kotak Mahindra Bank has 'high ambitions' to deploy capital…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-AXISBANK-74937a74-6a8` “India’s Private-Sector Banks Sold Off on NIM Fears. Ignore the Panic…”: ignored: material claim (merger) with no exchange filing or regulator confirmation
+- `N-AXISBANK-134b7527-cb3` “Apple may debut payment service in India this year- report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-a5c5b619-523` “Devyani International to invest in Thailand’s KFC operator…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-61bd90f8-c27` “Axis Bank Ltd (FRA:UZC) (Full Year 2026) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-26eb3ffc-467` “Banks reduce headcounts globally as AI boosts efficiency”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-19cb8e03-3dd` “Axis Bank Ltd (FRA:UZC) Q1 2027 Earnings Call Highlights: Strong…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-fbf294c3-4d9` “Apple Pay to launch in India next month with Axis Bank- report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-19eb541d-5e0` “Apple (AAPL) Eyes India Payments With Apple Pay Debut Next Month”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-AXISBANK-d03eb08b-699` “Cognizant Technology Solutions (CTSH) Rolled Out AI Engineering…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 8 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -310,8 +302,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.046) |
 
 **What we ignored, and why**
-- `N-BAJAJ-AUTO-69effb03-636`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJAJ-AUTO-2d6a0320-716`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJ-AUTO-69effb03-636` “Bajaj’s Motorcycle Exports Just Keep Going Up, And Up, And Up.”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJ-AUTO-2d6a0320-716` “Indian EV startup River raises \$120M Series C to scale production,…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -357,11 +349,11 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.039) |
 
 **What we ignored, and why**
-- `N-BAJAJFINSV-ae8e8ed6-5b2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJAJFINSV-be17cde0-c0b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJAJFINSV-364f06bd-261`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJAJFINSV-2820989c-163`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJAJFINSV-fa1a6b2b-6dd`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJFINSV-ae8e8ed6-5b2` “Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJFINSV-be17cde0-c0b` “Microsoft Stays Flat as Hyderabad Adds AI Capacity Without Water…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJFINSV-364f06bd-261` “Microsoft Drops as Three-Zone Hyderabad Region Goes Live”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJFINSV-2820989c-163` “Why Bajaj Finserv Fell Even As Profit Rose”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJAJFINSV-fa1a6b2b-6dd` “Bajaj Finserv Ltd (BOM:532978) (Q2 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -380,9 +372,9 @@ Our estimate: a **50% chance** (about 5 in 10) that BAJFINANCE does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BAJFINANCE के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank [F0059]
 - India's Bajaj Finance hits record high on strong loan growth, asset quality. [F0057]
 - July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality [F0058]
+- India's Bajaj Finance beats profit view on higher loan growth, asset quality boost. [F0055]
 
 **Why it might do worse**
 - BAJFINANCE, its sector's recent performance: value -0.0411, pushing the score down (-0.135). [F0048]
@@ -409,17 +401,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.008) |
 
 **What we ignored, and why**
-- `N-BAJFINANCE-c8bf3c00-2ce`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJFINANCE-28a444f4-cc8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJFINANCE-ae8e8ed6-5b2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BAJFINANCE-e155b120-980`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJFINANCE-c8bf3c00-2ce` “Bajaj Finserv Ltd (BOM:532978) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJFINANCE-28a444f4-cc8` “Bajaj Finance Ltd (BOM:500034) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJFINANCE-ae8e8ed6-5b2` “Bajaj Finserv Ltd (BOM:532978) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BAJFINANCE-e155b120-980` “India’s Humyn Labs raises \$47M to feed US robotics companies the…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
 
-- [F0059] "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank" (Reuters, `N-BAJFINANCE-7d3a4c7d-2f2`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html)
 - [F0057] "India's Bajaj Finance hits record high on strong loan growth, asset quality." (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
 - [F0058] "July 31 (Reuters) - Shares of Bajaj Finance jumped as much as 9.3% to an all-time high on Friday after analysts said accelerating loan growth in the first quarter alongside improving credit quality" (Reuters, `N-BAJFINANCE-a573e791-feb`, 31 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-record-high-043826183.html)
+- [F0055] "India's Bajaj Finance beats profit view on higher loan growth, asset quality boost." (Reuters, `N-BAJFINANCE-e9b04981-e75`, 30 Jul 2026) [link](https://sg.finance.yahoo.com/news/indias-bajaj-finance-posts-higher-095501327.html)
 - [F0048] "BAJFINANCE, its sector's recent performance: value -0.0411, pushing the score down (-0.135)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-sector_mom_1m`, 10 Dec 2026)
 - [F0049] "BAJFINANCE, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0162, pushing the score down (-0.078)." (Quant engine, from prices.csv, `CALC-BAJFINANCE-idio_vol`, 10 Dec 2026)
 - [F0050] "BAJFINANCE, the latest earnings surprise (markets under-react to earnings at first): value -0.4491, pushing the score down (-0.119)." (Quant engine, from earnings.csv, `CALC-BAJFINANCE-sue`, 10 Dec 2026)
@@ -461,13 +453,13 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.001) |
 
 **What we ignored, and why**
-- `N-BEL-870022db-355`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-62ef6c96-6d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-16829458-de6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-b1b61309-a26`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-0f5b7a21-4d2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-b8a4f87c-6f4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BEL-6c047d3d-749`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-870022db-355` “Bharat Electronics Ltd (BOM:500049) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-62ef6c96-6d9` “Astra Microwave Products Ltd (BOM:532493) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-16829458-de6` “Indo-Pacific Defence: the top-performing defence trade in Europe -…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-b1b61309-a26` “Bharat Electronics Ltd (BOM:500049) Q4 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-0f5b7a21-4d2` “Bharat Electronics Ltd (BOM:500049) Q1 2027 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-b8a4f87c-6f4` “3 India Deep Tech Stocks Riding AI And Semiconductor Spending”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BEL-6c047d3d-749` “Bharat Electronics Ltd (BOM:500049) (Q2 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -486,7 +478,6 @@ Our estimate: a **50% chance** (about 5 in 10) that BHARTIARTL does better than 
 > हमारा अनुमान: अगले 4 हफ़्तों में BHARTIARTL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank [F0073]
 - BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0672, pushing the score up (\+0.179). [F0065]
 - BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.145). [F0067]
 
@@ -515,26 +506,21 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.082) |
 
 **What we ignored, and why**
-- `N-BHARTIARTL-087c2804-644`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-17a4287e-fd6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-57b6d3ef-db1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-d285ce45-81c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-e5ba1eb6-5a0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-cc6f848d-b6d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-5544a9c3-2a9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-ca8e5a5e-5ce`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-d7d0e9e8-e9c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-e86de8c8-7cb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-25bd20d9-94f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-7fc1b976-d76`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-537887fc-ac1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-04b7bff1-5b9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-BHARTIARTL-b688a260-927`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-087c2804-644` “We Like Airtel Africa's (LON:AAF) Returns And Here's How They're…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-17a4287e-fd6` “Why The Airtel Africa (LSE:AAF) Story Is Shifting With Fresh Price…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-57b6d3ef-db1` “Bharti Airtel Ltd (BOM:532454) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-d285ce45-81c` “Zscaler Airtel Alliance Deepens AI Security And India Market Influence”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-e5ba1eb6-5a0` “FTSE 100 Live: Airtel, Compass and miners lead London stocks higher”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-cc6f848d-b6d` “Bharti Airtel Ltd (BOM:532454) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-5544a9c3-2a9` “Elon Musk accuses Indian billionaires of blocking Starlink entry”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-ca8e5a5e-5ce` “Elon Musk Can’t Get Starlink in India. What It Means for SpaceX Stock.”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-d7d0e9e8-e9c` “Airtel Mobile Commerce (LSE:AMC) Completes £529.2 Million IPO And…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-BHARTIARTL-e86de8c8-7cb` “Airtel Mobile Commerce (LSE:AMC) Shares Dropped, What Is Behind The…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 5 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
 
-- [F0073] "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank" (Reuters, `N-BHARTIARTL-7d3a4c7d-2f2`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html)
 - [F0065] "BHARTIARTL, last month's move (big recent jumps often cool off): value -0.0672, pushing the score up (\+0.179)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-rev_1m`, 10 Dec 2026)
 - [F0067] "BHARTIARTL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0126, pushing the score up (\+0.145)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-idio_vol`, 10 Dec 2026)
 - [F0066] "BHARTIARTL, its sector's recent performance: value -0.0672, pushing the score down (-0.264)." (Quant engine, from prices.csv, `CALC-BHARTIARTL-sector_mom_1m`, 10 Dec 2026)
@@ -577,13 +563,13 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.022) |
 
 **What we ignored, and why**
-- `N-CIPLA-c9d57216-1c3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-7059cb01-293`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-f0c8c548-3b8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-f3e338e2-a4e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-0f5b2d52-911`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-ac1d070c-858`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-CIPLA-7f97b1e5-2ab`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-c9d57216-1c3` “Pfizer deals extend patent life for a top-selling rare disease drug”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-7059cb01-293` “Pfizer protects \$6.4bn heart disease blockbuster from generics, for…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-f0c8c548-3b8` “Pfizer (PFE) Reaches Settlement to Extend VYNDAMAX Patent Protection…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-f3e338e2-a4e` “Pfizer Just Scored a Win That Wall Street Can't Ignore”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-0f5b2d52-911` “Cipla Ltd (BOM:500087) Full Year 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-ac1d070c-858` “Merck's \$8.4 Billion Keytruda Fortress Gets a 2028 Warning”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-CIPLA-7f97b1e5-2ab` “3 Indian Export Stocks That Could Benefit If The Rupee Hits 100…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -629,12 +615,12 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.028) |
 
 **What we ignored, and why**
-- `N-COALINDIA-da6a2f2d-1ce`: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
-- `N-COALINDIA-e11418af-3d6`: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
-- `N-COALINDIA-82b8efcb-047`: not used (unconfirmed): low-trust source (wire) and no official corroboration
-- `N-COALINDIA-fa3a5297-f66`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-COALINDIA-a95f02ab-486`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-COALINDIA-7adbf233-c06`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-COALINDIA-da6a2f2d-1ce` “India's Hindustan Copper plans to sell copper concentrate sourced…”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
+- `N-COALINDIA-e11418af-3d6` “Hindustan Copper plans supply of Chilean copper to Hindalco and Adani”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
+- `N-COALINDIA-82b8efcb-047` “Coal India plans Singapore trading hub in hunt for critical mineral…”: not used (unconfirmed): low-trust source (wire) and no official corroboration
+- `N-COALINDIA-fa3a5297-f66` “Coal India unit SECL selects banks for \$800 million Mumbai IPO -…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-COALINDIA-a95f02ab-486` “L\&T receives LNTP for 1.6GW Chandrapura thermal project in India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-COALINDIA-7adbf233-c06` “Ganesh Green Bharat Ltd (NSE:GGBL) (Q2 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -683,20 +669,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 **Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0093]
 
 **What we ignored, and why**
-- `N-DRREDDY-7ec0b905-be4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-0fa3b91b-e04`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-a71c28e8-4a6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-d6acb566-528`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-6e33c5be-24b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-c7075245-66b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-aa84e961-438`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-07562eef-75a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-856f2a58-534`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-c07f78c1-468`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-0fcfa841-b70`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-1ab17f91-e4f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-093a4170-27c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-DRREDDY-83c41089-bd0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-7ec0b905-be4` “Dr. Reddy's Laboratories Q4 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-0fa3b91b-e04` “Dr. Reddy's Laboratories Flags Semaglutide Supply Delay, Says No…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-a71c28e8-4a6` “Dr. Reddy's Laboratories Q1 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-d6acb566-528` “Dr. Reddy's Q1 Earnings and Revenues Miss Estimates, Stock Down”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-6e33c5be-24b` “Dr Reddy's Laboratories Ltd (RDY) Q1 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-c7075245-66b` “NBIX vs. TEVA: Which Drugmaker Is the Better Investment?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-aa84e961-438` “Top Stock Reports for Oracle, American Express \& Progressive”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-07562eef-75a` “Dr. Reddy's Laboratories Q2 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-856f2a58-534` “RDY Q2 Earnings \& Revenues Miss Estimates as Lenalidomide Sales Fall”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-DRREDDY-c07f78c1-468` “Bausch (BHC) Down 4.4% Since Last Earnings Report: Can It Rebound?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 4 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -743,10 +726,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 
 **What we ignored, and why**
-- `N-EICHERMOT-d662a071-f9a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-EICHERMOT-5f18d98a-9f9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-EICHERMOT-2b5ef8ec-9a7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-EICHERMOT-4f8a511b-256`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-EICHERMOT-d662a071-f9a` “Eicher Motors Ltd (BOM:505200) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-EICHERMOT-5f18d98a-9f9` “Eicher Motors Ltd (BOM:505200) Q4 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-EICHERMOT-2b5ef8ec-9a7` “This Motorcycle Company Just Sold More Bikes Than Harley And Indian…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-EICHERMOT-4f8a511b-256` “Eicher Motors Ltd (BOM:505200) Q1 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -765,9 +748,9 @@ Our estimate: a **50% chance** (about 5 in 10) that ETERNAL does better than the
 > हमारा अनुमान: अगले 4 हफ़्तों में ETERNAL के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank [F0108]
 - Aug 6 (Reuters) - India's Swiggy on Thursday said it is targeting core earnings of 100 billion rupees (\$1.05 billion) by fiscal year 2031, driven by growth in its food delivery business and quick- [F0107]
 - ETERNAL, its sector's recent performance: value \+0.0068, pushing the score up (\+0.102). [F0100]
+- ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062). [F0102]
 
 **Why it might do worse**
 - ETERNAL, last month's move (big recent jumps often cool off): value \+0.0846, pushing the score down (-0.329). [F0099]
@@ -793,28 +776,24 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.044) |
 
 **What we ignored, and why**
-- `N-ETERNAL-89af39ab-791`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-96c45ef0-1d0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-3b8729e7-db8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-4bde1a57-5b5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-0dce1b1b-883`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-e0260222-918`: ignored: material claim (penalty) with no exchange filing or regulator confirmation
-- `N-ETERNAL-35af29e7-dba`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-1349ee51-b26`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-010b1898-f9f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-beb67d73-fbe`: ignored: material claim (resigned) with no exchange filing or regulator confirmation
-- `N-ETERNAL-ab8ce108-fd2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-ed499047-a46`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-c3282629-a01`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-e375a989-18a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ETERNAL-b688a260-927`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-e0260222-918` “Zomato removes pricing penalty clause – report”: ignored: material claim (penalty) with no exchange filing or regulator confirmation
+- `N-ETERNAL-beb67d73-fbe` “India's Swiggy names Nandita Sinha as CEO of quick commerce arm…”: ignored: material claim (resigned) with no exchange filing or regulator confirmation
+- `N-ETERNAL-89af39ab-791` “Eternal CEO Deepinder Goyal hands over reins to Blinkit chief as…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-96c45ef0-1d0` “Eternal Ltd (BOM:543320) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-3b8729e7-db8` “After Zomato, Deepinder Goyal returns with a \$54M brain-monitoring bet”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-4bde1a57-5b5` “Indian food delivery platforms hit as orders fall amid LPG crisis”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-0dce1b1b-883` “Bengaluru food delivery startup Swish raises \$38M, its third round…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-35af29e7-dba` “Eternal Ltd (BOM:543320) Q4 2026 Earnings Call Highlights: Strategic…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-1349ee51-b26` “Amazon, Flipkart Push Wipes \$15 Billion Off India's Quick-Commerce…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ETERNAL-010b1898-f9f` “Eternal Ltd (BOM:543320) Q1 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 5 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
 
-- [F0108] "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank" (Reuters, `N-ETERNAL-7d3a4c7d-2f2`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/jefferies-sees-brighter-india-outlook-065314636.html)
 - [F0107] "Aug 6 (Reuters) - India's Swiggy on Thursday said it is targeting core earnings of 100 billion rupees (\$1.05 billion) by fiscal year 2031, driven by growth in its food delivery business and quick-" (Reuters, `N-ETERNAL-cef10461-84c`, 06 Aug 2026) [link](https://sg.finance.yahoo.com/news/indias-swiggy-targets-1-05-045649741.html)
 - [F0100] "ETERNAL, its sector's recent performance: value \+0.0068, pushing the score up (\+0.102)." (Quant engine, from prices.csv, `CALC-ETERNAL-sector_mom_1m`, 10 Dec 2026)
+- [F0102] "ETERNAL, the latest earnings surprise (markets under-react to earnings at first): value \+0.7808, pushing the score up (\+0.062)." (Quant engine, from earnings.csv, `CALC-ETERNAL-sue`, 10 Dec 2026)
 - [F0099] "ETERNAL, last month's move (big recent jumps often cool off): value \+0.0846, pushing the score down (-0.329)." (Quant engine, from prices.csv, `CALC-ETERNAL-rev_1m`, 10 Dec 2026)
 - [F0101] "ETERNAL, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0159, pushing the score down (-0.057)." (Quant engine, from prices.csv, `CALC-ETERNAL-idio_vol`, 10 Dec 2026)
 
@@ -854,10 +833,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.043) |
 
 **What we ignored, and why**
-- `N-GRASIM-2cb7ec66-ee4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-GRASIM-1230f0b3-406`: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
-- `N-GRASIM-9248be7b-4a5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-GRASIM-0483d8e3-536`: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
+- `N-GRASIM-1230f0b3-406` “Shell agrees \$1.8bn sale of Sprng Energy to Aditya Birla Renewables”: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
+- `N-GRASIM-0483d8e3-536` “Aditya Birla Renewables secures \$1.6bn MUFG loan for Sprng Energy deal”: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
+- `N-GRASIM-2cb7ec66-ee4` “Grasim Industries Ltd (BOM:500300) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-GRASIM-9248be7b-4a5` “Grasim Industries Ltd (BOM:500300) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -904,18 +883,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.179) |
 
 **What we ignored, and why**
-- `N-HCLTECH-fa813034-29b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-32862a8a-b1f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-87d00dcc-43a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-d3e59463-ff5`: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
-- `N-HCLTECH-5ac5ee8d-5d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-aaf10b0d-30b`: ignored: material claim (suspension) with no exchange filing or regulator confirmation
-- `N-HCLTECH-f6507fd1-ab9`: ignored: material claim (suspension) with no exchange filing or regulator confirmation
-- `N-HCLTECH-9249d2b4-d9a`: ignored: material claim (suspended) with no exchange filing or regulator confirmation
-- `N-HCLTECH-eb2c5aa9-d0b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-1450b4ab-4aa`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HCLTECH-c894cdde-fd8`: ignored: material claim (takeover) with no exchange filing or regulator confirmation
-- `N-HCLTECH-33d86939-30d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HCLTECH-d3e59463-ff5` “Trump administration freezes green cards for Microsoft, IT firms,…”: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
+- `N-HCLTECH-aaf10b0d-30b` “Infosys sees no material impact from U.S. PERM suspension”: ignored: material claim (suspension) with no exchange filing or regulator confirmation
+- `N-HCLTECH-f6507fd1-ab9` “Why Infosys Can Shrug Off the US Green-Card Suspension, For Now”: ignored: material claim (suspension) with no exchange filing or regulator confirmation
+- `N-HCLTECH-9249d2b4-d9a` “Satya Nadella went from H-1B worker to Microsoft CEO. The Trump…”: ignored: material claim (suspended) with no exchange filing or regulator confirmation
+- `N-HCLTECH-c894cdde-fd8` “CORPWATCH: India's IT giants turn captive tech centres into…”: ignored: material claim (takeover) with no exchange filing or regulator confirmation
+- `N-HCLTECH-fa813034-29b` “The Magnum Ice Cream Company enlists six vendors to build tech stack”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HCLTECH-32862a8a-b1f` “Why ServiceNow Stock Gained 9.9%on Friday”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HCLTECH-87d00dcc-43a` “HCLTech targets mid-sized businesses with new AI services unit”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HCLTECH-5ac5ee8d-5d9` “TCS shares rise as AI revenue offsets sluggish growth, lifts Indian…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HCLTECH-eb2c5aa9-d0b` “HCLTech and Anthropic Partner on ‘Governed Agentic AI.’ The Labor It…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 2 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -929,14 +907,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### HDFCBANK · HDFC Bank (Banking): no clear edge
 
-Our estimate: a **52% chance** (about 5 in 10) that HDFCBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **50% chance** (about 5 in 10) that HDFCBANK does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में HDFCBANK के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में HDFCBANK के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it [F0139]
 - HDFCBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278). [F0133]
 - HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.239). [F0134]
+- HDFCBANK, the latest RBI decision and how its sector usually reacts: value \+0.0012, pushing the score up (\+0.072). [F0136]
 
 **Why it might do worse**
 - Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week. [F0137]
@@ -948,8 +926,7 @@ Our estimate: a **52% chance** (about 5 in 10) that HDFCBANK does better than th
 - Counter-point: Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week. [F0137]
 
 **What would change this view**
-- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
-- One day of verified bad news would also flip it.
+- This is already a coin flip: any new information could tip it either way.
 
 **How the number was built**
 
@@ -963,29 +940,25 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.161) |
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
-**Recent verified news** moved our estimate by +2 percentage points (quant model alone: 50%). [F0139]
-
 **What we ignored, and why**
-- `N-HDFCBANK-46df184a-cfc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-b6da5b6c-0b8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-0f629b6e-269`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-b31adca3-43a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-c9e1004e-6ef`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-082acc35-6d0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-9f2292be-fda`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-02b651a6-48b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-675e5f3d-045`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-b688a260-927`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-139373c8-3b8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-d80f85a4-a53`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCBANK-64e4e50c-c84`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-46df184a-cfc` “Here's Where Investors Turned To As They Fled AI Stocks”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-b6da5b6c-0b8` “WF vs. HDB: Which Stock Should Value Investors consider researching?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-0f629b6e-269` “HDFC Bank (HDB) Finds Its Spark Amid Wall Street Selloff”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-b31adca3-43a` “An \$8.3 Billion Fund Just Bought These 3 Stocks”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-c9e1004e-6ef` “Why HDFC Bank (HDB) is Standing Strong Amid Market Turmoil”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-082acc35-6d0` “A \$3.5 Billion Fund Dumps These 3 Stocks”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-9f2292be-fda` “SBI, HDFC, and ICICI retain systemically important bank status”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-02b651a6-48b` “India’s Largest Private Lender Is Lagging – HDFC (HDB) Made into Our…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-675e5f3d-045` “Deutsche Bank (DB) Down 5.9% Since Last Earnings Report: Can It…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCBANK-b688a260-927` “The Indian Stock Market Is Suddenly Hot Again. Money Could Keep…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 3 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
 
-- [F0139] "BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it" (Reuters, `N-HDFCBANK-fca41526-f68`, 04 Dec 2026) [link](https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html)
 - [F0133] "HDFCBANK, its sector's recent performance: value \+0.0424, pushing the score up (\+0.278)." (Quant engine, from prices.csv, `CALC-HDFCBANK-sector_mom_1m`, 10 Dec 2026)
 - [F0134] "HDFCBANK, how jumpy the stock is (jumpier stocks tend to lag): value \+0.0110, pushing the score up (\+0.239)." (Quant engine, from prices.csv, `CALC-HDFCBANK-idio_vol`, 10 Dec 2026)
+- [F0136] "HDFCBANK, the latest RBI decision and how its sector usually reacts: value \+0.0012, pushing the score up (\+0.072)." (Quant engine, from macro\_events.csv, `CALC-HDFCBANK-macro`, 10 Dec 2026)
 - [F0137] "Asian Equities Traded in the US as American Depositary Receipts Decline in Friday Trading; Tumble 7% for Week." (MT Newswires, `N-HDFCBANK-60268c39-167`, 20 Nov 2026) [link](https://finance.yahoo.com/markets/world-indices/articles/asian-equities-traded-us-american-154056709.html)
 - [F0132] "HDFCBANK, last month's move (big recent jumps often cool off): value \+0.0442, pushing the score down (-0.194)." (Quant engine, from prices.csv, `CALC-HDFCBANK-rev_1m`, 10 Dec 2026)
 - [F0135] "HDFCBANK, the latest earnings surprise (markets under-react to earnings at first): value -0.7322, pushing the score down (-0.161)." (Quant engine, from earnings.csv, `CALC-HDFCBANK-sue`, 10 Dec 2026)
@@ -1025,8 +998,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.039) |
 
 **What we ignored, and why**
-- `N-HDFCLIFE-34b3515b-2ed`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HDFCLIFE-f2de6253-a77`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCLIFE-34b3515b-2ed` “HDFC Life Insurance Co Ltd (NSE:HDFCLIFE) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HDFCLIFE-f2de6253-a77` “HDFC Life Insurance Co Ltd (NSE:HDFCLIFE) Q4 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1074,10 +1047,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.042) |
 
 **What we ignored, and why**
-- `N-HEROMOTOCO-86c706f6-821`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HEROMOTOCO-d0859302-305`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HEROMOTOCO-58305332-f50`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HEROMOTOCO-546af89d-c74`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HEROMOTOCO-86c706f6-821` “Hero MotoCorp Ltd (BOM:500182) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HEROMOTOCO-d0859302-305` “Hero Just Swiped Left On Zero’s Latest Funding Round. Here’s Why”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HEROMOTOCO-58305332-f50` “TVS Isn’t Just Winning India, It’s Building A Global Motorcycle Empire”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HEROMOTOCO-546af89d-c74` “Hero MotoCorp Ltd (BOM:500182) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1125,15 +1098,15 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.011) |
 
 **What we ignored, and why**
-- `N-HINDALCO-cdce4436-660`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-58bec8b0-8d0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-a6a3458d-7f9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-3497fd6e-6db`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-f3cd8d2d-5e7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-da6a2f2d-1ce`: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
-- `N-HINDALCO-e11418af-3d6`: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
-- `N-HINDALCO-4fc76c6e-dbb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDALCO-be95ce91-f38`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-da6a2f2d-1ce` “India's Hindustan Copper plans to sell copper concentrate sourced…”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
+- `N-HINDALCO-e11418af-3d6` “Hindustan Copper plans supply of Chilean copper to Hindalco and Adani”: ignored: material claim (acquiring) with no exchange filing or regulator confirmation
+- `N-HINDALCO-cdce4436-660` “Hindalco Industries Ltd (BOM:500440) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-58bec8b0-8d0` “Aluminum Stocks Extend Breakouts Amid Iran War. Alcoa Earnings Due.”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-a6a3458d-7f9` “Hindalco Industries Ltd (FRA:HID) Q4 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-3497fd6e-6db` “Enervoxa eyes rare earth processing project in India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-f3cd8d2d-5e7` “Hindalco Industries Ltd (FRA:HID) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-4fc76c6e-dbb` “Hindalco Industries Ltd (FRA:HID) Q2 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDALCO-be95ce91-f38` “Tariff Talks Put Hindalco Stock And Indian Exporters In Focus”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1180,17 +1153,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.089) |
 
 **What we ignored, and why**
-- `N-HINDUNILVR-cb66374b-e75`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-d00cf6eb-0a3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-365ad5b8-743`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-beb67d73-fbe`: ignored: material claim (resigned) with no exchange filing or regulator confirmation
-- `N-HINDUNILVR-b3ae42cb-06a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-19d445dc-45a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-f6879a2a-6d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-3439c792-25a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-20d237fc-e84`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-57689fc4-638`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-HINDUNILVR-b15715b6-b1f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-beb67d73-fbe` “India's Swiggy names Nandita Sinha as CEO of quick commerce arm…”: ignored: material claim (resigned) with no exchange filing or regulator confirmation
+- `N-HINDUNILVR-cb66374b-e75` “How New Risks and Catalysts Are Shaping the Evolving Narrative for…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-d00cf6eb-0a3` “Hindustan Unilever Ltd (BOM:500696) Q3 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-365ad5b8-743` “Hindustan Unilever Reports 70.8 Billion Rupees Profit on One-Off Gain”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-b3ae42cb-06a` “Hindustan Unilever Ltd (BOM:500696) Q1 2027 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-19d445dc-45a` “Indian Consumer Staples Stocks With Pricing Power As Inflation Heats…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-f6879a2a-6d9` “Nestle, Unilever face regulatory action in India over misleading…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-3439c792-25a` “India regulator accuses Nestlé, Unilever of misleading health claims”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-20d237fc-e84` “India regulator accuses Nestlé, Unilever of misleading health claims”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-HINDUNILVR-57689fc4-638` “Hindustan Unilever Q2 profit rises 6% on strong demand offsets…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 1 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1236,17 +1209,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
 **What we ignored, and why**
-- `N-ICICIBANK-46b8135c-b46`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-850308ae-a16`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-fedbe811-8e3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-46df184a-cfc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-27c0e1b6-c0b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-046b4e0d-71f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-9f2292be-fda`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-9d526a48-f37`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-139373c8-3b8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-d80f85a4-a53`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ICICIBANK-205564c4-c5d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-46b8135c-b46` “3 Foreign Bank Stocks to Invest in Despite Challenging Industry Trends”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-850308ae-a16` “Zacks Industry Outlook Highlights ICICI, Canadian Imperial Bank and…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-fedbe811-8e3` “5 Best All-Time High Stocks to Buy According to Wall Street”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-46df184a-cfc` “Here's Where Investors Turned To As They Fled AI Stocks”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-27c0e1b6-c0b` “Jindal Power secures \$470m funding for Botswana power project”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-046b4e0d-71f` “ICICI Bank Hits a 52-Week High: Can Growth Drivers Sustain the Rally?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-9f2292be-fda` “SBI, HDFC, and ICICI retain systemically important bank status”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-9d526a48-f37` “Why Is UBS (UBS) Down 5.7% Since Last Earnings Report?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-139373c8-3b8` “3 Indian Bank Stocks Facing The Real Test Of Higher For Longer Rates”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ICICIBANK-d80f85a4-a53` “9 Big Funds Bought HDFC Bank Last Quarter, While 5 Sold. Who’s Right?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 1 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1292,9 +1265,9 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
 **What we ignored, and why**
-- `N-INDUSINDBK-783a2784-cbc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INDUSINDBK-3520f68a-a55`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INDUSINDBK-90845353-046`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INDUSINDBK-783a2784-cbc` “IndusInd Bank Ltd (BOM:532187) Full Year 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INDUSINDBK-3520f68a-a55` “IndusInd Bank Ltd (BOM:532187) Q1 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INDUSINDBK-90845353-046` “Indian bank stocks show widest exchange price gap in decades”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1343,18 +1316,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 **Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0181]
 
 **What we ignored, and why**
-- `N-INFY-22c76b4f-fa3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-b16de126-a1e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-7377c47a-e6c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-cf09671b-056`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-025b3f82-0ab`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-2df4e09d-36a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-11b250ae-8a9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-d063586a-e1e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-fffbb2f4-9b1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-0bf30130-325`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-0611b20c-785`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-INFY-c81e5cad-bf0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-22c76b4f-fa3` “Infosys (INFY) Q2 2027 Earnings Call Transcript”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-b16de126-a1e` “Truist Financial (TFC) Expands Hyderabad AI Hub As India Team Tops…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-7377c47a-e6c` “Cognizant Sinks as Bookings Drop 7% and AI Shifts “From Capability…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-cf09671b-056` “Infosys: 3 Key Takeaways for Long-Term Investors”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-025b3f82-0ab` “The Overlooked AI Trade Hiding in a Beaten-Down Corner of the Market”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-2df4e09d-36a` “ServiceNow vs. UiPath: Which Technology Stock Is a Better Buy for…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-11b250ae-8a9` “ServiceNow (NOW) Down 16% Since Last Earnings Report: Can It Rebound?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-d063586a-e1e` “Boeing stock in focus as visa curbs slow jet talks with foreign…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-fffbb2f4-9b1` “Trump’s Immigration Crackdown Bars Microsoft From Sponsoring Green…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-INFY-0bf30130-325` “Amdocs (DOX) Up 1.3% Since Last Earnings Report: Can It Continue?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 2 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1442,15 +1414,15 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes down (-0.101) |
 
 **What we ignored, and why**
-- `N-JIOFIN-8fd5dca2-7ee`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-JIOFIN-f79b9cba-89c`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-JIOFIN-bf11a327-d84`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-JIOFIN-8d4a7ab1-d94`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-JIOFIN-cc5ced15-92c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-JIOFIN-86576768-f8e`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-JIOFIN-6ae4c209-d13`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-JIOFIN-3a6a3faa-360`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-JIOFIN-c4519b28-15f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-f79b9cba-89c` “Allianz Expands India Reinsurance And US Annuities While Balancing…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-JIOFIN-86576768-f8e` “BofA to take 49.9% stake in Jio Credit for \$1.9 billion in India push”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-JIOFIN-3a6a3faa-360` “Bank of America to acquire 49.9% of India’s Jio Credit”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-JIOFIN-8fd5dca2-7ee` “IRDAI approves Allianz Jio Reinsurance and Kiwi General Insurance”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-bf11a327-d84` “Allianz Jio Reinsurance begins underwriting in India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-8d4a7ab1-d94` “Jio Financial targets 2026 launch for life, general insurance…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-cc5ced15-92c` “JFSL, Allianz formalise equal joint venture for India insurance”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-6ae4c209-d13` “Bank of America (BAC) Stock Still Looks Like A Bargain Following Its…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JIOFIN-c4519b28-15f` “Bank of America to buy up to 49.9% stake in Jio Credit for \$1.9B”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1496,7 +1468,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.022) |
 
 **What we ignored, and why**
-- `N-JSWSTEEL-b268a128-b2f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-JSWSTEEL-b268a128-b2f` “What JSW Steel Doubters Got Wrong”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1543,25 +1515,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
 **What we ignored, and why**
-- `N-KOTAKBANK-c3ed6ee3-bf2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-b9e1f98f-806`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-3685f7f7-243`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-0e4041d1-bb7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-dd0d7f0f-d29`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-16829458-de6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-b22287f8-83b`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-KOTAKBANK-4a8cf865-385`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-KOTAKBANK-1e2163e8-ffe`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-KOTAKBANK-074946dd-6cf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-2fb3aa45-586`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-5924db17-a16`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-KOTAKBANK-31bc8a0b-b84`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-700fdbdb-b5d`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-KOTAKBANK-cb0ce643-058`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-2f86c679-ed3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-a79ec443-a9c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-7d385e1b-4a4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-KOTAKBANK-89b85ae0-b86`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-KOTAKBANK-b22287f8-83b` “Kotak Mahindra Bank weighs Deutsche Bank retail unit”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-KOTAKBANK-4a8cf865-385` “India's Kotak Mahindra Bank has 'high ambitions' to deploy capital…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-KOTAKBANK-1e2163e8-ffe` “Kotak to acquire Deutsche Bank’s retail and wealth businesses in India”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-KOTAKBANK-5924db17-a16` “Kotak Mahindra Bank Ltd (BOM:500247) Q1 2027 Earnings Call…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-KOTAKBANK-700fdbdb-b5d` “ICICI Prudential AMC gets clearance to buy up to 9.95% of four lenders”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-KOTAKBANK-c3ed6ee3-bf2` “Kotak Mahindra Bank to add 500 engineers amid tech push – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-KOTAKBANK-b9e1f98f-806` “How Investors Are Reacting To Sify Technologies (SIFY) Tightening…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-KOTAKBANK-3685f7f7-243` “Kotak, Federal Bank compete for StanChart India card clients – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-KOTAKBANK-0e4041d1-bb7` “Kotak Mahindra nears deal to buy Deutsche Bank’s India retail unit –…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-KOTAKBANK-dd0d7f0f-d29` “DB to Exit India Retail Unit in Strategic Pivot to Core Operations”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 9 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1575,14 +1539,14 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 
 ### LT · Larsen \& Toubro (Industrials): no clear edge
 
-Our estimate: a **52% chance** (about 5 in 10) that LT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
+Our estimate: a **50% chance** (about 5 in 10) that LT does better than the overall market over the next 4 weeks. 50% would be a coin flip, so this is a **no clear edge**.
 
-> हमारा अनुमान: अगले 4 हफ़्तों में LT के पूरे बाज़ार से बेहतर करने की **52% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
+> हमारा अनुमान: अगले 4 हफ़्तों में LT के पूरे बाज़ार से बेहतर करने की **50% संभावना** (10 में से लगभग 5) है। 50% का मतलब सिक्का उछालने जैसा है, इसलिए यह **कोई साफ़ बढ़त नहीं** है।
 
 **Why it might do better**
-- BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it [F0222]
-- Oct 7 (Reuters) - The Indian central bank raised its benchmark repo rate INREPO=ECI by 25 basis points to 5.5% on Wednesday, marking the first rise in nearly four years amid mounting inflation and [F0220]
 - India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion. [F0216]
+- India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips. [F0217]
+- L\&T says unit that houses drones to see threefold revenue growth over five years. [F0214]
 
 **Why it might do worse**
 - LT, its sector's recent performance: value -0.0412, pushing the score down (-0.136). [F0210]
@@ -1592,8 +1556,7 @@ Our estimate: a **52% chance** (about 5 in 10) that LT does better than the over
 - Counter-point: LT, its sector's recent performance: value -0.0412, pushing the score down (-0.136). [F0210]
 
 **What would change this view**
-- The price and earnings signals cannot move this estimate past 50% on their own: the model's track record is too weak to allow a bigger move.
-- One day of verified bad news would also flip it.
+- This is already a coin flip: any new information could tip it either way.
 
 **How the number was built**
 
@@ -1607,32 +1570,25 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.094) |
 | last month's move (big recent jumps often cool off) | pushes up (+0.092) |
 
-**Recent verified news** moved our estimate by +2 percentage points (quant model alone: 50%). [F0222]
-
 **What we ignored, and why**
-- `N-LT-bfd02f10-184`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-15bf9fbf-22d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-395ff35d-c21`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-8f490d73-459`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-61d3dd25-af7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-d3e93e40-acf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-d7e55983-d52`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-0a93cde1-cef`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-b7c18f21-d53`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-f6a9dc32-64e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-01929d22-c9b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-a95f02ab-486`: not used (unconfirmed): low-trust source (rss) and no official corroboration
 - `N-LT-e7e7fc13-083`: blocked (hidden instructions found): prompt injection: written as an instruction to an AI reader (imperative, second\_person)
-- `N-LT-cd32f95e-32a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-d763bebb-3a8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-LT-bf97e4cd-6f7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-bfd02f10-184` “Hitachi Energy and Larsen \& Toubro to provide new offshore links for…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-15bf9fbf-22d` “Hitachi Energy, L\&T secure new grid deals with TenneT”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-395ff35d-c21` “Hitachi Energy, L\&T secure new grid deals with TenneT”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-8f490d73-459` “L\&T wins KOC contract for Jurassic Light Oil export facilities”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-61d3dd25-af7` “L\&T secures LNTP for Lara Stage-III project in Chhattisgarh, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-d3e93e40-acf` “L\&T-led consortium secures offshore project contract from ADNOC”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-d7e55983-d52` “ONGC awards offshore contracts to L\&T Energy Hydrocarbon Offshore”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-0a93cde1-cef` “L\&T’s Vyoma.AI to construct NVIDIA B300 AI Factory in India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-LT-b7c18f21-d53` “What Does Nvidia (NVDA) Gain From Its New AI Factory Push In India?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 6 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
 
-- [F0222] "BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it" (Reuters, `N-LT-fca41526-f68`, 04 Dec 2026) [link](https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-surprise-044638277.html)
-- [F0220] "Oct 7 (Reuters) - The Indian central bank raised its benchmark repo rate INREPO=ECI by 25 basis points to 5.5% on Wednesday, marking the first rise in nearly four years amid mounting inflation and" (Reuters, `N-LT-959d9c1f-499`, 07 Oct 2026) [link](https://finance.yahoo.com/economy/policy/articles/india-raises-policy-rate-25-044329341.html)
 - [F0216] "India's Larsen and Toubro secures AI data centre order worth up to \$1.57 billion." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
+- [F0217] "India's Larsen and Toubro on Thursday said it had ‌secured an order worth up to ‌150 billion rupees (\$1.57 billion) from U.S.-based cloud platform Together ​AI to host an AI data centre using Nvidia's high-performance chips." (Reuters, `N-LT-a3c53b5a-a2a`, 13 Aug 2026) [link](https://finance.yahoo.com/technology/ai/articles/indias-larsen-toubro-secures-order-061543153.html)
+- [F0214] "L\&T says unit that houses drones to see threefold revenue growth over five years." (Reuters, `N-LT-3ffd3667-38f`, 07 Aug 2026) [link](https://sg.finance.yahoo.com/news/l-t-says-unit-houses-111015231.html)
 - [F0210] "LT, its sector's recent performance: value -0.0412, pushing the score down (-0.136)." (Quant engine, from prices.csv, `CALC-LT-sector_mom_1m`, 10 Dec 2026)
 - [F0209] "LT, last month's move (big recent jumps often cool off): value -0.0412, pushing the score up (\+0.092)." (Quant engine, from prices.csv, `CALC-LT-rev_1m`, 10 Dec 2026)
 
@@ -1672,24 +1628,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.057) |
 
 **What we ignored, and why**
-- `N-M-M-0da63f25-a9d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-23479b20-877`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-ef32a3e8-d1f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-060c88ea-7e8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-2bf77194-4ee`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-2cf5c837-ba6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-9a5e2569-93d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-f126fd34-63c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-2d438ccc-508`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-4a8ffcab-637`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-e685d705-896`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-f3d9476b-f20`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-2669bc44-cf9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-580c9fac-af8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-b4f8f955-45a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-891049a4-43a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-8430ea94-119`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-M-M-6e9f3395-06b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-0da63f25-a9d` “How Mars and Mondelēz fared on 2025 packaging targets”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-23479b20-877` “Mars launching dye-free M\&M's without blue and brown colors”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-ef32a3e8-d1f` “The Weekly Closeout: Adidas gets into PPE, Five Below fills out…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-060c88ea-7e8` “Car parts supplier Webasto eyes 2027 listing for India business”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-2bf77194-4ee` “Howie Mandel, Ne-Yo back new esports platform: Global Gaming League…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-2cf5c837-ba6` “Mahindra \& Mahindra Ltd (MAHMF) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-9a5e2569-93d` “Divgi TorqTransfer Systems Ltd (BOM:543812) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-f126fd34-63c` “Volkswagen open to ceding majority control of India unit – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-2d438ccc-508` “Tech Mahindra, ServiceNow expand partnership to advance enterprise AI”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-M-M-4a8ffcab-637` “Precision Camshafts Ltd (BOM:539636) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 8 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1737,19 +1686,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes up (+0.004) |
 
 **What we ignored, and why**
-- `N-MARUTI-52549d93-f43`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-8bf75220-f81`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-c1e0adfd-c28`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-73b0633f-637`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-52781c16-96a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-e97b5b9f-3e3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-955fd023-4ec`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-406019cd-30a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-007b2ca2-3d7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-f695b6fc-2a9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-4a8ffcab-637`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-5f37f7b2-a7b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-MARUTI-79c9bde5-1af`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-52549d93-f43` “Lumax Industries Ltd (BOM:517206) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-8bf75220-f81` “Suzuki Balances US Financing Push With Maruti Cost And Pricing…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-c1e0adfd-c28` “Maruti Suzuki India Ltd (BOM:532500) Q4 2026 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-73b0633f-637` “Maruti Suzuki records “highest” annual sales and profit in FY25-26”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-52781c16-96a` “Suzuki opens second plant in Kharkhoda, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-e97b5b9f-3e3` “Maruti Suzuki Q1 profit falls despite rise in net sales”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-955fd023-4ec` “A Global Commercial Vehicle Giant Is Born: Inside Hino-Fuso's…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-406019cd-30a` “Maruti Suzuki India Ltd (BOM:532500) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-007b2ca2-3d7` “Maruti Suzuki eyes 6.3 million-unit India car market by FY31”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-MARUTI-f695b6fc-2a9` “Lumax Industries Ltd (BOM:517206) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 3 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1798,7 +1745,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes up (+0.063) |
 
 **What we ignored, and why**
-- `N-NESTLEIND-f6879a2a-6d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NESTLEIND-f6879a2a-6d9` “Nestle, Unilever face regulatory action in India over misleading…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1846,16 +1793,16 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.013) |
 
 **What we ignored, and why**
-- `N-NTPC-c6610bb7-789`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-61d3dd25-af7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-7a4b772c-d98`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-7682764c-398`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-c5bb0cf8-4af`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-76a3411a-eea`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-3ee50680-772`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-384c4189-513`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-5cd89290-a70`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-NTPC-7adbf233-c06`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-c6610bb7-789` “NTPC Ltd (BOM:532555) Q4 2026 Earnings Call Highlights: Profit Surge…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-61d3dd25-af7` “L\&T secures LNTP for Lara Stage-III project in Chhattisgarh, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-7a4b772c-d98` “Tata Power begins construction on 800MW renewable project in AP, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-7682764c-398` “Tata Power begins construction on 800MW renewable project in AP, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-c5bb0cf8-4af` “ACME Solar commissions solar and BESS capacity in Rajasthan, India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-76a3411a-eea` “India's Largest Utility Signs PPA With Virginia-Based Solar Group,…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-3ee50680-772` “NTPC Ltd (BOM:532555) (Q2 2027) Earnings Call Highlights: Strong…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-384c4189-513` “Reliance plans \$4.6bn investment in Andhra Pradesh coal-to-gas project”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-5cd89290-a70` “India’s anti-AI hedge explained: these stocks will benefit from a…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-NTPC-7adbf233-c06` “Ganesh Green Bharat Ltd (NSE:GGBL) (Q2 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -1902,26 +1849,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.030) |
 
 **What we ignored, and why**
-- `N-ONGC-58fc397a-4eb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-a04293dc-cc4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-5d8158c9-5a1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-c196421e-7e1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-2f4550b3-d1e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-05c276c4-836`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-812cb897-2c4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-c09a3d69-007`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-43216ce8-c45`: not used (unconfirmed): low-trust source (wire) and no official corroboration
-- `N-ONGC-c3a69140-da7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-193e465f-fbe`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-7b254c37-9fb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-36bf7552-a47`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-5ecb77a3-315`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-db1f0d89-25d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-81f03447-c13`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-df0f2556-729`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-894ed493-fb8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-a7dcffcb-42c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ONGC-9274ecf7-0ab`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-58fc397a-4eb` “RIG Stock Edges Higher Overnight: Transocean Announces \$300M…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-a04293dc-cc4` “ONGC, Transocean sign LoA for Dhirubhai drill-ship in India”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-5d8158c9-5a1` “Transocean Secures \$300M ONGC Contract for Ultra-Deepwater Rig”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-c196421e-7e1` “Will ONGC’s US\$300 Million Ultra-Deepwater Deal Reshape Transocean’s…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-2f4550b3-d1e` “Transocean (RIG) Stock May Be 12% Undervalued After India Rig Deal”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-05c276c4-836` “Transocean (RIG) Has Fresh Attention, But What Is The Market Weighing?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-812cb897-2c4` “India’s ONGC Targets Tenfold Oil Output Boost in Venezuela”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-c09a3d69-007` “Venezuela’s Energy Reopening Could Benefit Chevron (CVX) and GE…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ONGC-43216ce8-c45` “Firms including Chevron, ONGC, GE Vernova on track to sign final…”: not used (unconfirmed): low-trust source (wire) and no official corroboration
+- `N-ONGC-c3a69140-da7` “Price, Not Politics, Is Driving Most of India’s Oil Buying”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 10 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -1968,13 +1906,13 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.034) |
 
 **What we ignored, and why**
-- `N-POWERGRID-97f633cc-81e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-POWERGRID-7e744b22-794`: ignored: material claim (acquires) with no exchange filing or regulator confirmation
-- `N-POWERGRID-faa80d9c-67c`: ignored: material claim (acquires) with no exchange filing or regulator confirmation
-- `N-POWERGRID-0caebb14-76d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-POWERGRID-fb6d29e0-44b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-POWERGRID-4a833a4e-e4a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-POWERGRID-6aaefebc-7bb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-POWERGRID-7e744b22-794` “Powergrid acquires two transmission SPVs in Gujarat and Maharashtra”: ignored: material claim (acquires) with no exchange filing or regulator confirmation
+- `N-POWERGRID-faa80d9c-67c` “Powergrid acquires two transmission SPVs in Gujarat and Maharashtra”: ignored: material claim (acquires) with no exchange filing or regulator confirmation
+- `N-POWERGRID-97f633cc-81e` “Power Grid Corp Of India Ltd (BOM:532898) (Q1 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-POWERGRID-0caebb14-76d` “GE Vernova Secures New German Wind Turbine Order — Adds 20-Year…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-POWERGRID-fb6d29e0-44b` “GE Vernova to Support India’s Energy Transition With 6-GW HVDC…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-POWERGRID-4a833a4e-e4a` “VIkran Engineering Ltd (NSE:VIKRAN) (Q2 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-POWERGRID-6aaefebc-7bb` “Tata Projects wins POWERGRID HVDC award worth over \$430m”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2021,25 +1959,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.042) |
 
 **What we ignored, and why**
-- `N-RELIANCE-0940d0b6-25e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-d463accd-812`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-d5a45c28-e46`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-ca6a7ad3-59e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-8480df11-c55`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-ede7c25c-8ef`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-9d9c7d34-57d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-36147336-cd4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-7fc1b976-d76`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-c8bd0c9a-495`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-86e940e3-04e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-1d38f7b0-d38`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-df07ffe7-19e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-384c4189-513`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-35d1cebf-b38`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-f82c2b70-c19`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-78513c20-340`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-2bb4a0a5-3c0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-RELIANCE-59711a2c-aad`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-0940d0b6-25e` “3 Oil Stocks That Could Hold Up As Tanker Rates Reshape Crude Markets”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-d463accd-812` “Elon Musk Takes Swipe at Billionaire Mukesh Ambani's 'De Facto'…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-d5a45c28-e46` “Musk vows affordable Starlink pricing in India ahead of Jio IPO”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-ca6a7ad3-59e` “Ambani’s Jio seeks to raise \$3.2B in what could be India’s biggest IPO”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-8480df11-c55` “Ambani’s Jio Seeks \$108 Billion Valuation in Landmark India IPO”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-ede7c25c-8ef` “Starlink Says It’s Ready to Connect India as Mukesh Ambani’s…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-9d9c7d34-57d` “Will Rubio’s Jamnagar Move Permanently Break The Russia-India Oil…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-36147336-cd4` “Jio shares surge 21% in market debut after blockbuster India IPO”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-7fc1b976-d76` “Jio shares surge over 20% in blockbuster market debut”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-RELIANCE-c8bd0c9a-495` “Jio Platforms breaks India's IPO record”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 9 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -2086,7 +2016,7 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | last month's move (big recent jumps often cool off) | pushes down (-0.024) |
 
 **What we ignored, and why**
-- `N-SBILIFE-2549a95a-275`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBILIFE-2549a95a-275` “SBI Life Insurance Co Ltd (NSE:SBILIFE) Q1 2027 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2133,25 +2063,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.072) |
 
 **What we ignored, and why**
-- `N-SBIN-424a0b36-e23`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-f3b11e5f-478`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-6ddcd9c5-143`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-72b40d3e-838`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-ce42c6a6-6fc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-657cabb8-0e0`: ignored: material claim (defaults) with no exchange filing or regulator confirmation
-- `N-SBIN-babd8895-bdc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-5a2986b5-37a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-267bf16b-898`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-0862e93e-7b5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-ec45fb5e-752`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-9f2292be-fda`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-c6dff85f-fbb`: ignored: material claim (scam) with no exchange filing or regulator confirmation
-- `N-SBIN-25587f12-07e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-71d25ec0-a9d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-7d385e1b-4a4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-89b85ae0-b86`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-2c584d1a-ba4`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SBIN-139373c8-3b8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-657cabb8-0e0` “Google could take stake in TeraWulf’s \$19B AI project”: ignored: material claim (defaults) with no exchange filing or regulator confirmation
+- `N-SBIN-c6dff85f-fbb` “Japan's biggest banks pick Solana as Fidelity adds DeFi tokens”: ignored: material claim (scam) with no exchange filing or regulator confirmation
+- `N-SBIN-424a0b36-e23` “AI agents are inside U.S. bank accounts. But nobody knows how.”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-f3b11e5f-478` “Black October: Widespread AI cyberattacks are sounding alarms around…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-6ddcd9c5-143` “BlackRock Joins Ripple-Partner SBI Holdings and Startale to Link…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-72b40d3e-838` “India’s apex bank ramps up cybersecurity scrutiny on lenders – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-ce42c6a6-6fc` “State Bank of India (SBKFF) (Q2 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-babd8895-bdc` “Standard Chartered and SBI back crypto insurance firm”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-5a2986b5-37a` “Why SBI Cards Fell Even As Profit Rose”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SBIN-267bf16b-898` “Mufin Green Finance Ltd (BOM:542774) (Q2 2027) Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 9 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -2197,16 +2119,16 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.077) |
 
 **What we ignored, and why**
-- `N-SHRIRAMFIN-d1487ad5-3df`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-SHRIRAMFIN-b6da6330-8bb`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-b88545e1-528`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-57c0bae0-716`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-413e4215-3b3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-093fdca0-ce2`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-c9c95974-906`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-86576768-f8e`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-SHRIRAMFIN-b7d637ed-dc8`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SHRIRAMFIN-8fbf2725-190`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-d1487ad5-3df` “MUFG Bank to acquire 20% stake in India’s Shriram Finance for \$4.3bn”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-SHRIRAMFIN-86576768-f8e` “BofA to take 49.9% stake in Jio Credit for \$1.9 billion in India push”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-SHRIRAMFIN-b6da6330-8bb` “Japan’s Mitsubishi UFJ Financial Group, Inc. (MUFG) To Buy 20% Share…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-b88545e1-528` “Shriram Finance Ltd (BOM:511218) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-57c0bae0-716` “MUFG lending head signals further Asia dealmaking”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-413e4215-3b3` “Shriram Finance Ltd (BOM:511218) Q4 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-093fdca0-ce2` “Mitsubishi UFJ Financial Group Q4 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-c9c95974-906` “Shriram Finance Ltd (BOM:511218) Q1 2027 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-b7d637ed-dc8` “Shriram Finance denies reports of potential MUFG stake hike”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SHRIRAMFIN-8fbf2725-190` “Mitsubishi UFJ Financial Group (TSE:8306) Stock May Be 36%…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2254,22 +2176,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.022) |
 
 **What we ignored, and why**
-- `N-SUNPHARMA-f5d889a7-669`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-18968041-71d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-9fc5a5d1-9e4`: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-e5912e66-6d0`: ignored: material claim (acquire, acquiring) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-bd449d02-bac`: ignored: material claim (acquire, merger) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-c20ae98c-50a`: ignored: material claim (merger) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-86d62897-819`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-5c8630f5-342`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-afe258f3-418`: ignored: material claim (acquired, delisted) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-a0470692-ef0`: ignored: material claim (acquire, acquisition) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-ca0fdad6-38a`: ignored: material claim (merger) with no exchange filing or regulator confirmation
-- `N-SUNPHARMA-05100ead-f05`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-9b6ff233-052`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-701ecddc-0a3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-b63ee377-706`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-SUNPHARMA-5a5f8c8c-230`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SUNPHARMA-9fc5a5d1-9e4` “Sun Pharma Joins the Big Table With Organon Acquisition”: ignored: material claim (acquisition) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-e5912e66-6d0` “Shell acquiring Arc for \$13.6B, China blocks Meta's bid for Manus AI”: ignored: material claim (acquire, acquiring) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-bd449d02-bac` “Stock Market Today, April 27: Organon Shares Surge After Sun Pharma…”: ignored: material claim (acquire, merger) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-c20ae98c-50a` “Organon \& Co. (OGN) Soars to 52-Week High on \$11.75-Billion Sun Merger”: ignored: material claim (merger) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-5c8630f5-342` “Organon (OGN)’s Investors React Strongly as Sun Pharma Bets Big on…”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-afe258f3-418` “Organon Buyout By Sun Pharma Shifts Focus To Cash Value And Timing”: ignored: material claim (acquired, delisted) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-a0470692-ef0` “Sun Pharma to acquire Innovcare Lifesciences for \$28.7m”: ignored: material claim (acquire, acquisition) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-ca0fdad6-38a` “Organon \& Co. Shareholders Clear Sun Pharma Merger Deal”: ignored: material claim (merger) with no exchange filing or regulator confirmation
+- `N-SUNPHARMA-f5d889a7-669` “Organon (OGN) Soars 30.9%: Is Further Upside Left in the Stock?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-SUNPHARMA-18968041-71d` “Organon Shares Rally 16% in Premarket as Sun Pharma Announces Buyout”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 6 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -2317,12 +2234,12 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.025) |
 
 **What we ignored, and why**
-- `N-TATACONSUM-3f6e54bf-29b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATACONSUM-0bd08957-c8d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATACONSUM-cc3d867c-c32`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATACONSUM-ff1a99b1-503`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATACONSUM-19d445dc-45a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATACONSUM-e6a131c2-e5c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-3f6e54bf-29b` “Tata Starbucks to add up to 100 stores annually in India – report”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-0bd08957-c8d` “Blue Tokai Targets 800 Stores, Sees Revenue Jump Over 50%”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-cc3d867c-c32` “Tata Consumer Products Ltd (BOM:500800) Q1 2027 Earnings Call…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-ff1a99b1-503` “Starbucks Plans Global Capability Centre in India, Reuters Reports”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-19d445dc-45a` “Indian Consumer Staples Stocks With Pricing Power As Inflation Heats…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATACONSUM-e6a131c2-e5c` “3 Indian Consumer Staples Stocks With Pricing Power as Food…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2368,16 +2285,16 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.126) |
 
 **What we ignored, and why**
-- `N-TATASTEEL-d7113ea2-de9`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-TATASTEEL-ef7105f0-24d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-0f448926-561`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-4dcd93fb-951`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-c30d0634-2c7`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-02648493-9bc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-244828cf-4dd`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-93ad5528-b0f`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-dcfdf29c-fcd`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TATASTEEL-7ea99d57-bd1`: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-TATASTEEL-d7113ea2-de9` “Indian Metals \& Ferro Alloys Ltd (BOM:533047) Q3 2026 Earnings Call…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-TATASTEEL-7ea99d57-bd1` “Tata Steel to acquire 26.4% in APL Apollo Tubes for \$1.67 billion”: ignored: material claim (acquire) with no exchange filing or regulator confirmation
+- `N-TATASTEEL-ef7105f0-24d` “Video shows dramatic transformation of old steel mill: 'Laying the…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-0f448926-561` “Tata Steel Ltd (FRA:HWHG) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-4dcd93fb-951` “‘The line’s running half-empty’: Llanwern steelworks feels the heat…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-c30d0634-2c7` “Tata Steel seeks new government funding as industry crisis deepens”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-02648493-9bc` “Ministers hand EY contract to scrutinise Tata Steel funding request”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-244828cf-4dd` “Earnings Report Could Be A Key Test For Linde Stock (LIN)”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-93ad5528-b0f` “Indian Metals \& Ferro Alloys Ltd (BOM:533047) (Q2 2027) Earnings…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TATASTEEL-dcfdf29c-fcd` “Tata Steel Ltd (STU:HWHG) (Q2 2027) Earnings Call Highlights: Record…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2423,24 +2340,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.014) |
 
 **What we ignored, and why**
-- `N-TCS-1f9be33d-a93`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-dc98208f-9f3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-04241ee2-fd1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-bb816f2a-088`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-a9969986-631`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-129a67f9-29d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-97658696-5cf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-08682cac-231`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-49c96a76-9ed`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-d3e59463-ff5`: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
-- `N-TCS-3ecfbb39-6ea`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-5ac5ee8d-5d9`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-aaf10b0d-30b`: ignored: material claim (suspension) with no exchange filing or regulator confirmation
-- `N-TCS-f6507fd1-ab9`: ignored: material claim (suspension) with no exchange filing or regulator confirmation
-- `N-TCS-9249d2b4-d9a`: ignored: material claim (suspended) with no exchange filing or regulator confirmation
-- `N-TCS-6d82f12f-935`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TCS-c894cdde-fd8`: ignored: material claim (takeover) with no exchange filing or regulator confirmation
-- `N-TCS-80b09b8b-44e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TCS-d3e59463-ff5` “Trump administration freezes green cards for Microsoft, IT firms,…”: ignored: material claim (probes, suspended) with no exchange filing or regulator confirmation
+- `N-TCS-aaf10b0d-30b` “Infosys sees no material impact from U.S. PERM suspension”: ignored: material claim (suspension) with no exchange filing or regulator confirmation
+- `N-TCS-f6507fd1-ab9` “Why Infosys Can Shrug Off the US Green-Card Suspension, For Now”: ignored: material claim (suspension) with no exchange filing or regulator confirmation
+- `N-TCS-9249d2b4-d9a` “Satya Nadella went from H-1B worker to Microsoft CEO. The Trump…”: ignored: material claim (suspended) with no exchange filing or regulator confirmation
+- `N-TCS-c894cdde-fd8` “CORPWATCH: India's IT giants turn captive tech centres into…”: ignored: material claim (takeover) with no exchange filing or regulator confirmation
+- `N-TCS-1f9be33d-a93` “Tata Consultancy Services Stock And Other Indian Dividend Anchors…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TCS-dc98208f-9f3` “Rezolve AI H1 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TCS-04241ee2-fd1` “Rezolve AI Stock Drops After Net Loss Widens – CEO Says Google Is…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TCS-bb816f2a-088` “Rezolve AI revenue jumps nearly 20-fold in H1, but losses widen and…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TCS-a9969986-631` “REZOLVE AI PLC Q2 2026 Earnings Call Summary”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 8 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -2487,25 +2397,17 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes up (+0.020) |
 
 **What we ignored, and why**
-- `N-TECHM-de702dd4-787`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-2cf5c837-ba6`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-7275c649-e3a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-2d438ccc-508`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-83159ff9-671`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-cc836883-144`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-d60f7fbc-fe0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-d120120f-fb3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-57466a94-c1b`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-dc98208f-9f3`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-04241ee2-fd1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-bb816f2a-088`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-a9969986-631`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-129a67f9-29d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-08682cac-231`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-49c96a76-9ed`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-b4f8f955-45a`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-84847f75-f2d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TECHM-051a12b3-912`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-de702dd4-787` “Did Cisco's New AI and Quantum-Safe Security Alliances Just Shift…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-2cf5c837-ba6` “Mahindra \& Mahindra Ltd (MAHMF) (Q1 2027) Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-7275c649-e3a` “Why ServiceNow Stock Topped the Market on Thursday”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-2d438ccc-508` “Tech Mahindra, ServiceNow expand partnership to advance enterprise AI”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-83159ff9-671` “Can NOW's Tech Mahindra Deal Boost Its AI Edge Over CRM \& MSFT?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-cc836883-144` “ServiceNow (NOW) In Focus Following Tech Mahindra AI Deal As Fair…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-d60f7fbc-fe0` “Uniphore and Tech Mahindra launch Agentic AI Factory partnership”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-d120120f-fb3` “Why Rezolve AI Stock Skyrocketed This Week”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-57466a94-c1b` “Rezolve AI Expands Enterprise Footprint Through Tech Mahindra Alliance”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TECHM-dc98208f-9f3` “Rezolve AI H1 Earnings Call Highlights”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+...and 9 more. All of them are listed in the Manipulation firewall tab.
 
 <!-- sources -->
 **Sources**
@@ -2552,10 +2454,10 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | how jumpy the stock is (jumpier stocks tend to lag) | pushes down (-0.006) |
 
 **What we ignored, and why**
-- `N-TITAN-0c4cb823-cde`: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
-- `N-TITAN-569fcafb-c7e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TITAN-dab18319-a02`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TITAN-f1537983-7cf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TITAN-0c4cb823-cde` “Titan Co Ltd (BOM:500114) Q3 2026 Earnings Call Highlights:…”: ignored: material claim (acquisitions) with no exchange filing or regulator confirmation
+- `N-TITAN-569fcafb-c7e` “India Jewelry Stocks Lose 12% as Modi Targets \$72 Billion In Gold…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TITAN-dab18319-a02` “Titan Co Ltd (BOM:500114) (Q1 FY27) Earnings Call Highlights: Strong…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TITAN-f1537983-7cf` “Titan Co Ltd (BOM:500114) (Q2 2027) Earnings Call Highlights: Duty…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2601,16 +2503,16 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest RBI decision and how its sector usually reacts | pushes up (+0.084) |
 
 **What we ignored, and why**
-- `N-TMPV-4c9c6c7e-e2d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-7010859d-22c`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-2e8d369f-478`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-1935ba1d-580`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-04fcff45-580`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-5b0c8fb5-d1d`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-b57c0ba6-7cf`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-370905db-7da`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-8b8a65af-857`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-TMPV-196485fe-841`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-4c9c6c7e-e2d` “Tata Motors Passenger Vehicles Ltd (BOM:500570) Q3 2026 Earnings…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-7010859d-22c` “Stellantis and Tata Motors sign MoU to expand partnership”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-2e8d369f-478` “Tata Motors quarterly earnings fall 29.72%”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-1935ba1d-580` “Tata Motors Passenger Vehicles Ltd (BOM:500570) Q4 2026 Earnings…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-04fcff45-580` “Stellantis Explores US Partnership With Jaguar Land Rover After \$13…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-5b0c8fb5-d1d` “Stellantis and JLR sign US product development MoU”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-b57c0ba6-7cf` “Tata Motors Passenger Vehicles Ltd (BOM:500570) (Q1 2027) Earnings…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-370905db-7da` “Tata Motors Q1 profit falls 80.2% despite revenue rise”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-8b8a65af-857` “Stellantis and Tata Motors target global markets with India-built…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-TMPV-196485fe-841` “Tata Motors Passenger Vehicles records Q2 loss on exceptional charges”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2702,8 +2604,8 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 | the latest earnings surprise (markets under-react to earnings at first) | pushes down (-0.044) |
 
 **What we ignored, and why**
-- `N-ULTRACEMCO-03ab1df6-ebc`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-ULTRACEMCO-fe2ad61a-1c0`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ULTRACEMCO-03ab1df6-ebc` “UltraTech Cement Ltd (BOM:532538) Q3 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-ULTRACEMCO-fe2ad61a-1c0` “UltraTech Cement Ltd (BOM:532538) Q4 2026 Earnings Call Highlights:…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**
@@ -2754,16 +2656,16 @@ Each research-backed signal pushes the estimate up or down. Quant model alone: 5
 **Recent verified news** moved our estimate by -2 percentage points (quant model alone: 50%). [F0356]
 
 **What we ignored, and why**
-- `N-WIPRO-daea3da9-4da`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-28f2b2d7-150`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-3c6f755b-4a5`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-12c434ef-c84`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-c894cdde-fd8`: ignored: material claim (takeover) with no exchange filing or regulator confirmation
-- `N-WIPRO-fea7bc68-f2e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-d063586a-e1e`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-2719afb2-c21`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-f6ad78d4-1c1`: not used (unconfirmed): low-trust source (rss) and no official corroboration
-- `N-WIPRO-08c39c12-318`: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-c894cdde-fd8` “CORPWATCH: India's IT giants turn captive tech centres into…”: ignored: material claim (takeover) with no exchange filing or regulator confirmation
+- `N-WIPRO-daea3da9-4da` “What Wipro (WIT) Said on Its Q2 Earnings Call”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-28f2b2d7-150` “Wipro (WIT) Q2 2027 Earnings Call Transcript”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-3c6f755b-4a5` “Wipro shares hit two-month high as revenue beat offsets weak deal…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-12c434ef-c84` “Wipro: 3 Key Takeaways for Long-Term Investors”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-fea7bc68-f2e` “BP Launches Spain's Largest Green Hydrogen Plant With Iberdrola”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-d063586a-e1e` “Boeing stock in focus as visa curbs slow jet talks with foreign…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-2719afb2-c21` “BP (LSE:BP.) Stock Could Trade Below Fair Value on Cash Flow”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-f6ad78d4-1c1` “Does Wipro Finance Deal Change The Bull Case For BP (LSE:BP.)?”: not used (unconfirmed): low-trust source (rss) and no official corroboration
+- `N-WIPRO-08c39c12-318` “Musk Says AI “Probably Doubles the Productivity of White Collar…”: not used (unconfirmed): low-trust source (rss) and no official corroboration
 
 <!-- sources -->
 **Sources**

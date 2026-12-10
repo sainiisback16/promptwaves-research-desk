@@ -646,7 +646,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0060",
@@ -800,7 +800,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0074",
@@ -1185,7 +1185,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "By Bharath Rajeswaran Aug 7 (Reuters) - India's market outlook is strengthening as bank credit growth reaches its fastest pace in more than a decade, foreign equity inflows return and central bank",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0109",
@@ -1526,7 +1526,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0140",
@@ -2417,7 +2417,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "Oct 7 (Reuters) - The Indian central bank raised its benchmark repo rate INREPO=ECI by 25 basis points to 5.5% on Wednesday, marking the first rise in nearly four years amid mounting inflation and",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0221",
@@ -2439,7 +2439,7 @@
   "source_type": "wire",
   "kind": "news",
   "passage": "BENGALURU, Dec 4 (Reuters) - The Indian central bank raised its benchmark repo rate by an unexpectedly large 50 basis points to 6%, as policymakers stepped up efforts to contain inflation after it",
-  "stance": 1
+  "stance": 0
  },
  {
   "fact_id": "F0223",

@@ -117,3 +117,11 @@ def test_identical_claims_from_two_sources_become_one_point():
     raw = {"points": [{"claim": a.passage, "fact_ids": ["F1"]}, {"claim": b.passage, "fact_ids": ["F2"]}]}
     pts = validate_points(raw, [a, b])
     assert len(pts) == 1 and pts[0].fact_ids == ["F1", "F2"]
+
+
+def test_interest_rate_news_has_no_company_tone():
+    """'RBI raised the repo rate' is not good news for a company; the macro signal prices it instead."""
+    from desk.evidence.store import stance_of
+    assert stance_of("The Indian central bank raised its benchmark repo rate by 50 basis points.") == 0
+    assert stance_of("The company raised its guidance after record growth.") == 1
+    assert stance_of("Net profit fell on weak demand.") == -1
