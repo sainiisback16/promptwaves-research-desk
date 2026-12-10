@@ -1,6 +1,6 @@
 # Development and CI tools (tests, lint, types, security scans).
 -r requirements.txt
-pytest==9.1.1
+pytest==9.2.0
 pytest-cov==7.1.0
 ruff==0.17.6
 mypy==2.3.1
