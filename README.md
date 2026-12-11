@@ -195,6 +195,7 @@ bench/           benchmark suite: one metric per judging criterion, baseline vs 
 * **Claude Code (Anthropic)** helped design the architecture, research the literature, and write code,
   tests and documentation, including the Round 1 resubmission's security, testing, efficiency and
   accessibility work and the final build's benchmark suite and research-backed improvements.
+* **Google Antigravity** was used as a second AI coding assistant during development.
 * **Runtime models:** none by default (offline rules); optionally Google Gemini via the Gemini API.
 
 ## Limitations
